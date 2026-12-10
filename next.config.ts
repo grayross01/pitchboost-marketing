@@ -24,6 +24,12 @@ const nextConfig: NextConfig = {
       { source: "/login", destination: "https://app.pitchboost.ai/login", permanent: false },
       // Old slug of the sales-deck post; Search Console still shows it.
       { source: "/blog/sales-deck-vs-pitch-deck-key-differences-and-when-to-use-each", destination: "/blog/sales-deck-vs-pitch-deck", permanent: true },
+      // The research pages were taken down; their old addresses lead to the
+      // nearest live page (anything else under /research to the home page).
+      { source: "/research", destination: "/", permanent: true },
+      { source: "/research/chatgpt-signups-september-2026", destination: "/chatgpt", permanent: true },
+      { source: "/research/uploaded-decks-september-2026", destination: "/redesign/powerpoint-redesign", permanent: true },
+      { source: "/research/:path*", destination: "/", permanent: true },
       // /es, /pt, /fr, /ar and /de are the home page in those languages
       // (app/(es)/es/page.tsx and its siblings). The first four redirected to
       // /<language>/redesign before those pages existed; a redirect for one

@@ -8,7 +8,6 @@ import { REDESIGNS, getRedesigns } from "@/lib/redesigns";
 import { ANSWERS } from "@/lib/answers";
 import { HELP_ARTICLES, getHelpArticleFor } from "@/lib/help";
 import { CHANGELOG } from "@/lib/changelog";
-import { RESEARCH } from "@/lib/research";
 import { PRESENTATIONS } from "@/lib/presentations";
 import { MAKERS } from "@/lib/makers";
 import { getMakerFor, makerLocales } from "@/lib/makers-i18n";
@@ -56,7 +55,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/security", changeFrequency: "monthly", priority: 0.5 },
     { path: "/changelog", changeFrequency: "weekly", priority: 0.5 },
     { path: "/ideas", changeFrequency: "monthly", priority: 0.4 },
-    { path: "/research", changeFrequency: "monthly", priority: 0.7 },
   ];
 
   // The home page is published in every language (English at the root, the
@@ -142,9 +140,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const prefix of has.map((l) => LOCALE_PREFIX[l])) {
       entries.push({ url: `${BASE}${prefix}${path}`, changeFrequency: "monthly", priority: prefix ? 0.7 : 0.8, lastModified, alternates: { languages } });
     }
-  }
-  for (const r of RESEARCH) {
-    entries.push({ url: `${BASE}/research/${r.slug}`, changeFrequency: "monthly", priority: 0.8, lastModified: r.updated });
   }
   entries.push({ url: `${BASE}/answers`, changeFrequency: "monthly", priority: 0.8, lastModified: STATIC_PAGE_DATES["/answers"] });
   for (const a of ANSWERS) {

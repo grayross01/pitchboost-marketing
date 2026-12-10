@@ -51,7 +51,6 @@ export default function MarketingFooter({ locale }: { locale: Locale }) {
     { label: menu.pricing, href: "/pricing" },
     { label: t.templates, href: `${APP_URL}/templates` },
     { label: menu.blog, href: "/blog" },
-    { label: t.research, href: "/research" },
     { label: menu.start, href: SIGNUP_URL },
   ];
   const featureLinks: FooterLink[] = [
