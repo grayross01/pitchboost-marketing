@@ -5,7 +5,6 @@ import { COMPETITORS, peersOf } from "@/lib/competitors";
 import { ANSWERS } from "@/lib/answers";
 import { getAllPosts } from "@/lib/blog";
 import { HELP_ARTICLES } from "@/lib/help";
-import { RESEARCH } from "@/lib/research";
 import { PRESENTATIONS } from "@/lib/presentations";
 import { MAKERS } from "@/lib/makers";
 
@@ -91,10 +90,6 @@ export function GET() {
     "## Features",
     "",
     ...FEATURES.map((f) => `- [${f.navLabel}](${BASE}/features/${f.slug}): ${f.shortDescription}`),
-    "",
-    "## Original research (our own product data, dated, with sample sizes)",
-    "",
-    ...RESEARCH.map((r) => `- [${r.title}](${BASE}/research/${r.slug}): ${r.headline}`),
     "",
     "## Help center",
     "",

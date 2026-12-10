@@ -71,7 +71,6 @@ jobs:
               "lib/help": each("/help"),
               "lib/help-i18n": each("/help"),
               "components/marketing/help-views": each("/help"),
-              "lib/research": ["/research"],
               "lib/competitors": ["/compare", "/alternatives"],
               "lib/industries": ["/industries"],
               "lib/features": ["/features"],

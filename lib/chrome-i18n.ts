@@ -68,7 +68,6 @@ export interface FooterCopy {
   /** The last link under the industries and under the comparisons. The arrow is added after it. */
   viewAll: string;
   templates: string;
-  research: string;
   /** The footer's shorter names for two industries the menu names in full. */
   agencies: string;
   homeServices: string;
@@ -409,7 +408,6 @@ export const FOOTER_COPY: Record<Locale, FooterCopy> = {
     presentationMaker: "AI presentation maker",
     viewAll: "View all",
     templates: "Templates",
-    research: "Research",
     agencies: "Agencies",
     homeServices: "Home Services",
     realEstate: {
@@ -441,7 +439,6 @@ export const FOOTER_COPY: Record<Locale, FooterCopy> = {
     presentationMaker: "Creador de presentaciones con IA",
     viewAll: "Ver todo",
     templates: "Plantillas",
-    research: "Estudios",
     agencies: "Agencias",
     homeServices: "Servicios para el hogar",
     realEstate: {
@@ -473,7 +470,6 @@ export const FOOTER_COPY: Record<Locale, FooterCopy> = {
     presentationMaker: "Criador de apresentações com IA",
     viewAll: "Ver tudo",
     templates: "Modelos",
-    research: "Pesquisas",
     agencies: "Agências",
     homeServices: "Serviços residenciais",
     realEstate: {
@@ -505,7 +501,6 @@ export const FOOTER_COPY: Record<Locale, FooterCopy> = {
     presentationMaker: "Créateur de présentations IA",
     viewAll: "Tout voir",
     templates: "Modèles",
-    research: "Études",
     agencies: "Agences",
     homeServices: "Services à domicile",
     realEstate: {
@@ -537,7 +532,6 @@ export const FOOTER_COPY: Record<Locale, FooterCopy> = {
     presentationMaker: "صانع العروض التقديمية بالذكاء الاصطناعي",
     viewAll: "عرض الكل",
     templates: "القوالب",
-    research: "الأبحاث",
     agencies: "الوكالات",
     homeServices: "خدمات المنازل",
     realEstate: {
@@ -569,7 +563,6 @@ export const FOOTER_COPY: Record<Locale, FooterCopy> = {
     presentationMaker: "KI-Präsentationsgenerator",
     viewAll: "Alle ansehen",
     templates: "Vorlagen",
-    research: "Studien",
     agencies: "Agenturen",
     homeServices: "Handwerk",
     realEstate: {
