@@ -165,7 +165,7 @@ export const HOME_DE: HomeCopy = {
     eyebrow: "AN DER KASSE",
     title: "Such dir einen Platz aus. Die billigen sind gratis.",
     body: "Starte kostenlos und steig um, wenn du so weit bist. Jeder Tarif enthält ein monatliches Credit-Kontingent, das sich automatisch erneuert, und dein Team kommt ohne Aufpreis pro Person mit. Kostenpflichtige Tarife laufen monatlich oder, mit Rabatt, jährlich.",
-    foot: "Mit denselben Credits entstehen Präsentationen, Social-Media-Posts, Anzeigen und Websites. Im Free-Tarif kannst du alle vier mit Wasserzeichen erstellen; Downloads und Veröffentlichen gibt es mit einem kostenpflichtigen Tarif.",
+    foot: "Mit denselben Credits entstehen Präsentationen, Social-Media-Posts, Anzeigen und Websites. Im Free-Tarif kannst du alle vier mit Wasserzeichen erstellen und Präsentationen bis 10 Folien herunterladen; andere Downloads und das Veröffentlichen gibt es mit einem kostenpflichtigen Tarif.",
     tickets: ["EINTRITT FREI", "MIT SITZPLATZ", "ERSTE REIHE", "DIE GANZE REIHE"],
   },
   houseRules: {

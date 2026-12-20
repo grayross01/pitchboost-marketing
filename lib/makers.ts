@@ -61,7 +61,7 @@ export const MAKERS_UPDATED = "2026-11-19";
 const FREE_ANSWER =
   "Yes. Type a few lines and a designed deck appears in about two minutes, at a link you can open anywhere. No account, no email, no card. Each connection gets two a day, and the deck carries a small PitchBoost credit.";
 const DOWNLOAD_ANSWER =
-  "Not from the free tool. Keep the deck by signing up, then download it as PowerPoint, PDF or Google Slides with a paid plan, or pay $9 once for that one deck.";
+  "Not from the free tool. Keep the deck by signing up, then download it as PowerPoint, PDF or Google Slides: free up to 10 slides, with a small PitchBoost badge.";
 
 export const MAKERS: MakerPage[] = [
   {
@@ -583,7 +583,7 @@ export const MAKERS: MakerPage[] = [
       },
       {
         q: "Is it free?",
-        a: "A free account makes one deck a month, with up to 10 slides, shared as a link. No card needed. To download it as PowerPoint, PDF or Google Slides, pay $9 once for that deck (up to 25 slides) or choose Starter at $7 a month.",
+        a: "A free account makes one deck a month, with up to 10 slides, to share as a link or download as PowerPoint, PDF or Google Slides, with a small badge. No card needed. A longer deck is $9 once (up to 25 slides), or choose Starter at $7 a month.",
       },
       {
         q: "How long can the PDF be?",

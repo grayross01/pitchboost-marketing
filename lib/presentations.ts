@@ -98,7 +98,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       "Figures it adds can carry a linked source, and anything it can't trace to your notes or a source is flagged for you to check.",
       "Slides your group already made in Google Slides or Keynote can be exported to .pptx and redesigned, keeping every slide and every word.",
       "Ask for a change to one slide and the rest stay exactly as they were.",
-      "Share it as a free link; downloading a PDF, PowerPoint or Google Slides file takes a paid plan or $9 for that one deck.",
+      "Share it as a free link, or download it as a PDF, PowerPoint or Google Slides file, free up to 10 slides.",
     ],
     examplePrompts: [
       "A 10-minute group presentation on the causes of the Great Depression for 11th grade US History, in four sections, one per group member.",
@@ -120,7 +120,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       },
       {
         q: "What does one presentation cost?",
-        a: "The free plan makes one AI deck a month, up to 10 slides, with a small badge, shared as a link. To download it as a PDF, PowerPoint or Google Slides, pay $9 once for that deck (up to 25 slides, no badge) or choose Starter at $7 a month.",
+        a: "The free plan makes one AI deck a month, up to 10 slides, with a small badge, to share as a link or download as a PDF, PowerPoint or Google Slides. For no badge or a longer deck, pay $9 once for that deck (up to 25 slides) or choose Starter at $7 a month.",
       },
       {
         q: "Why not just ask ChatGPT, or use Gamma?",
@@ -211,7 +211,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       },
       {
         q: "Can I change one slide without redoing the whole lesson?",
-        a: "Yes. Ask the AI for a harder example or a simpler definition on one slide, and every other slide stays as it was. You can also edit any slide yourself; the editable PowerPoint, with real text boxes, comes with a paid plan or the $9 one-deck option.",
+        a: "Yes. Ask the AI for a harder example or a simpler definition on one slide, and every other slide stays as it was. You can also edit any slide yourself, in PitchBoost or in the editable PowerPoint, which has real text boxes.",
       },
       {
         q: "Can I teach in Spanish, Arabic or another language?",
@@ -310,11 +310,11 @@ export const PRESENTATIONS: PresentationPage[] = [
       },
       {
         q: "My advisor wants changes to three slides. Do I start over?",
-        a: "No. Ask the AI to change each of those slides and the rest stay exactly as they were, or edit them yourself. For the version you'll present, a paid plan or the $9 option gets you the editable PowerPoint, real text boxes and short speaker notes included.",
+        a: "No. Ask the AI to change each of those slides and the rest stay exactly as they were, or edit them yourself. For the version you'll present, download the editable PowerPoint, real text boxes and short speaker notes included; past 10 slides it takes a paid plan or the $9 option.",
       },
       {
         q: "What does one defense deck cost?",
-        a: "A defense usually runs past the free plan, which makes one AI deck a month at up to 10 slides, shared as a link with a small badge. The simple route is $9 once: that one deck at up to 25 slides, no badge, and every download (PDF, PowerPoint and Google Slides). Starter ($7 a month) and Pro ($29 a month) include downloads too.",
+        a: "A defense usually runs past the free plan, which makes one AI deck a month at up to 10 slides, with a small badge. The simple route is $9 once: that one deck at up to 25 slides, no badge, and every download (PDF, PowerPoint and Google Slides). Starter ($7 a month) and Pro ($29 a month) include downloads too.",
       },
       {
         q: "Can't ChatGPT do this?",
@@ -516,7 +516,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       },
       {
         q: "Can the trainer change things before the session?",
-        a: "Yes. Ask the AI to change one slide and the rest stays put, or edit any slide by hand. With a paid plan or $9 for that deck, the trainer gets an editable PowerPoint with real text boxes and short speaker notes to run the room from.",
+        a: "Yes. Ask the AI to change one slide and the rest stays put, or edit any slide by hand. The trainer gets an editable PowerPoint with real text boxes and short speaker notes to run the room from: free up to 10 slides, then on a paid plan or for $9.",
       },
       {
         q: "We already have a general AI tool. Why this one?",
@@ -593,7 +593,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       "Your company's logo, colors and fonts on every slide, so the update looks like it came from the company and not a spreadsheet.",
       "Last quarter's deck, uploaded as it is, comes back redesigned one slide per source slide, with the numbers untouched.",
       "When a number moves the night before, change that one slide by asking and the rest stays as it was.",
-      "PDF, PowerPoint or Google Slides for the pre-read, on a paid plan or for $9 once.",
+      "PDF, PowerPoint or Google Slides for the pre-read, free up to 10 slides.",
     ],
     examplePrompts: [
       "Monthly marketing report for the leadership team: 1,240 leads vs a 1,100 target, cost per lead down from $48 to $41, and the webinar underperformed.",
@@ -709,7 +709,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       },
       {
         q: "What does it cost each quarter?",
-        a: "Free covers one AI deck a month (up to 10 slides, a small badge, shared as a link), which is enough for a monthly update if a link is all your investors need. Files take a paid plan, Starter at $7 a month or Pro at $29, or $9 once to finish one update of up to 25 slides with no badge and every download.",
+        a: "Free covers one AI deck a month (up to 10 slides, a small badge, as a link or a file), which is enough for a short monthly update. For a longer one with no badge, take Starter at $7 a month or Pro at $29, or pay $9 once for one update of up to 25 slides.",
       },
       {
         q: "Gamma or ChatGPT could draft this. Why PitchBoost?",
@@ -800,7 +800,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       },
       {
         q: "What file do I send the organizers?",
-        a: "Whatever they ask for: a PDF, an exact-look PowerPoint, an editable PowerPoint with real text boxes, or Google Slides. Downloads take a paid plan (Starter at $7 a month, Pro at $29) or $9 once for that one deck.",
+        a: "Whatever they ask for: a PDF, an exact-look PowerPoint, an editable PowerPoint with real text boxes, or Google Slides. Downloads are free up to 10 slides, with a small badge; past that they take a paid plan (Starter at $7 a month, Pro at $29) or $9 once for that one deck.",
       },
       {
         q: "Can I give the talk in another language?",

@@ -165,7 +165,7 @@ export const HOME_FR: HomeCopy = {
     eyebrow: "LA BILLETTERIE",
     title: "Choisissez votre place. Les moins chères sont gratuites.",
     body: "Commencez gratuitement et changez d'offre quand vous voulez. Chaque offre comprend un budget IA mensuel qui se renouvelle tout seul, et votre équipe vous accompagne sans frais par personne. Les offres payantes sont mensuelles, ou annuelles avec une remise.",
-    foot: "Les mêmes crédits servent aux présentations, aux publications, aux publicités et aux sites web. Avec l'offre Free, vous créez les quatre avec un filigrane ; les téléchargements et la publication font partie des offres payantes.",
+    foot: "Les mêmes crédits servent aux présentations, aux publications, aux publicités et aux sites web. Avec l'offre Free, vous créez les quatre avec un filigrane et téléchargez des présentations jusqu'à 10 diapositives ; les autres téléchargements et la publication font partie des offres payantes.",
     tickets: ["ENTRÉE LIBRE", "UNE VRAIE PLACE", "PREMIER RANG", "TOUTE LA RANGÉE"],
   },
   houseRules: {

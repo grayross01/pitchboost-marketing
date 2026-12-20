@@ -108,7 +108,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a sales deck we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "How does PitchBoost personalize a sales pitch deck for each prospect?",
@@ -231,7 +231,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a sales deck we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can PitchBoost handle technical SaaS pitches with complex product details?",
@@ -354,7 +354,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a pitch deck we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can I use PitchBoost for both fundraising and sales pitches?",
@@ -476,7 +476,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a proposal we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can I use PitchBoost to replace my existing media kit?",
@@ -595,7 +595,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a proposal we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can I use PitchBoost to respond to client RFPs?",
@@ -717,7 +717,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a proposal we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can PitchBoost handle complex multi-service consulting proposals?",
@@ -835,7 +835,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a pitch deck we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can I customize the recruiting pitch deck for different types of roles or industries?",
@@ -953,7 +953,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a proposal we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can PitchBoost generate a speaker one-sheet or speaking proposal?",
@@ -1074,7 +1074,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a proposal we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can I include photos of past projects in my contractor proposal?",
@@ -1094,7 +1094,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Can I export my proposal as a PDF for clients who prefer a file?",
-        a: "Yes, one-click PDF export comes with every paid plan, or $9 for a single deck. The live link is free on every plan, so send a link, a PDF, or both, whatever the client prefers.",
+        a: "Yes, every plan has one-click PDF export: free up to 10 slides with a small badge, longer on a paid plan or from $9 for a single deck. Send a link, a PDF, or both, whatever the client prefers.",
       },
       {
         q: "Is there an AI proposal maker for contractors and home service businesses?",
@@ -1197,7 +1197,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a pitch deck we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "What types of CRE decks can PitchBoost generate?",
@@ -1315,7 +1315,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a listing presentation we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "What kinds of real estate presentations can PitchBoost create?",
@@ -1434,7 +1434,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a listing presentation we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can my whole office use PitchBoost under one brand?",
@@ -1554,7 +1554,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a presentation we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Is using PitchBoost compliant with financial services regulations?",
@@ -1672,7 +1672,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can PitchBoost redesign a pitch deck we already have?",
-        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link; the PDF and editable PowerPoint downloads come with a paid plan or a one-time price for that deck.",
+        a: "Yes. Upload the PowerPoint or PDF you have, up to 50 MB, and PitchBoost rebuilds every slide in your brand taken from your website. Choose to keep every word as written and only the design changes; every number in the rebuilt deck is listed with its source slide so you can check it. Every plan shares it as a tracked link and downloads it as a PDF or an editable PowerPoint: free up to 10 slides with a small badge, longer on a paid plan or for a one-time price.",
       },
       {
         q: "Can PitchBoost help with grant applications?",
@@ -1905,7 +1905,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Can we still edit the deck in PowerPoint afterwards?",
-        a: "Yes. Paid plans and the one-time deck option download an editable PowerPoint with real text and shapes you can change, plus a PDF. It is close to the web version, not pixel-identical, so give it a final look before you submit.",
+        a: "Yes. Every plan downloads an editable PowerPoint with real text and shapes you can change, plus a PDF. The free plan does it up to 10 slides, with a small badge. It is close to the web version, not pixel-identical, so give it a final look before you submit.",
       },
       {
         q: "Does it work for long decks?",
@@ -2015,7 +2015,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Can distributors edit the result?",
-        a: "Paid plans and the one-time deck option download an editable PowerPoint with real text and shapes, plus a PDF. Teammates are included on every plan at no charge per person.",
+        a: "Every plan downloads an editable PowerPoint with real text and shapes, plus a PDF; the free one up to 10 slides, with a small badge. Teammates are included on every plan at no charge per person.",
       },
       {
         q: "We present in several languages. Does that work?",

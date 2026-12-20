@@ -165,7 +165,7 @@ export const HOME_PT: HomeCopy = {
     eyebrow: "A BILHETERIA",
     title: "Escolha seu lugar. Os mais baratos são de graça.",
     body: "Comece grátis e mude de plano quando quiser. Todo plano inclui um orçamento mensal de IA que se renova sozinho, e sua equipe vem junto sem custo por pessoa. Os planos pagos são mensais, ou anuais com desconto.",
-    foot: "Os mesmos créditos valem para apresentações, posts para redes sociais, anúncios e sites. No plano Free você faz os quatro com marca d'água; downloads e publicação vêm com um plano pago.",
+    foot: "Os mesmos créditos valem para apresentações, posts para redes sociais, anúncios e sites. No plano Free você faz os quatro com marca d'água e baixa apresentações de até 10 slides; os outros downloads e a publicação vêm com um plano pago.",
     tickets: ["ENTRADA FRANCA", "LUGAR MARCADO", "PRIMEIRA FILA", "A FILA INTEIRA"],
   },
   houseRules: {

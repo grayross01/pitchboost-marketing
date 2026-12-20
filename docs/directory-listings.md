@@ -84,7 +84,7 @@ You can try two of your own slides without an account at pitchboost.ai/tools/red
 **Long description:**
 PitchBoost redesigns existing presentations. Upload a .pptx and it reads every slide, learns your brand from your website (logo, colours, tone), and rebuilds the deck slide by slide with professional layout and typography. Text and chart values are kept; anything the AI cannot trace to your material is removed and listed, so nothing gets invented. You get a shareable link with viewer analytics, a PDF, and an editable PowerPoint. It also builds new pitch decks, proposals and one-pagers from a brief, personalised for a specific prospect, and connects to ChatGPT and Claude through an MCP server.
 
-Free plan: one AI deck a month, up to 10 slides, with a small badge. Starter: $7 a month, 300 credits, decks up to 25 slides, no badge, downloads included. Sharing as a live link is free on every plan; downloading a file takes a paid plan or a one-time $9 per deck. Pro: $29 a month, 2,500 credits, decks up to 60 slides, full analytics, custom domains, API.
+Free plan: one AI deck a month, up to 10 slides, with a small badge. Starter: $7 a month, 300 credits, decks up to 25 slides, no badge, downloads included. The free deck can be shared as a live link or downloaded as a PowerPoint, PDF or Google Slides file, with the badge; one longer deck with no badge is a one-time $9 (up to 25 slides). Pro: $29 a month, 1,500 credits, decks up to 60 slides, full analytics, custom domains, API.
 
 **Categories:** Presentation software; AI presentation maker; Pitch deck software; Sales enablement.
 

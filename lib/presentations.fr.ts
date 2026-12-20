@@ -63,7 +63,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       "Les chiffres qu'il ajoute peuvent être accompagnés d'une source en lien, et tout ce qu'il ne peut pas relier à vos notes ou à une source est signalé pour que vous le vérifiiez.",
       "Les diapositives déjà faites par votre groupe dans Google Slides ou Keynote peuvent être exportées en .pptx et refaites, en gardant chaque diapositive et chaque mot.",
       "Demandez une modification sur une diapositive et les autres restent exactement comme elles étaient.",
-      "Partagez-la gratuitement par un lien de partage ; télécharger un PDF, un PowerPoint ou un fichier Google Slides demande une offre payante ou $9 pour cette seule présentation.",
+      "Partagez-la gratuitement par un lien, ou téléchargez-la en PDF, PowerPoint ou Google Slides, gratuitement jusqu'à 10 diapositives.",
     ],
     examplePrompts: [
       "Un exposé de groupe de 10 minutes sur les causes de la crise de 1929, pour mon cours d'histoire de première, en quatre parties, une par membre du groupe.",
@@ -85,7 +85,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       },
       {
         q: "Combien coûte une présentation ?",
-        a: "L'offre gratuite crée une présentation par IA par mois, jusqu'à 10 diapositives, avec un petit badge, partagée par lien. Pour la télécharger en PDF, PowerPoint ou Google Slides, payez $9 une fois pour cette présentation (jusqu'à 25 diapositives, sans badge) ou choisissez Starter à $7 par mois.",
+        a: "L'offre gratuite crée une présentation par IA par mois, jusqu'à 10 diapositives, avec un petit badge, à partager par lien ou à télécharger en PDF, PowerPoint ou Google Slides. Sans badge ou avec plus de diapositives, payez $9 une fois pour cette présentation (jusqu'à 25 diapositives) ou choisissez Starter à $7 par mois.",
       },
       {
         q: "Pourquoi ne pas simplement demander à ChatGPT, ou utiliser Gamma ?",
@@ -176,7 +176,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       },
       {
         q: "Puis-je modifier une diapositive sans refaire tout le cours ?",
-        a: "Oui. Demandez à l'IA un exemple plus difficile ou une définition plus simple sur une diapositive, et toutes les autres restent telles quelles. Vous pouvez aussi modifier vous-même n'importe quelle diapositive ; le PowerPoint modifiable, avec de vraies zones de texte, est inclus dans une offre payante ou avec l'option à $9 pour une présentation.",
+        a: "Oui. Demandez à l'IA un exemple plus difficile ou une définition plus simple sur une diapositive, et toutes les autres restent telles quelles. Vous pouvez aussi modifier vous-même n'importe quelle diapositive, dans PitchBoost ou dans le PowerPoint modifiable, qui a de vraies zones de texte.",
       },
       {
         q: "Puis-je enseigner en espagnol, en arabe ou dans une autre langue ?",
@@ -275,11 +275,11 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       },
       {
         q: "Mon directeur veut des modifications sur trois diapositives. Dois-je tout recommencer ?",
-        a: "Non. Demandez à l'IA de modifier chacune de ces diapositives et les autres restent exactement comme elles étaient, ou modifiez-les vous-même. Pour la version que vous présenterez, une offre payante ou l'option à $9 vous donne le PowerPoint modifiable, avec de vraies zones de texte et de courtes notes de l'orateur.",
+        a: "Non. Demandez à l'IA de modifier chacune de ces diapositives et les autres restent exactement comme elles étaient, ou modifiez-les vous-même. Pour la version que vous présenterez, téléchargez le PowerPoint modifiable, avec de vraies zones de texte et de courtes notes de l'orateur ; au-delà de 10 diapositives, il demande une offre payante ou l'option à $9.",
       },
       {
         q: "Combien coûte une présentation de soutenance ?",
-        a: "Une soutenance dépasse généralement l'offre gratuite, qui crée une présentation par IA par mois jusqu'à 10 diapositives, partagée par lien avec un petit badge. Le plus simple : $9 une fois, pour cette présentation jusqu'à 25 diapositives, sans badge, avec tous les téléchargements (PDF, PowerPoint et Google Slides). Starter ($7 par mois) et Pro ($29 par mois) incluent aussi les téléchargements.",
+        a: "Une soutenance dépasse généralement l'offre gratuite, qui crée une présentation par IA par mois jusqu'à 10 diapositives, avec un petit badge. Le plus simple : $9 une fois, pour cette présentation jusqu'à 25 diapositives, sans badge, avec tous les téléchargements (PDF, PowerPoint et Google Slides). Starter ($7 par mois) et Pro ($29 par mois) incluent aussi les téléchargements.",
       },
       {
         q: "ChatGPT ne peut-il pas faire ça ?",
@@ -481,7 +481,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       },
       {
         q: "Le formateur peut-il modifier des choses avant la session ?",
-        a: "Oui. Demandez à l'IA de modifier une diapositive et le reste ne bouge pas, ou modifiez n'importe quelle diapositive à la main. Avec une offre payante ou $9 pour cette présentation, le formateur obtient un PowerPoint modifiable avec de vraies zones de texte et de courtes notes de l'orateur pour animer la salle.",
+        a: "Oui. Demandez à l'IA de modifier une diapositive et le reste ne bouge pas, ou modifiez n'importe quelle diapositive à la main. Le formateur obtient un PowerPoint modifiable avec de vraies zones de texte et de courtes notes de l'orateur pour animer la salle : gratuit jusqu'à 10 diapositives, puis avec une offre payante ou pour $9.",
       },
       {
         q: "Nous avons déjà un outil d'IA généraliste. Pourquoi celui-ci ?",
@@ -558,7 +558,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       "Le logo, les couleurs et les polices de votre entreprise sur chaque diapositive, pour que le point ait l'air de venir de l'entreprise et pas d'un tableur.",
       "La présentation du trimestre dernier, importée telle quelle, revient avec un nouveau design, une diapositive pour chaque diapositive d'origine, les chiffres intacts.",
       "Quand un chiffre change la veille, modifiez cette seule diapositive en le demandant, et le reste ne bouge pas.",
-      "PDF, PowerPoint ou Google Slides pour la pré-lecture, avec une offre payante ou pour $9 une fois.",
+      "PDF, PowerPoint ou Google Slides pour la pré-lecture, gratuitement jusqu'à 10 diapositives.",
     ],
     examplePrompts: [
       "Rapport marketing mensuel pour le comité de direction : 1 240 leads pour un objectif de 1 100, coût par lead passé de $48 à $41, et le webinaire a déçu.",
@@ -674,7 +674,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       },
       {
         q: "Combien cela coûte-t-il chaque trimestre ?",
-        a: "L'offre gratuite couvre une présentation par IA par mois (jusqu'à 10 diapositives, un petit badge, partagée par lien), ce qui suffit pour un point mensuel si un lien convient à vos investisseurs. Les fichiers demandent une offre payante, Starter à $7 par mois ou Pro à $29, ou $9 une fois pour finaliser un reporting jusqu'à 25 diapositives, sans badge, avec tous les téléchargements.",
+        a: "L'offre gratuite couvre une présentation par IA par mois (jusqu'à 10 diapositives, un petit badge, par lien ou en fichier), ce qui suffit pour un point mensuel court. Pour un reporting plus long et sans badge, choisissez Starter à $7 par mois ou Pro à $29, ou payez $9 une fois pour un reporting jusqu'à 25 diapositives.",
       },
       {
         q: "Gamma ou ChatGPT pourraient le rédiger. Pourquoi PitchBoost ?",
@@ -765,7 +765,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       },
       {
         q: "Quel fichier envoyer aux organisateurs ?",
-        a: "Celui qu'ils demandent : un PDF, un PowerPoint fidèle à l'identique, un PowerPoint modifiable avec de vraies zones de texte, ou Google Slides. Les téléchargements demandent une offre payante (Starter à $7 par mois, Pro à $29) ou $9 une fois pour cette seule présentation.",
+        a: "Celui qu'ils demandent : un PDF, un PowerPoint fidèle à l'identique, un PowerPoint modifiable avec de vraies zones de texte, ou Google Slides. Les téléchargements sont gratuits jusqu'à 10 diapositives, avec un petit badge ; au-delà, ils demandent une offre payante (Starter à $7 par mois, Pro à $29) ou $9 une fois pour cette seule présentation.",
       },
       {
         q: "Puis-je donner l'intervention dans une autre langue ?",

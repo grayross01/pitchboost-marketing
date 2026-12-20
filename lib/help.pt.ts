@@ -174,8 +174,8 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
     "slug": "download-powerpoint-or-pdf",
     "category": "output",
     "title": "Como baixar sua apresentação como PowerPoint ou PDF",
-    "metaDescription": "Baixe uma apresentação como PowerPoint editável, PowerPoint com aparência exata ou PDF em qualquer plano pago ou por US$ 9 a apresentação. Onde estão os botões e qual arquivo escolher.",
-    "answer": "Abra a tela de compartilhamento da apresentação e use os botões de download: \"Baixar PowerPoint\" fornece um .pptx com aparência exata onde cada slide é uma imagem da apresentação web, \"PowerPoint editável\" fornece um .pptx com a mesma aparência da apresentação web, com cada palavra como uma caixa de texto real do PowerPoint que você pode alterar, e \"PDF\" fornece uma página por slide. Downloads vêm com todos os planos pagos. No plano gratuito, compartilhar a apresentação como link ao vivo continua grátis, e você pode liberar os downloads de uma apresentação com um pagamento único de US$ 9 (decks de até 25 slides), que também remove o selo.",
+    "metaDescription": "Baixe uma apresentação como PowerPoint editável, PowerPoint com aparência exata ou PDF, grátis até 10 slides. Onde estão os botões e qual arquivo escolher.",
+    "answer": "Abra a tela de compartilhamento da apresentação e use os botões de download: \"Baixar PowerPoint\" fornece um .pptx com aparência exata onde cada slide é uma imagem da apresentação web, \"PowerPoint editável\" fornece um .pptx com a mesma aparência da apresentação web, com cada palavra como uma caixa de texto real do PowerPoint que você pode alterar, e \"PDF\" fornece uma página por slide. No plano gratuito, uma apresentação de até 10 slides tem download grátis, com um pequeno selo do PitchBoost em cada slide. Os planos pagos baixam apresentações mais longas e sem selo, assim como um pagamento único por uma apresentação (US$ 9 até 25 slides, US$ 19 até 60).",
     "steps": [
       {
         "title": "Abra a apresentação",
@@ -200,7 +200,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       {
         "heading": "O selo",
         "paragraphs": [
-          "No plano gratuito, cada slide carrega um pequeno selo \"Powered by PitchBoost\", inclusive no link ao vivo. O Starter ($7 por mês) remove o selo de todas as apresentações e exportações, e você também pode removê-lo de uma única apresentação com uma compra única de US$ 9 na tela de compartilhamento, que também libera os downloads dessa apresentação."
+          "No plano gratuito, cada slide carrega um pequeno selo \"Powered by PitchBoost\", inclusive no link ao vivo. O Starter ($7 por mês) remove o selo de todas as apresentações e exportações, e você também pode removê-lo de uma única apresentação com uma compra única de US$ 9 na tela de compartilhamento, que também libera os downloads de uma apresentação mais longa."
         ]
       }
     ],
@@ -403,7 +403,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       {
         "heading": "Os planos",
         "paragraphs": [
-          "Free: 150 créditos por mês, um negócio, apresentações de até 10 slides com um pequeno selo, um link ao vivo compartilhável com análises completas dos visualizadores e modelos salvos. Baixar um arquivo exige um plano pago ou um pagamento único de US$ 9 por essa apresentação. Não precisa de cartão.",
+          "Free: 150 créditos por mês, um negócio, apresentações de até 10 slides com um pequeno selo, um link ao vivo compartilhável com análises completas dos visualizadores e modelos salvos. Os downloads em PowerPoint, PDF e Google Slides estão incluídos, com o selo. Não precisa de cartão.",
           "Starter, $7 por mês: mais créditos de IA, 300 por mês, negócios ilimitados, apresentações de até 25 slides, sem selo em lugar nenhum, downloads em PowerPoint, PDF e Google Slides, pacotes extras.",
           "Pro, $29 por mês: ainda mais créditos de IA, 1.500 por mês, apresentações de até 60 slides, domínios personalizados, acesso à API e ao MCP.",
           "Business, $79 por mês: nossa maior cota de créditos de IA, 4.400 por mês, exportação de análises e envio a partir do seu próprio domínio.",

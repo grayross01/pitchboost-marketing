@@ -174,8 +174,8 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
     "slug": "download-powerpoint-or-pdf",
     "category": "output",
     "title": "Cómo descargar tu presentación como PowerPoint o PDF",
-    "metaDescription": "Descarga una presentación como PowerPoint editable, PowerPoint de aspecto exacto o PDF con cualquier plan de pago o por $9 cada una. Dónde están los botones y qué elegir.",
-    "answer": "Abre la pantalla de compartir de la presentación y usa los botones de descarga: \"Descargar PowerPoint\" te da un .pptx de aspecto exacto donde cada diapositiva es una imagen de la presentación web, \"PowerPoint editable\" te da un .pptx que se ve como la presentación web, con cada palabra como un cuadro de texto real de PowerPoint que puedes cambiar, y \"PDF\" te da una página por diapositiva. Las descargas vienen con todos los planes de pago. En el plan gratuito, compartir la presentación como enlace en vivo sigue siendo gratis, y puedes desbloquear las descargas de una presentación con un pago único de $9 (presentaciones de hasta 25 diapositivas), que además quita la insignia.",
+    "metaDescription": "Descarga una presentación como PowerPoint editable, PowerPoint de aspecto exacto o PDF, gratis hasta 10 diapositivas. Dónde están los botones y qué elegir.",
+    "answer": "Abre la pantalla de compartir de la presentación y usa los botones de descarga: \"Descargar PowerPoint\" te da un .pptx de aspecto exacto donde cada diapositiva es una imagen de la presentación web, \"PowerPoint editable\" te da un .pptx que se ve como la presentación web, con cada palabra como un cuadro de texto real de PowerPoint que puedes cambiar, y \"PDF\" te da una página por diapositiva. En el plan gratuito, una presentación de hasta 10 diapositivas se descarga gratis, con una pequeña insignia de PitchBoost en cada diapositiva. Los planes de pago descargan presentaciones más largas y sin insignia, igual que un pago único por una presentación ($9 hasta 25 diapositivas, $19 hasta 60).",
     "steps": [
       {
         "title": "Abre la presentación",
@@ -200,7 +200,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       {
         "heading": "La insignia",
         "paragraphs": [
-          "En el plan gratuito, cada diapositiva lleva una pequeña insignia \"Powered by PitchBoost\", también en el enlace en vivo. Starter ($7 al mes) la elimina de cada presentación y exportación, y también puedes eliminarla de una sola presentación con una compra única de $9 desde la pantalla de compartir, que además desbloquea las descargas de esa presentación."
+          "En el plan gratuito, cada diapositiva lleva una pequeña insignia \"Powered by PitchBoost\", también en el enlace en vivo. Starter ($7 al mes) la elimina de cada presentación y exportación, y también puedes eliminarla de una sola presentación con una compra única de $9 desde la pantalla de compartir, que además abre las descargas de una presentación más larga."
         ]
       }
     ],
@@ -403,7 +403,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       {
         "heading": "Los planes",
         "paragraphs": [
-          "Free: 150 créditos al mes, un negocio, presentaciones de hasta 10 diapositivas con una pequeña insignia, un enlace en vivo para compartir con analíticas completas de visualización y plantillas guardadas. Descargar un archivo requiere un plan de pago o un pago único de $9 por esa presentación. No se requiere tarjeta.",
+          "Free: 150 créditos al mes, un negocio, presentaciones de hasta 10 diapositivas con una pequeña insignia, un enlace en vivo para compartir con analíticas completas de visualización y plantillas guardadas. Las descargas en PowerPoint, PDF y Google Slides están incluidas, con la insignia. No se requiere tarjeta.",
           "Starter, $7 al mes: más créditos de IA, 300 al mes, negocios ilimitados, presentaciones de hasta 25 diapositivas, sin insignia en ningún lugar, descargas de PowerPoint, PDF y Google Slides, paquetes adicionales.",
           "Pro, $29 al mes: aún más créditos de IA, 1,500 al mes, presentaciones de hasta 60 diapositivas, dominios personalizados, acceso a la API y al MCP.",
           "Business, $79 al mes: nuestra mayor asignación de créditos de IA, 4,400 al mes, exportación de analíticas y envío desde tu propio dominio.",

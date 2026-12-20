@@ -63,7 +63,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       "Las cifras que agrega pueden llevar su fuente enlazada, y lo que no pueda rastrear hasta tus notas o una fuente se marca para que lo revises.",
       "Las diapositivas que tu grupo ya hizo en Google Slides o Keynote se pueden exportar a .pptx y rediseñar, conservando cada diapositiva y cada palabra.",
       "Pide un cambio en una diapositiva y las demás quedan exactamente como estaban.",
-      "Compártela como enlace gratis; descargar un PDF, un PowerPoint o un archivo de Google Slides requiere un plan de pago o $9 por esa presentación.",
+      "Compártela como enlace gratis o descárgala en PDF, PowerPoint o Google Slides, gratis hasta 10 diapositivas.",
     ],
     examplePrompts: [
       "Presentación grupal de 10 minutos sobre las causas de la Gran Depresión para Historia Universal de 5.º de secundaria, en cuatro partes, una por integrante.",
@@ -85,7 +85,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       },
       {
         q: "¿Cuánto cuesta una presentación?",
-        a: "El plan gratuito crea una presentación con IA al mes, de hasta 10 diapositivas, con una pequeña insignia y compartida como enlace. Para descargarla en PDF, PowerPoint o Google Slides, paga $9 una sola vez por esa presentación (hasta 25 diapositivas, sin insignia) o elige Starter a $7 al mes.",
+        a: "El plan gratuito crea una presentación con IA al mes, de hasta 10 diapositivas, con una pequeña insignia, para compartir como enlace o descargar en PDF, PowerPoint o Google Slides. Sin insignia o con más diapositivas, paga $9 una sola vez por esa presentación (hasta 25 diapositivas) o elige Starter a $7 al mes.",
       },
       {
         q: "¿Por qué no preguntarle a ChatGPT, o usar Gamma?",
@@ -176,7 +176,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       },
       {
         q: "¿Puedo cambiar una diapositiva sin rehacer toda la clase?",
-        a: "Sí. Pídele a la IA un ejemplo más difícil o una definición más sencilla en una diapositiva, y todas las demás quedan como estaban. También puedes editar cualquier diapositiva tú mismo; el PowerPoint editable, con cuadros de texto reales, viene con un plan de pago o con la opción de $9 por una presentación.",
+        a: "Sí. Pídele a la IA un ejemplo más difícil o una definición más sencilla en una diapositiva, y todas las demás quedan como estaban. También puedes editar cualquier diapositiva tú mismo, en PitchBoost o en el PowerPoint editable, que tiene cuadros de texto reales.",
       },
       {
         q: "¿Puedo dar la clase en inglés, árabe u otro idioma?",
@@ -274,11 +274,11 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       },
       {
         q: "Mi director de tesis quiere cambios en tres diapositivas. ¿Empiezo de nuevo?",
-        a: "No. Pídele a la IA que cambie cada una de esas diapositivas y el resto queda exactamente como estaba, o edítalas tú. Para la versión que vas a presentar, un plan de pago o la opción de $9 te da el PowerPoint editable, con cuadros de texto reales y notas del orador breves incluidas.",
+        a: "No. Pídele a la IA que cambie cada una de esas diapositivas y el resto queda exactamente como estaba, o edítalas tú. Para la versión que vas a presentar, descarga el PowerPoint editable, con cuadros de texto reales y notas del orador breves incluidas; si pasa de 10 diapositivas, necesita un plan de pago o la opción de $9.",
       },
       {
         q: "¿Cuánto cuesta una presentación de defensa?",
-        a: "Una defensa suele superar el plan gratuito, que crea una presentación con IA al mes de hasta 10 diapositivas, compartida como enlace con una pequeña insignia. Lo más simple es pagar $9 una sola vez: esa presentación de hasta 25 diapositivas, sin insignia y con todas las descargas (PDF, PowerPoint y Google Slides). Starter ($7 al mes) y Pro ($29 al mes) también incluyen descargas.",
+        a: "Una defensa suele superar el plan gratuito, que crea una presentación con IA al mes de hasta 10 diapositivas, con una pequeña insignia. Lo más simple es pagar $9 una sola vez: esa presentación de hasta 25 diapositivas, sin insignia y con todas las descargas (PDF, PowerPoint y Google Slides). Starter ($7 al mes) y Pro ($29 al mes) también incluyen descargas.",
       },
       {
         q: "¿No puede hacer esto ChatGPT?",
@@ -479,7 +479,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       },
       {
         q: "¿El capacitador puede hacer cambios antes de la sesión?",
-        a: "Sí. Pídele a la IA que cambie una diapositiva y el resto se queda como está, o edita cualquier diapositiva a mano. Con un plan de pago o $9 por esa presentación, el capacitador recibe un PowerPoint editable con cuadros de texto reales y notas del orador breves para conducir la sesión.",
+        a: "Sí. Pídele a la IA que cambie una diapositiva y el resto se queda como está, o edita cualquier diapositiva a mano. El capacitador recibe un PowerPoint editable con cuadros de texto reales y notas del orador breves para conducir la sesión: gratis hasta 10 diapositivas y, más allá, con un plan de pago o por $9.",
       },
       {
         q: "Ya tenemos una herramienta de IA general. ¿Por qué esta?",
@@ -556,7 +556,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       "El logo, los colores y las fuentes de tu empresa en cada diapositiva, para que la actualización parezca salida de la empresa y no de una hoja de cálculo.",
       "La presentación del trimestre pasado, subida tal como está, vuelve rediseñada con una diapositiva por cada diapositiva original y las cifras intactas.",
       "Si una cifra cambia la noche anterior, pide el cambio en esa diapositiva y el resto se queda como estaba.",
-      "PDF, PowerPoint o Google Slides para la lectura previa, con un plan de pago o con un pago único de $9.",
+      "PDF, PowerPoint o Google Slides para la lectura previa, gratis hasta 10 diapositivas.",
     ],
     examplePrompts: [
       "Informe mensual de marketing para la dirección: 1240 leads frente a una meta de 1100, costo por lead de $48 a $41 y un webinar por debajo de lo esperado.",
@@ -671,7 +671,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       },
       {
         q: "¿Cuánto cuesta cada trimestre?",
-        a: "El plan gratuito cubre una presentación con IA al mes (hasta 10 diapositivas, una pequeña insignia, compartida como enlace), lo que alcanza para una actualización mensual si a tus inversores les basta un enlace. Los archivos requieren un plan de pago, Starter a $7 al mes o Pro a $29, o $9 una sola vez para terminar una actualización de hasta 25 diapositivas, sin insignia y con todas las descargas.",
+        a: "El plan gratuito cubre una presentación con IA al mes (hasta 10 diapositivas, una pequeña insignia, como enlace o como archivo), lo que alcanza para una actualización mensual corta. Para una más larga y sin insignia, elige Starter a $7 al mes o Pro a $29, o paga $9 una sola vez por una actualización de hasta 25 diapositivas.",
       },
       {
         q: "Gamma o ChatGPT podrían hacer un borrador. ¿Por qué PitchBoost?",
@@ -762,7 +762,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       },
       {
         q: "¿Qué archivo les envío a los organizadores?",
-        a: "El que te pidan: un PDF, un PowerPoint de aspecto exacto, un PowerPoint editable con cuadros de texto reales o Google Slides. Las descargas requieren un plan de pago (Starter a $7 al mes, Pro a $29) o $9 una sola vez por esa presentación.",
+        a: "El que te pidan: un PDF, un PowerPoint de aspecto exacto, un PowerPoint editable con cuadros de texto reales o Google Slides. Las descargas son gratis hasta 10 diapositivas, con una pequeña insignia; más allá requieren un plan de pago (Starter a $7 al mes, Pro a $29) o $9 una sola vez por esa presentación.",
       },
       {
         q: "¿Puedo dar la charla en otro idioma?",

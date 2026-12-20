@@ -196,9 +196,9 @@ export const HELP_ARTICLES: HelpArticle[] = [
     category: "output",
     title: "How to download your deck as PowerPoint or PDF",
     metaDescription:
-      "Download a deck as an editable PowerPoint, an exact-look PowerPoint, or a PDF on any paid plan or for $9 a deck. Where the buttons are and which file to pick.",
+      "Download a deck as an editable PowerPoint, an exact-look PowerPoint, or a PDF, free up to 10 slides. Where the buttons are and which file to pick.",
     answer:
-      "Open the deck's share screen and use the download buttons: \"Download PowerPoint\" gives you an exact-look .pptx where each slide is an image of the web deck, \"Editable PowerPoint\" gives you a .pptx that looks like the web deck, with every word as a real PowerPoint text box you can change, and \"PDF\" gives you one page per slide. Downloads come with every paid plan. On the free plan, sharing the deck as a live link stays free, and you can unlock the downloads for one deck with a one-time $9 (decks up to 25 slides), which also removes the badge.",
+      "Open the deck's share screen and use the download buttons: \"Download PowerPoint\" gives you an exact-look .pptx where each slide is an image of the web deck, \"Editable PowerPoint\" gives you a .pptx that looks like the web deck, with every word as a real PowerPoint text box you can change, and \"PDF\" gives you one page per slide. On the free plan a deck of up to 10 slides downloads free, with a small PitchBoost badge on each slide. Paid plans download longer decks with no badge, and so does a one-time payment for one deck ($9 up to 25 slides, $19 up to 60).",
     steps: [
       {
         title: "Open the deck",
@@ -223,7 +223,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       {
         heading: "The badge",
         paragraphs: [
-          "On the free plan, every slide carries a small \"Powered by PitchBoost\" badge, including the live link. Starter ($7 a month) removes it from every deck and export, and you can also remove it from a single deck with a one-time $9 purchase from the share screen, which unlocks that deck's downloads too.",
+          "On the free plan, every slide carries a small \"Powered by PitchBoost\" badge, including the live link. Starter ($7 a month) removes it from every deck and export, and you can also remove it from a single deck with a one-time $9 purchase from the share screen, which also opens the downloads of a longer deck.",
         ],
       },
     ],
@@ -422,7 +422,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       {
         heading: "The plans",
         paragraphs: [
-          "Free: 150 credits a month, one deal, decks up to 10 slides with a small badge, a shareable live link with full viewer analytics and saved templates. Downloading a file takes a paid plan or a one-time $9 for that deck. No card required.",
+          "Free: 150 credits a month, one deal, decks up to 10 slides with a small badge, a shareable live link with full viewer analytics and saved templates. The PowerPoint, PDF and Google Slides downloads are included, with the badge. No card required.",
           "Starter, $7 a month: more AI credits, 300 a month, unlimited deals, decks up to 25 slides, no badge anywhere, PowerPoint, PDF and Google Slides downloads, top-up packs.",
           "Pro, $29 a month: even more AI credits, 1,500 a month, decks up to 60 slides, custom domains, API and MCP access.",
           "Business, $79 a month: our largest AI credit allowance, 4,400 a month, analytics export, and sending from your own domain.",
