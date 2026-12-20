@@ -42,7 +42,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 credits a month (1 AI deck)",
         "Decks up to 10 slides",
-        "Share as a live link, with badge",
+        "Live link, PowerPoint and PDF, with badge",
         "Full viewer analytics and saved templates",
         "Research and fact checking included",
         "Your team, at no charge per person",
@@ -104,7 +104,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 créditos al mes (1 presentación con IA)",
         "Presentaciones de hasta 10 diapositivas",
-        "Comparte como enlace en vivo, con insignia",
+        "Enlace en vivo, PowerPoint y PDF, con insignia",
         "Analíticas completas de visualización y plantillas guardadas",
         "Investigación y verificación de datos incluidas",
         "Tu equipo, sin costo por persona",
@@ -166,7 +166,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 créditos por mês (1 apresentação com IA)",
         "Apresentações de até 10 slides",
-        "Compartilhe como link ao vivo, com selo",
+        "Link ao vivo, PowerPoint e PDF, com selo",
         "Análises completas dos visualizadores e modelos salvos",
         "Pesquisa e checagem de fatos incluídas",
         "Sua equipe, sem custo por pessoa",
@@ -228,7 +228,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 crédits par mois (1 présentation IA)",
         "Présentations jusqu'à 10 diapositives",
-        "Partage par lien en direct, avec badge",
+        "Lien en direct, PowerPoint et PDF, avec badge",
         "Statistiques de lecture complètes et modèles enregistrés",
         "Recherche et vérification des faits incluses",
         "Votre équipe, sans frais par personne",
@@ -290,7 +290,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 رصيدًا شهريًا (عرض واحد بالذكاء الاصطناعي)",
         "عروض حتى 10 شرائح",
-        "مشاركة برابط منشور، مع شارة",
+        "رابط منشور وملفا PowerPoint وPDF، مع شارة",
         "تحليلات كاملة للمشاهدين وقوالب محفوظة",
         "البحث والتحقق من الحقائق مشمولان",
         "فريقك، دون رسوم عن كل شخص",
@@ -352,7 +352,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 Credits im Monat (1 KI-Präsentation)",
         "Präsentationen bis 10 Folien",
-        "Teilen als Live-Link, mit Badge",
+        "Live-Link, PowerPoint und PDF, mit Badge",
         "Volle Aufrufstatistiken und gespeicherte Vorlagen",
         "Recherche und Faktencheck inklusive",
         "Dein Team, ohne Aufpreis pro Person",

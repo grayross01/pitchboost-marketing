@@ -64,7 +64,7 @@ export const COMPETITORS: Competitor[] = [
     competitorSummary: "Gamma is one of the most popular AI presentation tools, making decks, documents and simple websites from a prompt. It imports PowerPoint and PDF files, which Gamma 5 (October 2026) improved. It works from ChatGPT and Claude, exports to PowerPoint, PDF and Google Slides on every plan (with Gamma branding on Free), and puts detailed analytics and custom branding on Pro.",
     pitchboostPricing: "Free plan. $9 once to finish a single deck. Starter $7/mo. Pro $29/mo. Business $79/mo.",
     competitorPricing: "Free: 400 credits at signup. Plus: $9/seat/mo billed yearly. Pro: $18/seat/mo billed yearly. Ultra: $90/seat/mo billed yearly. Monthly billing costs more.",
-    specs: [{"label": "Free plan", "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge", "competitor": "400 credits at signup, up to 10 slides per prompt, Gamma branding on exports"}, {"label": "First paid option", "pitchboost": "$9 once for one deck (up to 25 slides), or Starter at $7/mo", "competitor": "Plus, $9/seat/mo billed yearly: 1,000 credits a month, branding removed"}, {"label": "Upload an existing deck and redesign it", "pitchboost": "Yes, .pptx or PDF, one slide per source slide, every figure kept and checked", "competitor": "Imports .pptx and PDF (Gamma 5); the result becomes a Gamma you edit and export from there"}, {"label": "Brand from your website", "pitchboost": "Yes, logo, colours and fonts pulled from your site", "competitor": "Custom branding on Pro, set up by hand"}, {"label": "Fact check against your own material", "pitchboost": "Yes, untraceable figures are flagged or removed before you present", "competitor": "No"}, {"label": "PowerPoint export", "pitchboost": "Exact-look slides or an editable PowerPoint with real text boxes; paid plans or $9 for one deck", "competitor": "Every plan; Gamma's help notes exports follow Present Mode, the slide master comes out blank and Google Slides may swap fonts"}, {"label": "Right-to-left languages", "pitchboost": "Arabic, Persian, Hebrew and Urdu decks, right-to-left in the editable PowerPoint too", "competitor": "Supported; Gamma's help says mixed right-to-left and left-to-right text may need manual fixes"}, {"label": "Viewer analytics", "pitchboost": "Full, on every plan", "competitor": "Detailed analytics on Pro"}, {"label": "AI assistants", "pitchboost": "ChatGPT app (free ChatGPT accounts included), MCP server, Claude", "competitor": "ChatGPT app, Claude connector, MCP server and API"}],
+    specs: [{"label": "Free plan", "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge", "competitor": "400 credits at signup, up to 10 slides per prompt, Gamma branding on exports"}, {"label": "First paid option", "pitchboost": "$9 once for one deck (up to 25 slides), or Starter at $7/mo", "competitor": "Plus, $9/seat/mo billed yearly: 1,000 credits a month, branding removed"}, {"label": "Upload an existing deck and redesign it", "pitchboost": "Yes, .pptx or PDF, one slide per source slide, every figure kept and checked", "competitor": "Imports .pptx and PDF (Gamma 5); the result becomes a Gamma you edit and export from there"}, {"label": "Brand from your website", "pitchboost": "Yes, logo, colours and fonts pulled from your site", "competitor": "Custom branding on Pro, set up by hand"}, {"label": "Fact check against your own material", "pitchboost": "Yes, untraceable figures are flagged or removed before you present", "competitor": "No"}, {"label": "PowerPoint export", "pitchboost": "Exact-look slides or an editable PowerPoint with real text boxes; free up to 10 slides with a small badge", "competitor": "Every plan; Gamma's help notes exports follow Present Mode, the slide master comes out blank and Google Slides may swap fonts"}, {"label": "Right-to-left languages", "pitchboost": "Arabic, Persian, Hebrew and Urdu decks, right-to-left in the editable PowerPoint too", "competitor": "Supported; Gamma's help says mixed right-to-left and left-to-right text may need manual fixes"}, {"label": "Viewer analytics", "pitchboost": "Full, on every plan", "competitor": "Detailed analytics on Pro"}, {"label": "AI assistants", "pitchboost": "ChatGPT app (free ChatGPT accounts included), MCP server, Claude", "competitor": "ChatGPT app, Claude connector, MCP server and API"}],
     updated: "2026-10-22",
     pricingUrl: "https://gamma.app/pricing",
     altSlug: "gamma",
@@ -145,7 +145,7 @@ export const COMPETITORS: Competitor[] = [
     competitorSummary: "Beautiful.ai is a presentation tool known for its Smart Slide technology, which automatically adjusts layouts as you add content. It's popular for brand-consistent business presentations, with strong team plan features for collaboration and brand controls.",
     pitchboostPricing: "Free plan. Starter $7/mo. Pro $29/mo. Business $79/mo.",
     competitorPricing: "No free plan (14-day trial). Pro: about $12/mo billed annually, $45 monthly. Team: $40/user/mo.",
-    specs: [{"label": "Free plan", "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge", "competitor": "None; 14-day trial, card required"}, {"label": "First paid tier", "pitchboost": "Starter, $7/mo: 300 credits, 25 slides, no badge", "competitor": "Pro, about $12/mo billed annually ($45 monthly)"}, {"label": "Badge removal", "pitchboost": "Starter and up, every deck; or $9 per deck (up to 25 slides)", "competitor": "Not applicable, no free tier"}, {"label": "Upload an existing deck and rebuild it", "pitchboost": "Yes, from .pptx, one slide per source slide", "competitor": "Imports .pptx into Smart Slides; layout is redone slide by slide by you"}, {"label": "Brand from your website", "pitchboost": "Yes, logo, colours and tone pulled from your site", "competitor": "Custom brand styling set up by hand"}, {"label": "Fact check against your own material", "pitchboost": "Yes, invented figures are removed before you see the deck", "competitor": "No"}, {"label": "PowerPoint export", "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link", "competitor": "Yes"}, {"label": "Viewer analytics", "pitchboost": "Full, on every plan", "competitor": "Yes"}, {"label": "API and MCP for AI assistants", "pitchboost": "Pro; a no-account sample tool for ChatGPT and Claude", "competitor": "No public API"}],
+    specs: [{"label": "Free plan", "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge", "competitor": "None; 14-day trial, card required"}, {"label": "First paid tier", "pitchboost": "Starter, $7/mo: 300 credits, 25 slides, no badge", "competitor": "Pro, about $12/mo billed annually ($45 monthly)"}, {"label": "Badge removal", "pitchboost": "Starter and up, every deck; or $9 per deck (up to 25 slides)", "competitor": "Not applicable, no free tier"}, {"label": "Upload an existing deck and rebuild it", "pitchboost": "Yes, from .pptx, one slide per source slide", "competitor": "Imports .pptx into Smart Slides; layout is redone slide by slide by you"}, {"label": "Brand from your website", "pitchboost": "Yes, logo, colours and tone pulled from your site", "competitor": "Custom brand styling set up by hand"}, {"label": "Fact check against your own material", "pitchboost": "Yes, invented figures are removed before you see the deck", "competitor": "No"}, {"label": "PowerPoint export", "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck", "competitor": "Yes"}, {"label": "Viewer analytics", "pitchboost": "Full, on every plan", "competitor": "Yes"}, {"label": "API and MCP for AI assistants", "pitchboost": "Pro; a no-account sample tool for ChatGPT and Claude", "competitor": "No public API"}],
     updated: "2026-09-12",
     pricingUrl: "https://www.beautiful.ai/pricing",
     altSlug: "beautiful-ai",
@@ -219,7 +219,7 @@ export const COMPETITORS: Competitor[] = [
     competitorSummary: "Pitch is a presentation platform designed for collaborative teams. It offers AI presentation creation, templates, branded sharing links with analytics, and pitch rooms. It's well-regarded for its design quality and team workspace features.",
     pitchboostPricing: "Free plan. Starter $7/mo. Pro $29/mo. Business $79/mo.",
     competitorPricing: "Free plan. Plus: about $13 to $15/mo. Team: $19 to $23 per seat. Business: $25 to $30 per seat.",
-    specs: [{"label": "Free plan", "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge", "competitor": "Unlimited presentations, 100 one-time AI credits, branded links and PDF, no PowerPoint export"}, {"label": "First paid tier", "pitchboost": "Starter, $7/mo: 300 credits, 25 slides, no badge", "competitor": "Plus, about $13 to $15/mo: unbranded, PowerPoint export, custom fonts"}, {"label": "Badge removal", "pitchboost": "Starter and up, every deck; or $9 per deck (up to 25 slides)", "competitor": "Plus and up"}, {"label": "Upload an existing deck and rebuild it", "pitchboost": "Yes, from .pptx, one slide per source slide", "competitor": "Imports .pptx; redesign is manual with templates"}, {"label": "Brand from your website", "pitchboost": "Yes, logo, colours and tone pulled from your site", "competitor": "Brand kit set up by hand"}, {"label": "Fact check against your own material", "pitchboost": "Yes, invented figures are removed before you see the deck", "competitor": "No"}, {"label": "PowerPoint export", "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link", "competitor": "Paid plans only"}, {"label": "Viewer analytics", "pitchboost": "Full, on every plan", "competitor": "Paid plans"}, {"label": "API and MCP for AI assistants", "pitchboost": "Pro; a no-account sample tool for ChatGPT and Claude", "competitor": "No"}],
+    specs: [{"label": "Free plan", "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge", "competitor": "Unlimited presentations, 100 one-time AI credits, branded links and PDF, no PowerPoint export"}, {"label": "First paid tier", "pitchboost": "Starter, $7/mo: 300 credits, 25 slides, no badge", "competitor": "Plus, about $13 to $15/mo: unbranded, PowerPoint export, custom fonts"}, {"label": "Badge removal", "pitchboost": "Starter and up, every deck; or $9 per deck (up to 25 slides)", "competitor": "Plus and up"}, {"label": "Upload an existing deck and rebuild it", "pitchboost": "Yes, from .pptx, one slide per source slide", "competitor": "Imports .pptx; redesign is manual with templates"}, {"label": "Brand from your website", "pitchboost": "Yes, logo, colours and tone pulled from your site", "competitor": "Brand kit set up by hand"}, {"label": "Fact check against your own material", "pitchboost": "Yes, invented figures are removed before you see the deck", "competitor": "No"}, {"label": "PowerPoint export", "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck", "competitor": "Paid plans only"}, {"label": "Viewer analytics", "pitchboost": "Full, on every plan", "competitor": "Paid plans"}, {"label": "API and MCP for AI assistants", "pitchboost": "Pro; a no-account sample tool for ChatGPT and Claude", "competitor": "No"}],
     updated: "2026-09-12",
     pricingUrl: "https://pitch.com/pricing",
     altSlug: "pitch",
@@ -293,7 +293,7 @@ export const COMPETITORS: Competitor[] = [
     competitorSummary: "Tome is now an AI sales assistant focused on account research, meeting preparation, and deal personalization, under the tagline 'make deals, not decks.' It scans company data, CRM records, and call notes to brief sales teams before a meeting. Its earlier AI presentation product was sunset in 2025.",
     pitchboostPricing: "Free plan. Starter $7/mo. Pro $29/mo. Business $79/mo.",
     competitorPricing: "Free tier. Pro: about $16 per user/mo. Enterprise: custom.",
-    specs: [{"label": "Free plan", "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge", "competitor": "Free tier with limited AI credits"}, {"label": "First paid tier", "pitchboost": "Starter, $7/mo: 300 credits, 25 slides, no badge", "competitor": "Pro, about $16 per user/mo"}, {"label": "Badge removal", "pitchboost": "Starter and up, every deck; or $9 per deck (up to 25 slides)", "competitor": "Paid plans"}, {"label": "Upload an existing deck and rebuild it", "pitchboost": "Yes, from .pptx, one slide per source slide", "competitor": "No native .pptx rebuild; generates from prompts and docs"}, {"label": "Brand from your website", "pitchboost": "Yes, logo, colours and tone pulled from your site", "competitor": "No"}, {"label": "Fact check against your own material", "pitchboost": "Yes, invented figures are removed before you see the deck", "competitor": "No"}, {"label": "PowerPoint export", "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link", "competitor": "Limited"}, {"label": "Viewer analytics", "pitchboost": "Full, on every plan", "competitor": "Yes"}, {"label": "API and MCP for AI assistants", "pitchboost": "Pro; a no-account sample tool for ChatGPT and Claude", "competitor": "No"}],
+    specs: [{"label": "Free plan", "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge", "competitor": "Free tier with limited AI credits"}, {"label": "First paid tier", "pitchboost": "Starter, $7/mo: 300 credits, 25 slides, no badge", "competitor": "Pro, about $16 per user/mo"}, {"label": "Badge removal", "pitchboost": "Starter and up, every deck; or $9 per deck (up to 25 slides)", "competitor": "Paid plans"}, {"label": "Upload an existing deck and rebuild it", "pitchboost": "Yes, from .pptx, one slide per source slide", "competitor": "No native .pptx rebuild; generates from prompts and docs"}, {"label": "Brand from your website", "pitchboost": "Yes, logo, colours and tone pulled from your site", "competitor": "No"}, {"label": "Fact check against your own material", "pitchboost": "Yes, invented figures are removed before you see the deck", "competitor": "No"}, {"label": "PowerPoint export", "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck", "competitor": "Limited"}, {"label": "Viewer analytics", "pitchboost": "Full, on every plan", "competitor": "Yes"}, {"label": "API and MCP for AI assistants", "pitchboost": "Pro; a no-account sample tool for ChatGPT and Claude", "competitor": "No"}],
     updated: "2026-09-12",
     pricingUrl: "https://tome.app",
     altSlug: "tome",
@@ -465,7 +465,7 @@ export const COMPETITORS: Competitor[] = [
     "specs": [
       {
         "label": "Free plan",
-        "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge",
+        "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge",
         "competitor": "Free forever: templates, 5 GB, a monthly AI allowance (about 20 premium AI uses)"
       },
       {
@@ -495,7 +495,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "label": "PowerPoint export",
-        "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link",
+        "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck",
         "competitor": "Yes"
       },
       {
@@ -624,7 +624,7 @@ export const COMPETITORS: Competitor[] = [
     "specs": [
       {
         "label": "Free plan",
-        "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge",
+        "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge",
         "competitor": "None for Copilot; PowerPoint Designer suggestions come with Microsoft 365"
       },
       {
@@ -654,7 +654,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "label": "PowerPoint export",
-        "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link",
+        "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck",
         "competitor": "Native PowerPoint"
       },
       {
@@ -686,7 +686,7 @@ export const COMPETITORS: Competitor[] = [
     "specs": [
       {
         "label": "Free plan",
-        "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge",
+        "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge",
         "competitor": "100 credits at sign-up, no refill; 50MB file limit"
       },
       {
@@ -716,7 +716,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "label": "PowerPoint export",
-        "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link",
+        "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck",
         "competitor": "Paid plans (PDF and PPT); limited on Free"
       },
       {
@@ -846,7 +846,7 @@ export const COMPETITORS: Competitor[] = [
     "specs": [
       {
         "label": "Free plan",
-        "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge",
+        "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge",
         "competitor": "Unlimited presentations within a credit allowance, 10 AI slides per prompt, watermark"
       },
       {
@@ -876,7 +876,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "label": "PowerPoint export",
-        "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link",
+        "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck",
         "competitor": "Every plan (PDF and PPT)"
       },
       {
@@ -917,7 +917,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "label": "Editable PowerPoint export on the free plan",
-        "pitchboost": "No; paid plans or $9 a deck (free decks share as a live link)",
+        "pitchboost": "Yes, up to 10 slides, with a small badge",
         "competitor": "Watermark on Free"
       },
       {
@@ -1006,7 +1006,7 @@ export const COMPETITORS: Competitor[] = [
     "specs": [
       {
         "label": "Free plan",
-        "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge",
+        "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge",
         "competitor": "Preview without sign-up; downloads need a credit pack"
       },
       {
@@ -1036,7 +1036,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "label": "PowerPoint export",
-        "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link",
+        "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck",
         "competitor": "Editable .pptx with credits"
       },
       {
@@ -1117,7 +1117,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "title": "Credits versus a plan",
-        "body": "Sharayeh sells credit packs from $10 and gates downloads behind them. PitchBoost gates downloads too, but its free plan includes a full deck a month with a small badge, shared as a live link. Downloading it takes $9 once for that deck, or Starter at $7 a month, which removes the badge and rebuilds up to 25 slides; cancel after a month if it was a one-off."
+        "body": "Sharayeh sells credit packs from $10 and gates downloads behind them. PitchBoost's free plan includes a deck a month of up to 10 slides, PowerPoint download included, with a small badge. Taking the badge off or going longer is $9 once for that deck (up to 25 slides), or Starter at $7 a month; cancel after a month if it was a one-off."
       }
     ],
     "pitchboostBestFor": [
@@ -1139,7 +1139,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "q": "Does PitchBoost also have a no-sign-up preview?",
-        "a": "Yes. The free redesign preview returns two of your slides rebuilt, with no account. The whole deck in your brand needs a free account and shares as a free live link; downloading it as a PowerPoint or PDF takes a paid plan or a one-time $9 for that deck."
+        "a": "Yes. The free redesign preview returns two of your slides rebuilt, with no account. The whole deck in your brand needs a free account, and up to 10 slides it downloads free as a PowerPoint or PDF, with a small badge."
       },
       {
         "q": "Which keeps my content more faithfully?",
@@ -1166,7 +1166,7 @@ export const COMPETITORS: Competitor[] = [
     "specs": [
       {
         "label": "Free plan",
-        "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge",
+        "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge",
         "competitor": "None; 7-day trial with 1,000 credits"
       },
       {
@@ -1196,7 +1196,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "label": "PowerPoint export",
-        "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link",
+        "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck",
         "competitor": "Native: it edits the PowerPoint or Google Slides file directly"
       },
       {
@@ -1299,7 +1299,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "q": "Can I edit a PitchBoost deck in PowerPoint afterwards?",
-        "a": "Yes. On any paid plan, or with a one-time $9 for a single deck, PitchBoost exports an editable .pptx with real text boxes, so you can keep working in PowerPoint, Google Slides or Keynote."
+        "a": "Yes. PitchBoost exports an editable .pptx with real text boxes, free up to 10 slides with a small badge, so you can keep working in PowerPoint, Google Slides or Keynote."
       },
       {
         "q": "Which is cheaper?",
@@ -1326,7 +1326,7 @@ export const COMPETITORS: Competitor[] = [
     "specs": [
       {
         "label": "Free plan",
-        "pitchboost": "150 credits a month (1 deck), 10-slide cap, small badge",
+        "pitchboost": "150 credits a month (1 deck), 10-slide cap, PowerPoint download, small badge",
         "competitor": "10 slides a month, Perceptis branding"
       },
       {
@@ -1356,7 +1356,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "label": "PowerPoint export",
-        "pitchboost": "Paid plans, or $9 for one deck; editable text boxes included. Free decks share as a live link",
+        "pitchboost": "Free up to 10 slides with a small badge, editable text boxes included; longer decks on paid plans, or from $9 for one deck",
         "competitor": "Every plan; native charts, tables and shapes"
       },
       {
@@ -1460,11 +1460,11 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "q": "Does PitchBoost export native PowerPoint charts?",
-        "a": "PitchBoost exports an editable .pptx with editable text boxes on paid plans; charts and visuals are rendered as images. Perceptis exports native charts, tables and shapes, which is a real advantage if you rebuild charts by hand in PowerPoint."
+        "a": "PitchBoost exports an editable .pptx with editable text boxes; charts and visuals are rendered as images. Perceptis exports native charts, tables and shapes, which is a real advantage if you rebuild charts by hand in PowerPoint."
       },
       {
         "q": "Which is cheaper to redesign one deck?",
-        "a": "PitchBoost: free for a deck of up to 10 slides with a small badge, or $9 once for that deck (up to 25 slides, no badge, downloads included), or $7 a month for Starter. Perceptis: the upload feature starts at $129 a month."
+        "a": "PitchBoost: free for a deck of up to 10 slides with a small badge, PowerPoint included, or $9 once for one deck (up to 25 slides, no badge), or $7 a month for Starter. Perceptis: the upload feature starts at $129 a month."
       },
       {
         "q": "Do both keep my brand?",

@@ -58,7 +58,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "q": "Do I get an editable file back from an AI redesign?",
-        "a": "With PitchBoost, yes: an editable PowerPoint with real text boxes and a PDF on paid plans or for a one-time $9 per deck, plus a shareable link free on every plan."
+        "a": "With PitchBoost, yes: an editable PowerPoint with real text boxes, a PDF and a shareable link, free up to 10 slides with a small badge. Longer decks, and decks without the badge, take a paid plan or a one-time payment from $9."
       }
     ],
     "related": "powerpoint-redesign",
@@ -142,7 +142,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "q": "Is the output editable?",
-        "a": "On paid plans the PowerPoint has real text boxes and fonts; the exact-look version matches the web deck slide for slide."
+        "a": "The editable PowerPoint has real text boxes and fonts; the exact-look version matches the web deck slide for slide."
       }
     ],
     "related": "powerpoint-redesign",
@@ -176,7 +176,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "q": "Can I edit after the AI rebuild?",
-        "a": "Yes. AI edits by slide or across the deck, manual edits in the editor, or the editable PowerPoint on paid plans."
+        "a": "Yes. AI edits by slide or across the deck, manual edits in the editor, or the editable PowerPoint."
       },
       {
         "q": "Does deck length change the time?",

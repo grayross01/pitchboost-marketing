@@ -110,13 +110,14 @@ export default function MarketingPage() {
           <div className="step-showcase fade-up">
             <div>
               <div className="section-label"><span>Already have a deck?</span></div>
-              <h3>Upload your PowerPoint. Get it back looking like a designer made it.</h3>
-              <p>Bring a dated, text-heavy, or off-brand deck. PitchBoost reads every slide, keeps your content and numbers, and rebuilds the layout in your brand. Thesis defenses, lectures, proposals, pitch decks, and sales decks all work.</p>
+              {/* In the plain words people search with, and a real heading. */}
+              <h2>Redesign an existing PowerPoint</h2>
+              <p>Upload the deck you have and get the same slides back, in the same order, looking like a designer made them. PitchBoost keeps your content and numbers and rebuilds the layout in your brand. Thesis defenses, lectures, proposals, pitch decks, and sales decks all work.</p>
               <ul className="step-highlights">
                 <li><CheckIcon /> Upload a .pptx up to 50 MB (export Google Slides or Keynote first)</li>
                 <li><CheckIcon /> Logo, colors, and voice pulled from your website</li>
                 <li><CheckIcon /> Numbers from your deck preserved and fact-checked</li>
-                <li><CheckIcon /> Get it back as a tracked link, a PDF, and an editable PowerPoint</li>
+                <li><CheckIcon /> Get it back as a tracked link, a PDF, and an editable PowerPoint, free up to 10 slides</li>
               </ul>
               <div style={{ display: "flex", gap: 20, alignItems: "center", flexWrap: "wrap", marginTop: 24 }}>
                 <a href={SIGNUP_REBUILD} className="btn btn-primary">Redesign My PowerPoint</a>

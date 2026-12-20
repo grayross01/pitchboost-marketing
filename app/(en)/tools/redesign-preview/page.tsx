@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: "Is the redesign preview really free, with no account?",
-    a: "Yes. Drop a .pptx and two slides come back redesigned in about a minute. No account, no email, no card. The full deck, in your brand, needs a free account; downloading it as a PowerPoint takes a paid plan or a one-time $9 for that deck.",
+    a: "Yes. Drop a .pptx and two slides come back redesigned in about a minute. No account, no email, no card. The full deck, in your brand, needs a free account, and up to 10 slides it downloads free as a PowerPoint, with a small badge.",
   },
   {
     q: "Which two slides does it redesign?",

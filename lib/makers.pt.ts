@@ -126,7 +126,7 @@ export const MAKERS_PT: MakerPage[] = [
       },
       {
         "q": "Dá para baixar o pitch deck em PowerPoint ou PDF?",
-        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides com um plano pago, ou pague $9 uma única vez por essa apresentação."
+        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides: grátis até 10 slides, com um pequeno selo do PitchBoost."
       },
       {
         "q": "Qual a diferença entre isso e pedir ao ChatGPT ou usar o Gamma?",
@@ -245,7 +245,7 @@ export const MAKERS_PT: MakerPage[] = [
       },
       {
         "q": "Posso baixar o pitch em PowerPoint ou PDF?",
-        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides com um plano pago, ou pague $9 uma única vez por essa apresentação."
+        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides: grátis até 10 slides, com um pequeno selo do PitchBoost."
       },
       {
         "q": "Qual a diferença para um pitch de vendas escrito pelo ChatGPT?",
@@ -376,7 +376,7 @@ export const MAKERS_PT: MakerPage[] = [
       },
       {
         "q": "Dá para baixar a proposta em PowerPoint ou PDF?",
-        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides com um plano pago, ou pague $9 uma única vez por essa apresentação."
+        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides: grátis até 10 slides, com um pequeno selo do PitchBoost."
       },
       {
         "q": "Dá para usar minha marca, ou deixar com a cara da minha última proposta?",
@@ -499,7 +499,7 @@ export const MAKERS_PT: MakerPage[] = [
       },
       {
         "q": "Dá para baixar o QBR em PowerPoint ou PDF?",
-        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides com um plano pago, ou pague $9 uma única vez por essa apresentação."
+        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides: grátis até 10 slides, com um pequeno selo do PitchBoost."
       },
       {
         "q": "Dá para fazer um para cada cliente, todo trimestre?",
@@ -622,7 +622,7 @@ export const MAKERS_PT: MakerPage[] = [
       },
       {
         "q": "Dá para baixar a apresentação para o conselho em PowerPoint ou PDF?",
-        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides com um plano pago, ou pague $9 uma única vez por essa apresentação."
+        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides: grátis até 10 slides, com um pequeno selo do PitchBoost."
       },
       {
         "q": "É seguro colocar números do conselho numa ferramenta gratuita?",
@@ -737,7 +737,7 @@ export const MAKERS_PT: MakerPage[] = [
       },
       {
         "q": "Dá para baixar os slides em PowerPoint?",
-        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides com um plano pago, ou pague $9 uma única vez por essa apresentação."
+        "a": "Não pela ferramenta gratuita. Para guardar a apresentação, crie uma conta e depois baixe em PowerPoint, PDF ou Google Slides: grátis até 10 slides, com um pequeno selo do PitchBoost."
       },
       {
         "q": "Qual a diferença de colar minhas anotações no ChatGPT?",
@@ -841,7 +841,7 @@ export const MAKERS_PT: MakerPage[] = [
       },
       {
         "q": "É grátis?",
-        "a": "Uma conta gratuita faz uma apresentação por mês, com até 10 slides, compartilhada por link. Não precisa de cartão. Para baixar em PowerPoint, PDF ou Google Slides, pague $9 uma única vez por essa apresentação (até 25 slides) ou escolha o Starter, a $7 por mês."
+        "a": "Uma conta gratuita faz uma apresentação por mês, com até 10 slides, para compartilhar por link ou baixar em PowerPoint, PDF ou Google Slides, com um pequeno selo. Não precisa de cartão. Uma mais longa custa $9 uma única vez (até 25 slides), ou escolha o Starter, a $7 por mês."
       },
       {
         "q": "Qual o tamanho máximo do PDF?",

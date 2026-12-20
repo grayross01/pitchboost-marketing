@@ -165,7 +165,7 @@ export const HOME_ES: HomeCopy = {
     eyebrow: "LA TAQUILLA",
     title: "Elige tu butaca. Las baratas son gratis.",
     body: "Empieza gratis y cambia de plan cuando quieras. Cada plan incluye un presupuesto mensual de IA que se renueva solo, y tu equipo entra sin costo por persona. Los planes de pago son mes a mes, o anuales con descuento.",
-    foot: "Los mismos créditos sirven para presentaciones, publicaciones para redes, anuncios y sitios web. En Free puedes crear los cuatro con marca de agua; las descargas y la publicación vienen con un plan de pago.",
+    foot: "Los mismos créditos sirven para presentaciones, publicaciones para redes, anuncios y sitios web. En Free puedes crear los cuatro con marca de agua y descargar presentaciones de hasta 10 diapositivas; las demás descargas y la publicación vienen con un plan de pago.",
     tickets: ["ENTRADA GENERAL", "BUTACA NUMERADA", "PRIMERA FILA", "LA FILA ENTERA"],
   },
   houseRules: {

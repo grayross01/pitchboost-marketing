@@ -63,7 +63,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       "Números acrescentados podem trazer a fonte com link, e o que não puder ser rastreado até suas anotações ou uma fonte é sinalizado para você conferir.",
       "Slides que seu grupo já fez no Google Slides ou no Keynote podem ser exportados para .pptx e redesenhados, mantendo cada slide e cada palavra.",
       "Peça uma mudança em um slide e o resto fica exatamente como estava.",
-      "Compartilhe como link grátis; baixar um PDF, PowerPoint ou arquivo do Google Slides exige um plano pago ou $9 por essa apresentação.",
+      "Compartilhe como link grátis ou baixe em PDF, PowerPoint ou Google Slides, grátis até 10 slides.",
     ],
     examplePrompts: [
       "Apresentação em grupo de 10 minutos sobre as causas da Grande Depressão para História do 2º ano do ensino médio, em quatro partes, uma por integrante.",
@@ -85,7 +85,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       },
       {
         q: "Quanto custa uma apresentação?",
-        a: "O plano gratuito faz uma apresentação com IA por mês, de até 10 slides, com um pequeno selo, compartilhada como link. Para baixar em PDF, PowerPoint ou Google Slides, pague $9 uma única vez por essa apresentação (até 25 slides, sem selo) ou escolha o Starter a $7 por mês.",
+        a: "O plano gratuito faz uma apresentação com IA por mês, de até 10 slides, com um pequeno selo, para compartilhar como link ou baixar em PDF, PowerPoint ou Google Slides. Sem o selo ou com mais slides, pague $9 uma única vez por essa apresentação (até 25 slides) ou escolha o Starter a $7 por mês.",
       },
       {
         q: "Por que não pedir ao ChatGPT, ou usar o Gamma?",
@@ -176,7 +176,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       },
       {
         q: "Posso mudar um slide sem refazer a aula inteira?",
-        a: "Sim. Peça à IA um exemplo mais difícil ou uma definição mais simples em um slide, e todos os outros ficam como estavam. Você também pode editar qualquer slide por conta própria; o PowerPoint editável, com caixas de texto reais, vem com um plano pago ou com a opção de $9 por apresentação.",
+        a: "Sim. Peça à IA um exemplo mais difícil ou uma definição mais simples em um slide, e todos os outros ficam como estavam. Você também pode editar qualquer slide por conta própria, no PitchBoost ou no PowerPoint editável, que tem caixas de texto reais.",
       },
       {
         q: "Posso dar aula em inglês, árabe ou outro idioma?",
@@ -274,11 +274,11 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       },
       {
         q: "Meu orientador quer mudanças em três slides. Começo do zero?",
-        a: "Não. Peça à IA para mudar cada um desses slides e o resto fica exatamente como estava, ou edite você mesmo. Para a versão que você vai apresentar, um plano pago ou a opção de $9 dá acesso ao PowerPoint editável, com caixas de texto reais e notas do apresentador curtas incluídas.",
+        a: "Não. Peça à IA para mudar cada um desses slides e o resto fica exatamente como estava, ou edite você mesmo. Para a versão que você vai apresentar, baixe o PowerPoint editável, com caixas de texto reais e notas do apresentador curtas incluídas; acima de 10 slides, ele exige um plano pago ou a opção de $9.",
       },
       {
         q: "Quanto custa uma apresentação de defesa?",
-        a: "Uma defesa costuma passar do plano gratuito, que faz uma apresentação com IA por mês com até 10 slides, compartilhada como link e com um pequeno selo. O caminho mais simples é pagar $9 uma única vez: essa apresentação com até 25 slides, sem selo e com todos os downloads (PDF, PowerPoint e Google Slides). Starter ($7 por mês) e Pro ($29 por mês) também incluem downloads.",
+        a: "Uma defesa costuma passar do plano gratuito, que faz uma apresentação com IA por mês com até 10 slides e um pequeno selo. O caminho mais simples é pagar $9 uma única vez: essa apresentação com até 25 slides, sem selo e com todos os downloads (PDF, PowerPoint e Google Slides). Starter ($7 por mês) e Pro ($29 por mês) também incluem downloads.",
       },
       {
         q: "O ChatGPT não faz isso?",
@@ -479,7 +479,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       },
       {
         q: "O instrutor pode mudar coisas antes da sessão?",
-        a: "Sim. Peça à IA para mudar um slide e o resto fica como está, ou edite qualquer slide à mão. Com um plano pago ou $9 por essa apresentação, o instrutor recebe um PowerPoint editável com caixas de texto reais e notas do apresentador curtas para conduzir a sala.",
+        a: "Sim. Peça à IA para mudar um slide e o resto fica como está, ou edite qualquer slide à mão. O instrutor recebe um PowerPoint editável com caixas de texto reais e notas do apresentador curtas para conduzir a sala: grátis até 10 slides e, acima disso, com um plano pago ou por $9.",
       },
       {
         q: "Já temos uma ferramenta de IA genérica. Por que esta?",
@@ -556,7 +556,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       "O logo, as cores e as fontes da sua empresa em cada slide, para a atualização parecer vinda da empresa e não de uma planilha.",
       "A apresentação do trimestre passado, enviada do jeito que está, volta redesenhada, um slide para cada slide original, com os números intocados.",
       "Quando um número muda na véspera, mude aquele slide só pedindo e o resto fica como estava.",
-      "PDF, PowerPoint ou Google Slides para a leitura prévia, com um plano pago ou por $9 uma única vez.",
+      "PDF, PowerPoint ou Google Slides para a leitura prévia, grátis até 10 slides.",
     ],
     examplePrompts: [
       "Relatório mensal de marketing para a diretoria: 1.240 leads para uma meta de 1.100, custo por lead de $48 para $41 e webinar abaixo do esperado.",
@@ -671,7 +671,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       },
       {
         q: "Quanto custa a cada trimestre?",
-        a: "O plano gratuito cobre uma apresentação com IA por mês (até 10 slides, um pequeno selo, compartilhada como link), o que basta para uma atualização mensal se um link for tudo de que seus investidores precisam. Arquivos exigem um plano pago, Starter a $7 por mês ou Pro a $29, ou $9 uma única vez para finalizar uma atualização de até 25 slides, sem selo e com todos os downloads.",
+        a: "O plano gratuito cobre uma apresentação com IA por mês (até 10 slides, um pequeno selo, como link ou como arquivo), o que basta para uma atualização mensal curta. Para uma mais longa e sem selo, escolha o Starter a $7 por mês ou o Pro a $29, ou pague $9 uma única vez por uma atualização de até 25 slides.",
       },
       {
         q: "O Gamma ou o ChatGPT poderiam rascunhar isso. Por que o PitchBoost?",
@@ -762,7 +762,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       },
       {
         q: "Que arquivo eu mando para os organizadores?",
-        a: "O que eles pedirem: um PDF, um PowerPoint de aparência exata, um PowerPoint editável com caixas de texto reais, ou Google Slides. Downloads exigem um plano pago (Starter a $7 por mês, Pro a $29) ou $9 uma única vez por essa apresentação.",
+        a: "O que eles pedirem: um PDF, um PowerPoint de aparência exata, um PowerPoint editável com caixas de texto reais, ou Google Slides. Downloads são grátis até 10 slides, com um pequeno selo; acima disso exigem um plano pago (Starter a $7 por mês, Pro a $29) ou $9 uma única vez por essa apresentação.",
       },
       {
         q: "Posso dar a palestra em outro idioma?",

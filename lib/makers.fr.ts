@@ -126,7 +126,7 @@ export const MAKERS_FR: MakerPage[] = [
       },
       {
         "q": "Puis-je télécharger le pitch deck en PowerPoint ou en PDF ?",
-        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides avec une offre payante, ou payez $9 une seule fois pour cette présentation."
+        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides : gratuitement jusqu'à 10 diapositives, avec un petit badge PitchBoost."
       },
       {
         "q": "Quelle différence avec ChatGPT ou Gamma ?",
@@ -245,7 +245,7 @@ export const MAKERS_FR: MakerPage[] = [
       },
       {
         "q": "Puis-je télécharger le pitch en PowerPoint ou en PDF ?",
-        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides avec une offre payante, ou payez $9 une seule fois pour cette présentation."
+        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides : gratuitement jusqu'à 10 diapositives, avec un petit badge PitchBoost."
       },
       {
         "q": "En quoi est-ce différent d'un pitch commercial rédigé par ChatGPT ?",
@@ -376,7 +376,7 @@ export const MAKERS_FR: MakerPage[] = [
       },
       {
         "q": "Puis-je télécharger la proposition en PowerPoint ou en PDF ?",
-        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides avec une offre payante, ou payez $9 une seule fois pour cette présentation."
+        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides : gratuitement jusqu'à 10 diapositives, avec un petit badge PitchBoost."
       },
       {
         "q": "Peut-il utiliser ma marque, ou reprendre le style de ma dernière proposition ?",
@@ -499,7 +499,7 @@ export const MAKERS_FR: MakerPage[] = [
       },
       {
         "q": "Puis-je télécharger le QBR en PowerPoint ou en PDF ?",
-        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides avec une offre payante, ou payez $9 une seule fois pour cette présentation."
+        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides : gratuitement jusqu'à 10 diapositives, avec un petit badge PitchBoost."
       },
       {
         "q": "Puis-je en faire un pour chaque client, chaque trimestre ?",
@@ -622,7 +622,7 @@ export const MAKERS_FR: MakerPage[] = [
       },
       {
         "q": "Puis-je télécharger la présentation en PowerPoint ou en PDF ?",
-        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides avec une offre payante, ou payez $9 une seule fois pour cette présentation."
+        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides : gratuitement jusqu'à 10 diapositives, avec un petit badge PitchBoost."
       },
       {
         "q": "Est-ce prudent de mettre les chiffres du conseil dans un outil gratuit ?",
@@ -737,7 +737,7 @@ export const MAKERS_FR: MakerPage[] = [
       },
       {
         "q": "Puis-je télécharger les diapositives au format PowerPoint ?",
-        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides avec une offre payante, ou payez $9 une seule fois pour cette présentation."
+        "a": "Pas depuis l'outil gratuit. Créez un compte pour conserver la présentation, puis téléchargez-la en PowerPoint, PDF ou Google Slides : gratuitement jusqu'à 10 diapositives, avec un petit badge PitchBoost."
       },
       {
         "q": "Quelle différence avec coller mes notes dans ChatGPT ?",
@@ -841,7 +841,7 @@ export const MAKERS_FR: MakerPage[] = [
       },
       {
         "q": "Est-ce gratuit ?",
-        "a": "Un compte gratuit permet de créer une présentation par mois, jusqu'à 10 diapositives, partagée par lien. Aucune carte requise. Pour la télécharger en PowerPoint, PDF ou Google Slides, payez $9 une seule fois pour cette présentation (jusqu'à 25 diapositives) ou choisissez Starter à $7 par mois."
+        "a": "Un compte gratuit permet de créer une présentation par mois, jusqu'à 10 diapositives, à partager par lien ou à télécharger en PowerPoint, PDF ou Google Slides, avec un petit badge. Aucune carte requise. Une plus longue coûte $9 une seule fois (jusqu'à 25 diapositives), ou choisissez Starter à $7 par mois."
       },
       {
         "q": "Quelle longueur peut faire le PDF ?",

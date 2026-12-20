@@ -335,7 +335,7 @@ export const HOME_EN: HomeCopy = {
     eyebrow: "THE BOX OFFICE",
     title: "Pick a seat. The cheap ones are free.",
     body: "Start free and upgrade when you're ready. Every plan includes a monthly AI budget that resets automatically, and your team comes along at no charge per person. Paid plans are month to month, or yearly at a discount.",
-    foot: "The same credits make decks, social posts, ads and websites. On Free you can make all four with a watermark; downloads and publishing come with a plan.",
+    foot: "The same credits make decks, social posts, ads and websites. On Free you can make all four with a watermark and download decks of up to 10 slides; other downloads and publishing come with a plan.",
     tickets: ["ADMIT ONE", "A PROPER SEAT", "FRONT ROW", "THE WHOLE ROW"],
   },
   houseRules: {

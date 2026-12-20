@@ -166,8 +166,8 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
     "slug": "download-powerpoint-or-pdf",
     "category": "output",
     "title": "Comment télécharger votre présentation en PowerPoint ou en PDF",
-    "metaDescription": "Téléchargez une présentation en PowerPoint modifiable, en PowerPoint fidèle au rendu ou en PDF avec n'importe quelle offre payante, ou pour $9 par présentation. Où se trouvent les boutons et quel fichier choisir.",
-    "answer": "Ouvrez l'écran de partage de la présentation et utilisez les boutons de téléchargement : « Télécharger le PowerPoint » vous donne un .pptx fidèle au rendu, où chaque diapositive est une image de la présentation web ; « PowerPoint modifiable » vous donne un .pptx qui ressemble à la présentation web, où chaque mot est une vraie zone de texte PowerPoint que vous pouvez modifier ; et « PDF » vous donne une page par diapositive. Les téléchargements sont inclus dans toutes les offres payantes. Avec l'offre gratuite, le partage de la présentation sous forme de lien en direct reste gratuit, et vous pouvez débloquer les téléchargements d'une présentation avec un paiement unique de $9 (présentations jusqu'à 25 diapositives), qui retire aussi le badge.",
+    "metaDescription": "Téléchargez une présentation en PowerPoint modifiable, en PowerPoint fidèle au rendu ou en PDF, gratuitement jusqu'à 10 diapositives. Où se trouvent les boutons et quel fichier choisir.",
+    "answer": "Ouvrez l'écran de partage de la présentation et utilisez les boutons de téléchargement : « Télécharger le PowerPoint » vous donne un .pptx fidèle au rendu, où chaque diapositive est une image de la présentation web ; « PowerPoint modifiable » vous donne un .pptx qui ressemble à la présentation web, où chaque mot est une vraie zone de texte PowerPoint que vous pouvez modifier ; et « PDF » vous donne une page par diapositive. Avec l'offre gratuite, une présentation de 10 diapositives au plus se télécharge gratuitement, avec un petit badge PitchBoost sur chaque diapositive. Les offres payantes téléchargent des présentations plus longues et sans badge, tout comme un paiement unique pour une présentation ($9 jusqu'à 25 diapositives, $19 jusqu'à 60).",
     "steps": [
       {
         "title": "Ouvrez la présentation",
@@ -192,7 +192,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       {
         "heading": "Le badge",
         "paragraphs": [
-          "Avec l'offre gratuite, chaque diapositive porte un petit badge « Powered by PitchBoost », y compris sur le lien en direct. Starter ($7 par mois) le retire de toutes les présentations et de tous les exports, et vous pouvez aussi le retirer d'une seule présentation avec un achat unique de $9 depuis l'écran de partage, qui débloque également les téléchargements de cette présentation."
+          "Avec l'offre gratuite, chaque diapositive porte un petit badge « Powered by PitchBoost », y compris sur le lien en direct. Starter ($7 par mois) le retire de toutes les présentations et de tous les exports, et vous pouvez aussi le retirer d'une seule présentation avec un achat unique de $9 depuis l'écran de partage, qui ouvre aussi les téléchargements d'une présentation plus longue."
         ]
       }
     ],
@@ -383,7 +383,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       {
         "heading": "Les offres",
         "paragraphs": [
-          "Gratuit : 150 crédits par mois, un deal, des présentations jusqu'à 10 diapositives avec un petit badge, un lien de partage en direct avec les statistiques de lecture complètes et les modèles enregistrés. Télécharger un fichier nécessite une offre payante ou un paiement unique de $9 pour cette présentation. Aucune carte bancaire requise.",
+          "Gratuit : 150 crédits par mois, un deal, des présentations jusqu'à 10 diapositives avec un petit badge, un lien de partage en direct avec les statistiques de lecture complètes et les modèles enregistrés. Les téléchargements PowerPoint, PDF et Google Slides sont inclus, avec le badge. Aucune carte bancaire requise.",
           "Starter, $7 par mois : plus de crédits IA, 300 par mois, des deals illimités, des présentations jusqu'à 25 diapositives, aucun badge nulle part, téléchargements PowerPoint, PDF et Google Slides, packs de recharge.",
           "Pro, $29 par mois : encore plus de crédits IA, 1 500 par mois, des présentations jusqu'à 60 diapositives, les domaines personnalisés, l'accès API et MCP.",
           "Business, $79 par mois : notre plus grande allocation de crédits IA, 4 400 par mois, l'export des statistiques et l'envoi depuis votre propre domaine.",

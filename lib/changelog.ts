@@ -13,6 +13,12 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-20",
+    title: "Free PowerPoint and PDF downloads, up to 10 slides",
+    body: "A deck of up to 10 slides now downloads free as a PowerPoint, a PDF or a Google Slides file, with a small PitchBoost badge on each slide. Longer decks, and decks without the badge, come with a plan or a one-time payment for that deck.",
+    area: "Billing",
+  },
+  {
     date: "2026-11-23",
     title: "More credits on Pro and Business",
     body: "Pro now comes with 1,500 credits a month and Business with 4,400, at the same prices.",

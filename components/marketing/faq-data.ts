@@ -32,7 +32,7 @@ export const FAQS = [
   },
   {
     q: "Is there a free plan?",
-    a: "Yes. The Free plan includes one AI-generated deck a month with full viewer analytics. It's a great way to try PitchBoost before committing to a paid plan.",
+    a: "Yes. The Free plan includes one AI-generated deck a month, up to 10 slides, to share as a link or download as a PowerPoint or PDF with a small PitchBoost badge, plus full viewer analytics. No card needed.",
   },
   {
     q: "Can I build decks from Claude or my own tools?",

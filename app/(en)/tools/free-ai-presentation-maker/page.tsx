@@ -26,7 +26,7 @@ const FAQ = [
   },
   {
     q: "How is this different from making it with an account?",
-    a: "The free tool makes a quick version: a clean design, no research and no brand. A free account builds the full version: your colors and logo from a website, figures checked and cited, any slide editable, and your first deck each month free. Downloads take Starter at $7 a month or $9 once for that deck.",
+    a: "The free tool makes a quick version: a clean design, no research and no brand. A free account builds the full version: your colors and logo from a website, figures checked and cited, any slide editable, and your first deck each month free. It downloads as a PowerPoint or PDF too, free up to 10 slides with a small badge.",
   },
   {
     q: "How long does the link work?",
@@ -34,7 +34,7 @@ const FAQ = [
   },
   {
     q: "Can I download it as PowerPoint?",
-    a: "Not from the free tool. Keep the deck by signing up, then download it as PowerPoint, PDF or Google Slides with a paid plan or $9 once for that one deck.",
+    a: "Not from the free tool. Keep the deck by signing up, then download it as PowerPoint, PDF or Google Slides: free up to 10 slides, with a small badge.",
   },
   {
     q: "What kinds of presentations can it make?",

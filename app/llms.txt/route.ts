@@ -36,7 +36,7 @@ export function GET() {
     "- Do all of the above from inside ChatGPT or Claude: PitchBoost ships an MCP server and a ChatGPT plugin (free ChatGPT accounts included), so an assistant can rebuild a deck, check its status and publish it without leaving the chat.",
     "",
     "Plans (USD, as of November 2026):",
-    "- Free: 150 AI credits a month (one AI deck), 10 free slides per deck (a longer deck is built in full and the slides past 10 open with a paid plan or the one-time option below), small PitchBoost badge on the deck, free link sharing. Downloading the deck as a file (PowerPoint, editable PowerPoint, PDF, Google Slides) takes a paid plan or the one-time option below.",
+    "- Free: 150 AI credits a month (one AI deck), 10 free slides per deck (a longer deck is built in full and the slides past 10 open with a paid plan or the one-time option below), small PitchBoost badge on the deck, free link sharing. A deck of up to 10 slides downloads free as a file (PowerPoint, editable PowerPoint, PDF, Google Slides), with the badge; a longer one takes a paid plan or the one-time option below.",
     "- Finish this deck, once (no subscription): $9 for a deck of up to 25 slides, $19 up to 60. Every slide opened, no badge, PowerPoint, PDF and Google Slides downloads, 100 credits for edits.",
     "- Starter, $7 a month (or $70 a year): more AI credits, 300 a month; decks up to 25 slides, no badge, downloads included.",
     "- Pro, $29 a month: even more AI credits, 1,500 a month; decks up to 60 slides, custom domains, API and MCP access.",

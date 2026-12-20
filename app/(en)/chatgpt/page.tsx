@@ -134,7 +134,7 @@ const FAQS = [
   },
   {
     q: "What does it cost?",
-    a: "The free plan includes one deck a month of up to 10 slides, with a small PitchBoost badge. Every deck can be shared as a live link for free. To download one as a PowerPoint or PDF with no badge, there is a one-time payment for that deck, from $9, with no subscription. Starter is $7 a month for regular use; all plans are on the pricing page.",
+    a: "The free plan includes one deck a month of up to 10 slides, with a small PitchBoost badge. Share it as a live link or download it as a PowerPoint or PDF, free either way. To take the badge off, or to open all of a longer deck, there is a one-time payment for that deck, from $9, with no subscription. Starter is $7 a month for regular use; all plans are on the pricing page.",
   },
   {
     q: "Where do my decks go?",

@@ -166,8 +166,8 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "slug": "download-powerpoint-or-pdf",
     "category": "output",
     "title": "So lädst du deine Präsentation als PowerPoint oder PDF herunter",
-    "metaDescription": "Bearbeitbare oder originalgetreue PowerPoint oder PDF: in jedem kostenpflichtigen Tarif oder für 9 $ pro Präsentation. Wo die Buttons sind, welche Datei passt.",
-    "answer": "Öffne die Teilen-Ansicht der Präsentation und nutze die Download-Buttons: „Download PowerPoint“ liefert eine originalgetreue .pptx, in der jede Folie ein Bild der Web-Präsentation ist. „Editable PowerPoint“ liefert eine .pptx, die aussieht wie die Web-Präsentation und in der jedes Wort in einem echten PowerPoint-Textfeld steht, das du ändern kannst. „PDF“ liefert eine Seite pro Folie. Downloads sind in jedem kostenpflichtigen Tarif enthalten. Im Free-Tarif bleibt das Teilen als Live-Link kostenlos, und du kannst die Downloads für eine Präsentation einmalig für 9 $ freischalten (Präsentationen bis 25 Folien); damit verschwindet auch das Badge.",
+    "metaDescription": "Bearbeitbare oder originalgetreue PowerPoint oder PDF, kostenlos bis 10 Folien. Wo die Buttons sind, welche Datei passt.",
+    "answer": "Öffne die Teilen-Ansicht der Präsentation und nutze die Download-Buttons: „Download PowerPoint“ liefert eine originalgetreue .pptx, in der jede Folie ein Bild der Web-Präsentation ist. „Editable PowerPoint“ liefert eine .pptx, die aussieht wie die Web-Präsentation und in der jedes Wort in einem echten PowerPoint-Textfeld steht, das du ändern kannst. „PDF“ liefert eine Seite pro Folie. Im Free-Tarif lädst du eine Präsentation mit bis zu 10 Folien kostenlos herunter, mit einem kleinen PitchBoost-Badge auf jeder Folie. Mit einem kostenpflichtigen Tarif gehen auch längere Präsentationen, ohne Badge, ebenso mit einer einmaligen Zahlung für eine Präsentation (9 $ bis 25 Folien, 19 $ bis 60).",
     "steps": [
       {
         "title": "Präsentation öffnen",
@@ -192,7 +192,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       {
         "heading": "Das Badge",
         "paragraphs": [
-          "Im Free-Tarif trägt jede Folie ein kleines Badge „Powered by PitchBoost“, auch im Live-Link. Starter (7 $ im Monat) entfernt es aus jeder Präsentation und jedem Export. Für eine einzelne Präsentation geht das auch mit einem einmaligen Kauf für 9 $ in der Teilen-Ansicht, der zugleich die Downloads dieser Präsentation freischaltet."
+          "Im Free-Tarif trägt jede Folie ein kleines Badge „Powered by PitchBoost“, auch im Live-Link. Starter (7 $ im Monat) entfernt es aus jeder Präsentation und jedem Export. Für eine einzelne Präsentation geht das auch mit einem einmaligen Kauf für 9 $ in der Teilen-Ansicht, der zugleich die Downloads einer längeren Präsentation freischaltet."
         ]
       }
     ],
@@ -383,7 +383,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       {
         "heading": "Die Tarife",
         "paragraphs": [
-          "Free: 150 Credits im Monat, ein Deal, Präsentationen mit bis zu 10 Folien und kleinem Badge, ein Live-Link zum Teilen mit vollständigen Aufrufstatistiken sowie gespeicherte Vorlagen. Für einen Download brauchst du einen kostenpflichtigen Tarif oder zahlst einmalig 9 $ für die jeweilige Präsentation. Keine Kreditkarte nötig.",
+          "Free: 150 Credits im Monat, ein Deal, Präsentationen mit bis zu 10 Folien und kleinem Badge, ein Live-Link zum Teilen mit vollständigen Aufrufstatistiken sowie gespeicherte Vorlagen. Downloads als PowerPoint, PDF und Google Slides sind enthalten, mit Badge. Keine Kreditkarte nötig.",
           "Starter, 7 $ im Monat: mehr KI-Credits, 300 im Monat, unbegrenzt viele Deals, Präsentationen mit bis zu 25 Folien, nirgends ein Badge, Downloads als PowerPoint, PDF und Google Slides, Credit-Pakete.",
           "Pro, 29 $ im Monat: noch mehr KI-Credits, 1.500 im Monat, Präsentationen mit bis zu 60 Folien, eigene Domains, Zugang zu API und MCP.",
           "Business, 79 $ im Monat: unser größtes KI-Credit-Kontingent, 4.400 im Monat, Export der Statistiken und Versand über deine eigene Domain.",
