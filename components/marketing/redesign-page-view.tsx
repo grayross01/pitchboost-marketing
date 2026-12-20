@@ -175,7 +175,7 @@ export default function RedesignPageView({ locale, page }: { locale: Locale; pag
             </div>
             <p style={{ textAlign: "center", fontSize: 14, color: "var(--ds-text-secondary)", marginTop: 28 }}>
               {ui.galleryFoot}{" "}
-              <Link href="/tools/redesign-preview" style={{ color: "#1F6B6B" }}>{ui.galleryFootLink}</Link>
+              <Link href={`${prefix}/tools/powerpoint-redesign`} style={{ color: "#1F6B6B" }}>{ui.galleryFootLink}</Link>
             </p>
           </div>
         </section>
@@ -295,7 +295,7 @@ export default function RedesignPageView({ locale, page }: { locale: Locale; pag
                 ))}
               </ul>
               <p style={{ fontSize: 13.5, color: "var(--ds-text-secondary)", marginTop: 14 }}>
-                Or see it on your own slides first: the <Link href="/tools/redesign-preview" style={{ color: "#1F6B6B" }}>free redesign preview</Link> rebuilds two of them with no account.
+                Or see it on your own slides first: the <Link href="/tools/powerpoint-redesign" style={{ color: "#1F6B6B" }}>free PowerPoint redesign</Link> does up to 10 of them with no account.
               </p>
             </div>
           )}

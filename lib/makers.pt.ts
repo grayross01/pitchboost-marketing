@@ -134,7 +134,7 @@ export const MAKERS_PT: MakerPage[] = [
       },
       {
         "q": "Já tenho um pitch deck. Dá para melhorar o meu em vez de criar outro?",
-        "a": "Sim. Envie o PowerPoint e o PitchBoost refaz o design, mantendo cada slide, cada palavra e cada número. A prévia gratuita do redesign faz dois dos seus slides, sem conta."
+        "a": "Sim. Envie o PowerPoint e o PitchBoost refaz o design, mantendo cada slide, cada palavra e cada número. O redesign gratuito faz até 10 slides, sem conta."
       }
     ],
     "guides": [

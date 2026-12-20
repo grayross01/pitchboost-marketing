@@ -32,7 +32,7 @@ export const REDESIGN_UI_AR: RedesignUi = {
   galleryBefore: "قبل",
   galleryAfter: "بعد",
   galleryFoot: "هل تريد أن ترى ذلك على شرائحك قبل إنشاء حساب؟",
-  galleryFootLink: "تعيد المعاينة المجانية إنشاء اثنتين منها.",
+  galleryFootLink: "أعد تصميم ما يصل إلى 10 منها مجانًا ودون حساب.",
 };
 
 export const PRESENTATION_UI_AR: PresentationUi = {

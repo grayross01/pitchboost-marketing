@@ -134,7 +134,7 @@ export const MAKERS_ES: MakerPage[] = [
       },
       {
         "q": "Ya tengo una presentación para inversores. ¿Puede mejorar esa?",
-        "a": "Sí. Sube el PowerPoint y PitchBoost lo rediseña, conservando cada diapositiva, cada palabra y cada cifra. La vista previa gratuita del rediseño hace dos de tus diapositivas sin cuenta."
+        "a": "Sí. Sube el PowerPoint y PitchBoost lo rediseña, conservando cada diapositiva, cada palabra y cada cifra. El rediseño gratuito hace hasta 10 diapositivas sin cuenta."
       }
     ],
     "guides": [

@@ -1,10 +1,12 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.pitchboost.ai";
 const PREVIEW_API = `${APP_URL}/api/public/redesign-preview`;
-const SIGNUP = `${APP_URL}/signup?intent=rebuild&utm_source=redesign_preview`;
+/** What the two slides were a preview of. */
+const TOOL = "/tools/powerpoint-redesign";
 
 interface SourceSlide { slideNumber: number; title: string | null; body: string; bullets: string[] }
 interface Preview {
@@ -44,178 +46,30 @@ function SlideFrame({ src, label }: { src: string; label: string }) {
   );
 }
 
-function firstLine(s: SourceSlide): string {
-  const t = (s.title || s.body.split("\n").map((l) => l.trim()).find(Boolean) || "").trim();
-  return t.length > 90 ? t.slice(0, 87) + "..." : t || `Slide ${s.slideNumber}`;
-}
-
+/** A two-slide preview somebody made before the tool did whole decks, by the id in its address. */
 export default function PreviewClient() {
-  const [phase, setPhase] = useState<"idle" | "uploading" | "generating" | "done" | "error">("idle");
-  const [error, setError] = useState("");
   const [preview, setPreview] = useState<Preview | null>(null);
-  const [fileName, setFileName] = useState("");
-  const [elapsed, setElapsed] = useState(0);
-  const inputRef = useRef<HTMLInputElement>(null);
-  const pollRef = useRef<number | null>(null);
-
-  const stopPolling = () => {
-    if (pollRef.current) window.clearInterval(pollRef.current);
-    pollRef.current = null;
-  };
-
-  const poll = useCallback((id: string) => {
-    stopPolling();
-    const started = Date.now();
-    pollRef.current = window.setInterval(async () => {
-      setElapsed(Math.round((Date.now() - started) / 1000));
-      try {
-        const res = await fetch(`${PREVIEW_API}?id=${encodeURIComponent(id)}`, { cache: "no-store" });
-        const data = (await res.json()) as Preview & { error?: string };
-        if (!res.ok) throw new Error(data.error || "lost");
-        if (data.status === "ready") {
-          stopPolling();
-          setPreview(data);
-          setPhase("done");
-        } else if (data.status === "failed") {
-          stopPolling();
-          setError(data.error || "The preview did not finish. Try again.");
-          setPhase("error");
-        }
-      } catch {
-        /* keep polling; the stale check on the server ends it after five minutes */
-      }
-    }, 3000);
-  }, []);
+  const [gone, setGone] = useState(false);
 
   useEffect(() => {
-    const id = new URLSearchParams(window.location.search).get("id");
-    if (!id) return;
-    setPhase("generating");
+    const id = new URLSearchParams(window.location.search).get("id") ?? "";
     fetch(`${PREVIEW_API}?id=${encodeURIComponent(id)}`)
       .then((r) => r.json())
-      .then((data: Preview) => {
-        if (data.status === "ready") {
-          setPreview(data);
-          setFileName(data.filename || "");
-          setPhase("done");
-        } else if (data.status === "pending") {
-          setPreview(data);
-          setFileName(data.filename || "");
-          poll(id);
-        } else {
-          setPhase("idle");
-        }
-      })
-      .catch(() => setPhase("idle"));
-    return stopPolling;
-  }, [poll]);
+      .then((data: Preview) => (data.status === "ready" ? setPreview(data) : setGone(true)))
+      .catch(() => setGone(true));
+  }, []);
 
-  const start = useCallback(
-    async (file: File) => {
-      if (!/\.pptx$/i.test(file.name)) {
-        setError("Only .pptx files are supported. Export your deck as PowerPoint first.");
-        setPhase("error");
-        return;
-      }
-      setPhase("uploading");
-      setError("");
-      setFileName(file.name);
-      setElapsed(0);
-      try {
-        const form = new FormData();
-        form.append("file", file);
-        const res = await fetch(PREVIEW_API, { method: "POST", body: form });
-        const data = await res.json();
-        if (!res.ok) {
-          setError(data.error || "Something went wrong. Try again.");
-          setPhase("error");
-          return;
-        }
-        setPreview(data);
-        setPhase("generating");
-        try {
-          window.history.replaceState(null, "", `?id=${data.id}`);
-        } catch {}
-        poll(data.id);
-      } catch {
-        setError("Could not reach the preview service. Check your connection and try again.");
-        setPhase("error");
-      }
-    },
-    [poll],
-  );
-
-  const onDrop = useCallback(
-    (e: React.DragEvent) => {
-      e.preventDefault();
-      const f = e.dataTransfer.files?.[0];
-      if (f) start(f);
-    },
-    [start],
-  );
-
-  if (phase !== "done" || !preview) {
-    const working = phase === "uploading" || phase === "generating";
+  if (!preview) {
     return (
-      <div
-        onDragOver={(e) => e.preventDefault()}
-        onDrop={onDrop}
-        style={{ maxWidth: 620, margin: "0 auto", background: "var(--ds-bg)", border: "2px dashed var(--ds-border)", borderRadius: 18, padding: "44px 28px", textAlign: "center" }}
-      >
-        {working ? (
-          <>
-            <div style={{ fontSize: 17, fontWeight: 700, color: "var(--ds-text-primary)", marginBottom: 8 }}>
-              {phase === "uploading" ? `Reading ${fileName || "your deck"}...` : `Redesigning two slides of ${fileName || "your deck"}...`}
-            </div>
-            <p style={{ fontSize: 14, color: "var(--ds-text-secondary)", margin: 0 }}>
-              {phase === "uploading"
-                ? "Pulling out the text, the numbers and the layout."
-                : `The title slide and your busiest content slide. Usually 40 to 70 seconds${elapsed > 0 ? `, ${elapsed}s so far` : ""}.`}
-            </p>
-            {preview && phase === "generating" && (
-              <ul style={{ listStyle: "none", padding: 0, margin: "18px auto 0", maxWidth: 440, textAlign: "left" }}>
-                {preview.sourceSlides.map((s) => (
-                  <li key={s.slideNumber} style={{ fontSize: 13.5, color: "var(--ds-text-secondary)", padding: "6px 0", borderTop: "1px solid var(--ds-border)" }}>
-                    <span style={{ fontWeight: 600, color: "var(--ds-text-primary)" }}>Slide {s.slideNumber}</span> {firstLine(s)}
-                  </li>
-                ))}
-              </ul>
-            )}
-          </>
-        ) : (
-          <>
-            <div style={{ fontSize: 17, fontWeight: 700, color: "var(--ds-text-primary)", marginBottom: 8 }}>
-              Drop your .pptx here
-            </div>
-            <p style={{ fontSize: 14, color: "var(--ds-text-secondary)", margin: "0 0 20px" }}>
-              Up to 4MB. No account. Your file is read in memory and discarded; only the two rebuilt slides are kept for this link.
-            </p>
-            <button className="btn btn-primary btn-lg" onClick={() => inputRef.current?.click()}>
-              Choose a deck to preview
-            </button>
-            {phase === "error" && (
-              <p style={{ color: "#C24E3E", fontSize: 14, marginTop: 16, marginBottom: 0 }}>{error}</p>
-            )}
-          </>
-        )}
-        <input
-          ref={inputRef}
-          type="file"
-          accept=".pptx,application/vnd.openxmlformats-officedocument.presentationml.presentation"
-          style={{ display: "none" }}
-          onChange={(e) => {
-            const f = e.target.files?.[0];
-            if (f) start(f);
-            e.target.value = "";
-          }}
-        />
+      <div style={{ maxWidth: 560, margin: "0 auto", textAlign: "center" }}>
+        <h1 style={{ fontSize: 24, fontWeight: 800, color: "var(--ds-text-primary)" }}>{gone ? "This preview is no longer here" : "Opening your preview"}</h1>
+        {gone && <Link href={TOOL} className="btn btn-primary btn-lg" style={{ marginTop: 20 }}>Redesign a PowerPoint, free</Link>}
       </div>
     );
   }
 
-  const [cover, content] = preview.sourceSlides;
+  const content = preview.sourceSlides[1];
   const slideUrl = (n: number) => `${APP_URL}/api/public/redesign-preview/${preview.id}/slide/${n}`;
-  const remaining = Math.max(0, preview.totalSlides - preview.sourceSlides.length);
 
   return (
     <div style={{ maxWidth: 1040, margin: "0 auto" }}>
@@ -267,23 +121,12 @@ export default function PreviewClient() {
 
         <div style={{ marginTop: 28, padding: "22px 20px", borderRadius: 14, background: "linear-gradient(135deg, #12121f 0%, #1a1a2e 60%, #1F6B6B 100%)", color: "#fff", display: "flex", flexWrap: "wrap", gap: 16, alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ minWidth: 240, flex: 1 }}>
-            <div style={{ fontSize: 18, fontWeight: 800, marginBottom: 4 }}>
-              {remaining > 0 ? `${remaining} more slides to go.` : "That is the whole deck."}
-            </div>
-            <div style={{ fontSize: 14, opacity: 0.8, lineHeight: 1.5 }}>
-              A free account rebuilds the full deck in your brand, pulled from your website, and gives you the PowerPoint back. No card.
-            </div>
+            <div style={{ fontSize: 18, fontWeight: 800, marginBottom: 4 }}>The tool does whole decks now</div>
+            <div style={{ fontSize: 14, opacity: 0.8, lineHeight: 1.5 }}>Up to 10 slides, in your own colors, free and with no account. Drop the file again and get the rest.</div>
           </div>
-          <a href={SIGNUP} className="btn btn-primary btn-lg" style={{ whiteSpace: "nowrap" }}>Rebuild the whole deck free</a>
+          <Link href={TOOL} className="btn btn-primary btn-lg" style={{ whiteSpace: "nowrap" }}>Redesign the whole deck</Link>
         </div>
       </div>
-
-      <p style={{ textAlign: "center", fontSize: 13, color: "var(--ds-text-secondary)", marginTop: 18 }}>
-        Preview built without your brand. The full rebuild reads your logo, colours and type from your website first.{" "}
-        <button type="button" onClick={() => { setPreview(null); setPhase("idle"); try { window.history.replaceState(null, "", window.location.pathname); } catch {} }} style={{ background: "none", border: 0, padding: 0, color: "#1F6B6B", cursor: "pointer", font: "inherit", textDecoration: "underline" }}>
-          Try another deck
-        </button>
-      </p>
     </div>
   );
 }

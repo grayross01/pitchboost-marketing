@@ -12,6 +12,8 @@ import { PRESENTATIONS } from "@/lib/presentations";
 import { MAKERS } from "@/lib/makers";
 import { getMakerFor, makerLocales } from "@/lib/makers-i18n";
 import { getPresentationFor } from "@/lib/presentations-i18n";
+import { redesignToolLanguages } from "@/components/marketing/redesign-tool-view";
+import { REDESIGN_TOOL_UPDATED } from "@/lib/redesign-tool";
 import { LOCALES, LOCALE_PREFIX, PRESENTATION_LOCALES } from "@/lib/redesign-i18n";
 import { getAllPosts } from "@/lib/blog";
 import { STATIC_PAGE_DATES, FEATURE_PAGE_DATES, INDUSTRIES_UPDATED, COMPETITORS_UPDATED, REDESIGNS_UPDATED, HELP_UPDATED, CITIES_UPDATED, NET_SHEET_UPDATED } from "@/lib/page-dates";
@@ -40,7 +42,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/best-listing-presentation-software", changeFrequency: "monthly", priority: 0.8 },
     { path: "/tools", changeFrequency: "monthly", priority: 0.7 },
     { path: "/tools/free-ai-presentation-maker", changeFrequency: "monthly", priority: 0.9 },
-    { path: "/tools/redesign-preview", changeFrequency: "monthly", priority: 0.9 },
     { path: "/tools/deck-evaluator", changeFrequency: "monthly", priority: 0.8 },
     { path: "/tools/open-house-sign-in", changeFrequency: "monthly", priority: 0.7 },
     { path: "/tools/closing-timeline", changeFrequency: "monthly", priority: 0.7 },
@@ -99,6 +100,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       entries.push({ url: languages[l], changeFrequency: "monthly", priority: l === "en" ? 0.9 : 0.8, lastModified: getMakerFor(l, m.slug)?.updated ?? m.updated, alternates: { languages } });
     }
   }
+
+  // The free redesign tool, in every language.
+  const toolLanguages = redesignToolLanguages(BASE);
+  for (const l of LOCALES) entries.push({ url: toolLanguages[l], changeFrequency: "monthly", priority: l === "en" ? 0.95 : 0.85, lastModified: REDESIGN_TOOL_UPDATED, alternates: { languages: toolLanguages } });
 
   entries.push({ url: `${BASE}/features`, changeFrequency: "monthly", priority: 0.85, lastModified: STATIC_PAGE_DATES["/features"] });
   for (const f of FEATURES) {

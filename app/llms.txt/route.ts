@@ -121,7 +121,7 @@ export function GET() {
     "",
     `- [Free AI presentation maker](${BASE}/tools/free-ai-presentation-maker): say what the presentation is about and get a designed deck at a link in about two minutes; two a day, no account`,
     ...MAKERS.map((m) => `- [${m.navLabel}](${BASE}/tools/${m.slug}): ${m.metaDescription}`),
-    `- [PowerPoint redesign preview](${BASE}/tools/redesign-preview): upload a .pptx and see the title slide and the busiest content slide redesigned in about a minute, every number kept; no account`,
+    `- [Free PowerPoint redesign](${BASE}/tools/powerpoint-redesign): drop a .pptx and get the whole deck back redesigned, up to 10 slides, in its own words, pictures and colors (or a website's brand); no account. Keeping it in a free account lets you edit it and download the PowerPoint`,
     `- [Pitch deck evaluator](${BASE}/tools/deck-evaluator): graded evaluation of any .pptx with prioritized fixes and the claims to verify`,
     `- [Free tools hub](${BASE}/tools): every free, no-signup tool in one place`,
     `- [Open house sign-in](${BASE}/tools/open-house-sign-in): branded QR sign-in sheet; every visitor is emailed to the agent as a lead`,

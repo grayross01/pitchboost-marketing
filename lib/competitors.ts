@@ -921,7 +921,7 @@ export const COMPETITORS: Competitor[] = [
         "competitor": "Watermark on Free"
       },
       {
-        "label": "Free no-sign-up redesign preview",
+        "label": "Free redesign with no sign-up, up to 10 slides",
         "pitchboost": true,
         "competitor": true
       },
@@ -979,7 +979,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "q": "Is there a free way to see what PitchBoost would do to my deck?",
-        "a": "Yes. The free redesign preview on pitchboost.ai takes a .pptx and returns your title slide and your busiest content slide redesigned, with no account. The full deck, in your brand, needs a free account."
+        "a": "Yes. The free PowerPoint redesign on pitchboost.ai takes a .pptx and returns the deck redesigned, up to 10 slides, with no account. To edit it or download it as a PowerPoint, keep it in a free account."
       },
       {
         "q": "Which is cheaper?",
@@ -1139,7 +1139,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "q": "Does PitchBoost also have a no-sign-up preview?",
-        "a": "Yes. The free redesign preview returns two of your slides rebuilt, with no account. The whole deck in your brand needs a free account, and up to 10 slides it downloads free as a PowerPoint or PDF, with a small badge."
+        "a": "Yes. The free PowerPoint redesign returns up to 10 slides rebuilt, with no account. Keep the deck in a free account and up to 10 slides it downloads free as a PowerPoint or PDF, with a small badge."
       },
       {
         "q": "Which keeps my content more faithfully?",
@@ -1147,7 +1147,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "q": "What about very large files?",
-        "a": "Sharayeh takes files up to 30MB free and 300MB on Pro. PitchBoost's app has no fixed file limit; the free preview tool on pitchboost.ai caps at 4MB."
+        "a": "Sharayeh takes files up to 30MB free and 300MB on Pro. PitchBoost's app has no fixed file limit; the free redesign tool on pitchboost.ai makes a heavy file's pictures smaller in your browser before sending it."
       }
     ],
     "ctaHeadline": "Your deck, in your brand, checked."

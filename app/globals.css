@@ -1962,8 +1962,13 @@ body {
   .marketing .footer { padding: 48px 0 32px; }
 }
 
+/* The free redesign tool: before above after on a phone, where side by side leaves before the size of a stamp. */
+@media (max-width: 640px) {
+  .redesign-result { grid-template-columns: minmax(0, 1fr) !important; }
+}
+
 /* Topic box on the presentation pages (components/marketing/topic-box.tsx). */
-.topic-input::placeholder { color: var(--ds-text-tertiary); }
+.topic-input::placeholder { color: var(--ds-text-light); }
 .topic-input-dark::placeholder { color: rgba(255, 255, 255, 0.6); }
 
 /* /chatgpt: how PitchBoost and ChatGPT work together. The hero keeps one big

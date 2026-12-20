@@ -21,7 +21,6 @@ export const STATIC_PAGE_DATES: Record<string, string> = {
   "/best-listing-presentation-software": "2026-07-11",
   "/tools": "2026-11-19",
   "/tools/free-ai-presentation-maker": "2026-11-19",
-  "/tools/redesign-preview": "2026-09-19",
   "/tools/deck-evaluator": "2026-08-31",
   "/tools/open-house-sign-in": "2026-07-12",
   "/tools/closing-timeline": "2026-07-12",

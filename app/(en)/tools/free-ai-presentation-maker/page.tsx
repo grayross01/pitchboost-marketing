@@ -126,7 +126,7 @@ export default function FreePresentationMakerPage() {
             ))}
           </div>
           <p style={{ textAlign: "center", fontSize: 14, color: "var(--ds-text-secondary)", marginTop: 28 }}>
-            Already have slides? The <Link href="/tools/redesign-preview" style={{ color: "#1F6B6B" }}>free redesign preview</Link> rebuilds two of them, no account either. Or see <Link href="/ai-presentation-maker" style={{ color: "#1F6B6B" }}>how PitchBoost builds each kind of presentation</Link>.
+            Already have slides? The <Link href="/tools/powerpoint-redesign" style={{ color: "#1F6B6B" }}>free PowerPoint redesign</Link> does up to 10 of them, no account either. Or see <Link href="/ai-presentation-maker" style={{ color: "#1F6B6B" }}>how PitchBoost builds each kind of presentation</Link>.
           </p>
           <p style={{ textAlign: "center", fontSize: 14, color: "var(--ds-text-secondary)", marginTop: 10 }}>
             Making something specific? There is a free tool for each:{" "}
