@@ -77,7 +77,7 @@ export const REDESIGN_UI: Record<Locale, RedesignUi> = {
     galleryBefore: "Before",
     galleryAfter: "After",
     galleryFoot: "Want this on your own slides before signing up?",
-    galleryFootLink: "The free preview rebuilds two of them.",
+    galleryFootLink: "Redesign up to 10 of them free, with no account.",
   },
   es: {
     breadcrumbHome: "Inicio",
@@ -108,7 +108,7 @@ export const REDESIGN_UI: Record<Locale, RedesignUi> = {
     galleryBefore: "Antes",
     galleryAfter: "Después",
     galleryFoot: "¿Quieres verlo en tus propias diapositivas antes de registrarte?",
-    galleryFootLink: "La vista previa gratuita reconstruye dos de ellas.",
+    galleryFootLink: "Rediseña hasta 10 gratis, sin cuenta.",
   },
   pt: {
     breadcrumbHome: "Início",
@@ -139,7 +139,7 @@ export const REDESIGN_UI: Record<Locale, RedesignUi> = {
     galleryBefore: "Antes",
     galleryAfter: "Depois",
     galleryFoot: "Quer ver isso nos seus próprios slides antes de se cadastrar?",
-    galleryFootLink: "A prévia gratuita reconstrói dois deles.",
+    galleryFootLink: "Refaça até 10 deles grátis, sem conta.",
   },
   fr: {
     breadcrumbHome: "Accueil",
@@ -170,7 +170,7 @@ export const REDESIGN_UI: Record<Locale, RedesignUi> = {
     galleryBefore: "Avant",
     galleryAfter: "Après",
     galleryFoot: "Vous voulez voir le résultat sur vos propres diapositives avant de vous inscrire ?",
-    galleryFootLink: "L'aperçu gratuit en reconstruit deux.",
+    galleryFootLink: "Refaites-en jusqu'à 10 gratuitement, sans compte.",
   },
   ar: REDESIGN_UI_AR,
   de: {
@@ -202,7 +202,7 @@ export const REDESIGN_UI: Record<Locale, RedesignUi> = {
     galleryBefore: "Vorher",
     galleryAfter: "Nachher",
     galleryFoot: "Willst du das an deinen eigenen Folien sehen, bevor du dich registrierst?",
-    galleryFootLink: "Die kostenlose Vorschau (auf Englisch) baut zwei davon neu auf.",
+    galleryFootLink: "Gestalte bis zu 10 davon kostenlos neu, ohne Konto.",
     howHref: "/de/help/redesign-a-powerpoint",
   },
 };

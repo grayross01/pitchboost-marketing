@@ -24,6 +24,9 @@ const nextConfig: NextConfig = {
       { source: "/login", destination: "https://app.pitchboost.ai/login", permanent: false },
       // Old slug of the sales-deck post; Search Console still shows it.
       { source: "/blog/sales-deck-vs-pitch-deck-key-differences-and-when-to-use-each", destination: "/blog/sales-deck-vs-pitch-deck", permanent: true },
+      // The two-slide preview became the whole redesign. A link to a preview
+      // somebody made (?id=) still opens it.
+      { source: "/tools/redesign-preview", missing: [{ type: "query", key: "id" }], destination: "/tools/powerpoint-redesign", permanent: true },
       // The research pages were taken down; their old addresses lead to the
       // nearest live page (anything else under /research to the home page).
       { source: "/research", destination: "/", permanent: true },

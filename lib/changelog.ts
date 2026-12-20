@@ -14,6 +14,12 @@ export interface ChangelogEntry {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-20",
+    title: "A whole PowerPoint redesigned, with no account",
+    body: "The free redesign tool used to do two slides. Now it does the whole deck, up to 10 slides, in the colors, fonts and logo of your file or of your website. The new deck opens at a link you can share for 7 days; keep it in a free account to edit it and download the PowerPoint. In English, Spanish, Portuguese, French, German and Arabic.",
+    area: "Redesign",
+  },
+  {
+    date: "2026-12-20",
     title: "Free PowerPoint and PDF downloads, up to 10 slides",
     body: "A deck of up to 10 slides now downloads free as a PowerPoint, a PDF or a Google Slides file, with a small PitchBoost badge on each slide. Longer decks, and decks without the badge, come with a plan or a one-time payment for that deck.",
     area: "Billing",

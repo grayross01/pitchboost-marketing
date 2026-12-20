@@ -134,7 +134,7 @@ export const MAKERS_FR: MakerPage[] = [
       },
       {
         "q": "J'ai déjà un pitch deck. Peut-il plutôt améliorer celui-là ?",
-        "a": "Oui. Importez le fichier PowerPoint et PitchBoost le redessine, en conservant chaque diapositive, chaque mot et chaque chiffre. L'aperçu gratuit de la refonte traite deux de vos diapositives, sans compte."
+        "a": "Oui. Importez le fichier PowerPoint et PitchBoost le redessine, en conservant chaque diapositive, chaque mot et chaque chiffre. La refonte gratuite traite jusqu'à 10 diapositives, sans compte."
       }
     ],
     "guides": [

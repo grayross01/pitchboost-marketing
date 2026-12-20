@@ -128,7 +128,7 @@ export const MAKERS: MakerPage[] = [
       },
       {
         q: "I already have a pitch deck. Can it improve that one instead?",
-        a: "Yes. Upload the PowerPoint and PitchBoost redesigns it, keeping every slide, word and number. The free redesign preview does two of your slides with no account.",
+        a: "Yes. Upload the PowerPoint and PitchBoost redesigns it, keeping every slide, word and number. The free PowerPoint redesign does up to 10 slides with no account.",
       },
     ],
     guides: [

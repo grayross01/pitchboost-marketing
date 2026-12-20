@@ -5,7 +5,7 @@ import { MAKERS } from "@/lib/makers";
 export const metadata: Metadata = {
   title: "Free Tools: AI Presentation, Pitch Deck and Proposal Generators",
   description:
-    "Free, no-signup tools: make a presentation, a pitch deck, a sales pitch, a proposal, a QBR or a board deck with AI, turn text or a PDF into slides, preview a PowerPoint redesign, grade a deck, and real estate tools for agents.",
+    "Free, no-signup tools: make a presentation, a pitch deck, a sales pitch, a proposal, a QBR or a board deck with AI, turn text or a PDF into slides, redesign a PowerPoint, grade a deck, and real estate tools for agents.",
   alternates: { canonical: "/tools" },
 };
 
@@ -16,13 +16,13 @@ const TOOLS = [
     desc: "Say what your presentation is about and get a designed deck at a link in about two minutes. A lesson, a report, a talk or a pitch. No account.",
     tag: "For anyone who presents",
   },
-  ...MAKERS.map((m) => ({ href: `/tools/${m.slug}`, title: m.navLabel, desc: m.hubDesc, tag: m.hubTag })),
   {
-    href: "/tools/redesign-preview",
-    title: "PowerPoint redesign preview",
-    desc: "Drop a .pptx and see two of your own slides redesigned in about a minute, every word and number kept. No account, no email.",
+    href: "/tools/powerpoint-redesign",
+    title: "Free PowerPoint redesign",
+    desc: "Drop a .pptx and the whole deck comes back redesigned, up to 10 slides, in your own words, pictures and colors. About two minutes. No account.",
     tag: "For anyone with a deck that needs help",
   },
+  ...MAKERS.map((m) => ({ href: `/tools/${m.slug}`, title: m.navLabel, desc: m.hubDesc, tag: m.hubTag })),
   {
     href: "/tools/deck-evaluator",
     title: "Pitch deck evaluator",
@@ -79,7 +79,7 @@ export default function ToolsIndexPage() {
             Free tools, no sign-up
           </h1>
           <p style={{ color: "var(--ds-text-light)", fontSize: "1.05rem", maxWidth: 640, margin: "12px auto 0", lineHeight: 1.7 }}>
-            Make a presentation, preview a redesign of the one you have, or grade a deck. Real estate
+            Make a presentation, redesign the one you have, or grade a deck. Real estate
             agents get closing timelines, net sheets and open-house sign-in too.
           </p>
         </div>
