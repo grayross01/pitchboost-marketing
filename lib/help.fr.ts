@@ -47,7 +47,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
         "heading": "Ce qui change et ce qui ne change pas",
         "paragraphs": [
           "Le contenu de chaque diapositive est conservé : titres, texte, chiffres, valeurs des graphiques et structure destinée à l'orateur. Tout ce qui est visuel est refait : mise en page, hiérarchie, typographie, couleurs, espacements et images, le tout dans la marque récupérée sur votre site web.",
-          "Les diapositives denses sont restructurées plutôt que réduites. Un mur de puces devient une mise en page adaptée à son contenu (étapes, comparaison, grille). Rien n'est inventé ; une vérification des faits compare la présentation refaite à votre original."
+          "Les diapositives denses sont restructurées plutôt que réduites. Un mur de puces devient une mise en page adaptée à son contenu (étapes, comparaison, grille). Une vérification des faits compare la présentation refaite à votre original."
         ]
       },
       {
@@ -68,11 +68,11 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       },
       {
         "q": "Combien ça coûte ?",
-        "a": "L'offre gratuite comprend une présentation IA par mois, jusqu'à 10 diapositives, avec un petit badge PitchBoost. Starter coûte $7 par mois pour jusqu'à 25 diapositives et aucun badge ; Pro coûte $29 par mois pour jusqu'à 60 diapositives et les domaines personnalisés."
+        "a": "L'offre gratuite comprend une présentation IA par mois, jusqu'à 10 diapositives, avec un petit badge PitchBoost, et ses téléchargements PowerPoint, PDF et Google Slides sont gratuits. Starter coûte $7 par mois pour jusqu'à 25 diapositives et aucun badge ; Pro coûte $29 par mois pour jusqu'à 60 diapositives et les domaines personnalisés."
       }
     ],
     "related": ["google-slides-and-keynote", "slide-limits-by-plan", "download-powerpoint-or-pdf", "how-long-does-a-deck-take"],
-    "updated": "2026-11-25"
+    "updated": "2026-12-22"
   },
 
   {
@@ -122,7 +122,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
     "category": "redesign",
     "title": "Combien de diapositives PitchBoost refait selon l'offre",
     "metaDescription": "L'offre gratuite ouvre les 10 premières diapositives d'une présentation, Starter jusqu'à 25, Pro et Business jusqu'à 60. Une présentation plus longue est refaite quand même : les diapositives en trop restent verrouillées jusqu'au déverrouillage.",
-    "answer": "L'offre gratuite ouvre les 10 premières diapositives d'une présentation, Starter jusqu'à 25, et Pro et Business jusqu'à 60. Une présentation plus longue est refaite quand même, jusqu'à 20 diapositives avec l'offre gratuite : les diapositives au-delà de votre limite sont terminées, mais verrouillées. Elles s'ouvrent avec une offre, ou avec un paiement unique pour cette présentation ($9 pour les présentations jusqu'à 25 diapositives, $19 jusqu'à 60). Si vous préférez une présentation plus courte, PitchBoost peut la condenser pour qu'elle tienne dans votre limite.",
+    "answer": "L'offre gratuite ouvre les 10 premières diapositives d'une présentation, Starter jusqu'à 25, et Pro et Business jusqu'à 60. Une présentation plus longue est refaite quand même, jusqu'à 20 diapositives avec l'offre gratuite : les diapositives au-delà de votre limite sont terminées, mais verrouillées. Elles s'ouvrent avec une offre, ou avec un paiement unique pour cette présentation ($9 pour les présentations jusqu'à 25 diapositives, $19 jusqu'à 60). Si vous préférez une présentation plus courte, PitchBoost peut la condenser pour qu'elle tienne dans votre limite. Une présentation de 10 diapositives au plus se télécharge aussi gratuitement, en PowerPoint, PDF ou Google Slides.",
     "sections": [
       {
         "heading": "Les limites",
@@ -159,7 +159,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       }
     ],
     "related": ["redesign-a-powerpoint", "credits-and-plans", "download-powerpoint-or-pdf"],
-    "updated": "2026-11-25"
+    "updated": "2026-12-22"
   },
 
   {
@@ -207,11 +207,11 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       },
       {
         "q": "Existe-t-il un export Google Slides ?",
-        "a": "Oui. Dans la liste « Télécharger » de l'écran de partage, la ligne « Google Slides » enregistre une copie modifiable de la présentation dans votre Google Drive, prête à être ouverte dans Google Slides. L'export Google Slides est inclus dans les mêmes offres que les téléchargements PowerPoint et PDF."
+        "a": "Oui. Dans la liste « Télécharger » de l'écran de partage, la ligne « Google Slides » enregistre une copie modifiable de la présentation dans votre Google Drive, prête à être ouverte dans Google Slides. L'export Google Slides fonctionne comme les téléchargements PowerPoint et PDF : gratuit jusqu'à 10 diapositives, puis avec une offre payante ou un paiement unique pour une présentation plus longue."
       }
     ],
     "related": ["share-a-deck-link", "google-slides-and-keynote", "credits-and-plans"],
-    "updated": "2026-11-27"
+    "updated": "2026-12-22"
   },
 
   {
@@ -306,7 +306,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
     "faqs": [
       {
         "q": "Le plugin fonctionne-t-il avec un compte ChatGPT gratuit ?",
-        "a": "Oui. Ajoutez-le depuis l'annuaire des plugins comme n'importe quel autre plugin. Un compte PitchBoost gratuit fonctionne aussi, avec une présentation par mois."
+        "a": "Oui. Ajoutez-le depuis l'annuaire des plugins comme n'importe quel autre plugin. Un compte PitchBoost gratuit fonctionne aussi : une présentation par mois, et celles de 10 diapositives au plus se téléchargent gratuitement en PowerPoint ou en PDF."
       },
       {
         "q": "Où va la présentation refaite ?",
@@ -318,7 +318,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       }
     ],
     "related": ["connect-claude", "redesign-a-powerpoint", "credits-and-plans"],
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
 
   {
@@ -368,11 +368,11 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       },
       {
         "q": "Est-ce que cela utilise mes crédits ?",
-        "a": "Oui, comme dans l'application : une refonte ou une nouvelle présentation coûte 100 crédits jusqu'à 10 diapositives, plus 8 pour chaque diapositive au-delà. Lister et récupérer des présentations est gratuit."
+        "a": "Oui, comme dans l'application : une refonte ou une nouvelle présentation coûte 100 crédits jusqu'à 10 diapositives, plus 8 pour chaque diapositive au-delà. Lister et récupérer des présentations est gratuit. Les crédits de l'offre gratuite couvrent une présentation par mois, et une présentation de 10 diapositives au plus se télécharge gratuitement en PowerPoint ou en PDF."
       }
     ],
     "related": ["connect-chatgpt", "redesign-a-powerpoint", "credits-and-plans"],
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
 
   {

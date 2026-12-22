@@ -123,6 +123,10 @@ const FAQS = [
     a: "Yes. PitchBoost is a plugin in ChatGPT's plugin directory, and it works on free ChatGPT accounts. Add it, sign in to PitchBoost once, then attach a .pptx and ask for a redesign, or describe a new deck. ChatGPT replies with the link; open it in PitchBoost for the full preview and downloads. The help center has the steps.",
   },
   {
+    q: "Is it free to use from ChatGPT or Claude?",
+    a: "Yes. A free PitchBoost account is enough: one AI deck a month, new or redesigned, up to 10 slides. Share it as a link or download it free as a PowerPoint, a PDF or a Google Slides copy, with a small PitchBoost badge. Longer decks take a paid plan or a one-time payment for that deck.",
+  },
+  {
     q: "Why use PitchBoost's API instead of just prompting Claude directly?",
     a: "When you prompt Claude directly, you get text or a rough slide structure. When you use PitchBoost through the API or MCP, you get a finished, branded deck, your logo, your colors, your templates, published to a shareable link with viewer analytics. The AI handles content; PitchBoost handles everything that makes it look and function like a real sales asset.",
   },

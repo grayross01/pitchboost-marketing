@@ -72,7 +72,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
         heading: "What changes and what does not",
         paragraphs: [
           "The content of each slide is preserved: titles, body text, numbers, chart values and speaker-facing structure. What gets rebuilt is everything visual: layout, hierarchy, typography, color, spacing and imagery, all in the brand captured from your website.",
-          "Dense slides are restructured rather than shrunk. A wall of bullets becomes a layout that matches its content (steps, a comparison, a grid). Nothing is invented; a fact check compares the rebuilt deck to your original.",
+          "Dense slides are restructured rather than shrunk. A wall of bullets becomes a layout that matches its content (steps, a comparison, a grid). A fact check compares the rebuilt deck to your original.",
         ],
       },
       {
@@ -93,11 +93,11 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
       {
         q: "What does it cost?",
-        a: "The free plan includes one AI deck a month, up to 10 slides, with a small PitchBoost badge. Starter is $7 a month for up to 25 slides and no badge; Pro is $29 a month for up to 60 slides and custom domains.",
+        a: "The free plan includes one AI deck a month, up to 10 slides, with a small PitchBoost badge, and its PowerPoint, PDF and Google Slides downloads are free. Starter is $7 a month for up to 25 slides and no badge; Pro is $29 a month for up to 60 slides and custom domains.",
       },
     ],
     related: ["google-slides-and-keynote", "slide-limits-by-plan", "download-powerpoint-or-pdf", "how-long-does-a-deck-take"],
-    updated: "2026-11-25",
+    updated: "2026-12-22",
   },
 
   {
@@ -151,7 +151,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
     metaDescription:
       "Free opens the first 10 slides of a deck, Starter up to 25, Pro and Business up to 60. A longer deck is still built: the extra slides are locked until you unlock them.",
     answer:
-      "The free plan opens the first 10 slides of a deck, Starter up to 25, and Pro and Business up to 60. A longer deck is still built, up to 20 slides on the free plan: the slides past your limit are finished but locked. They open with a plan, or with a one-time payment for that deck ($9 for decks up to 25 slides, $19 up to 60). If you would rather have a shorter deck, PitchBoost can condense it to fit your limit instead.",
+      "The free plan opens the first 10 slides of a deck, Starter up to 25, and Pro and Business up to 60. A longer deck is still built, up to 20 slides on the free plan: the slides past your limit are finished but locked. They open with a plan, or with a one-time payment for that deck ($9 for decks up to 25 slides, $19 up to 60). If you would rather have a shorter deck, PitchBoost can condense it to fit your limit instead. A deck of up to 10 slides also downloads free, as a PowerPoint, PDF or Google Slides copy.",
     sections: [
       {
         heading: "The limits",
@@ -188,7 +188,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
     ],
     related: ["redesign-a-powerpoint", "credits-and-plans", "download-powerpoint-or-pdf"],
-    updated: "2026-11-25",
+    updated: "2026-12-22",
   },
 
   {
@@ -238,11 +238,11 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
       {
         q: "Is there a Google Slides export?",
-        a: "Yes. On the share screen, the Google Slides row under Download puts an editable copy of the deck in your Google Drive, ready to open in Google Slides. It comes with the same plans as the PowerPoint and PDF downloads.",
+        a: "Yes. On the share screen, the Google Slides row under Download puts an editable copy of the deck in your Google Drive, ready to open in Google Slides. It works like the PowerPoint and PDF downloads: free up to 10 slides, and with a paid plan or a one-time payment for a longer deck.",
       },
     ],
     related: ["share-a-deck-link", "google-slides-and-keynote", "credits-and-plans"],
-    updated: "2026-11-27",
+    updated: "2026-12-22",
   },
 
   {
@@ -341,7 +341,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
     faqs: [
       {
         q: "Does the plugin work on a free ChatGPT account?",
-        a: "Yes. Add it from the plugin directory like any other plugin. A free PitchBoost account works too, with one deck a month.",
+        a: "Yes. Add it from the plugin directory like any other plugin. A free PitchBoost account works too: one deck a month, and a deck of up to 10 slides downloads free as a PowerPoint or a PDF.",
       },
       {
         q: "Where does the rebuilt deck go?",
@@ -353,7 +353,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
     ],
     related: ["connect-claude", "redesign-a-powerpoint", "credits-and-plans"],
-    updated: "2026-12-21",
+    updated: "2026-12-22",
   },
 
   {
@@ -405,11 +405,11 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
       {
         q: "Does it use my credits?",
-        a: "Yes, the same as the app: a rebuild or a new deck is 100 credits up to 10 slides, plus 8 for each slide after that. Listing and fetching decks is free.",
+        a: "Yes, the same as the app: a rebuild or a new deck is 100 credits up to 10 slides, plus 8 for each slide after that. Listing and fetching decks is free. The free plan's credits cover one deck a month, and a deck of up to 10 slides downloads free as a PowerPoint or a PDF.",
       },
     ],
     related: ["connect-chatgpt", "redesign-a-powerpoint", "credits-and-plans"],
-    updated: "2026-12-21",
+    updated: "2026-12-22",
   },
 
   {

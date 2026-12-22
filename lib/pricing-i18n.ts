@@ -42,7 +42,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 credits a month (1 AI deck)",
         "Decks up to 10 slides",
-        "Live link, PowerPoint and PDF, with badge",
+        "Live link, PowerPoint, PDF and Google Slides, with badge",
         "Full viewer analytics and saved templates",
         "Research and fact checking included",
         "Your team, at no charge per person",
@@ -75,7 +75,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
         "Full viewer analytics and saved templates",
         "Your team, at no charge per person",
       ],
-      cta: "Start Free Trial",
+      cta: "Start with Pro",
     },
     business: {
       desc: "For teams that share a brand",
@@ -104,7 +104,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 créditos al mes (1 presentación con IA)",
         "Presentaciones de hasta 10 diapositivas",
-        "Enlace en vivo, PowerPoint y PDF, con insignia",
+        "Enlace en vivo, PowerPoint, PDF y Google Slides, con insignia",
         "Analíticas completas de visualización y plantillas guardadas",
         "Investigación y verificación de datos incluidas",
         "Tu equipo, sin costo por persona",
@@ -137,7 +137,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
         "Analíticas completas de visualización y plantillas guardadas",
         "Tu equipo, sin costo por persona",
       ],
-      cta: "Empezar la prueba gratis",
+      cta: "Empezar con Pro",
     },
     business: {
       desc: "Para equipos que comparten una marca",
@@ -166,7 +166,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 créditos por mês (1 apresentação com IA)",
         "Apresentações de até 10 slides",
-        "Link ao vivo, PowerPoint e PDF, com selo",
+        "Link ao vivo, PowerPoint, PDF e Google Slides, com selo",
         "Análises completas dos visualizadores e modelos salvos",
         "Pesquisa e checagem de fatos incluídas",
         "Sua equipe, sem custo por pessoa",
@@ -199,7 +199,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
         "Análises completas dos visualizadores e modelos salvos",
         "Sua equipe, sem custo por pessoa",
       ],
-      cta: "Começar o teste grátis",
+      cta: "Começar com o Pro",
     },
     business: {
       desc: "Para equipes que compartilham uma marca",
@@ -228,7 +228,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 crédits par mois (1 présentation IA)",
         "Présentations jusqu'à 10 diapositives",
-        "Lien en direct, PowerPoint et PDF, avec badge",
+        "Lien en direct, PowerPoint, PDF et Google Slides, avec badge",
         "Statistiques de lecture complètes et modèles enregistrés",
         "Recherche et vérification des faits incluses",
         "Votre équipe, sans frais par personne",
@@ -261,7 +261,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
         "Statistiques de lecture complètes et modèles enregistrés",
         "Votre équipe, sans frais par personne",
       ],
-      cta: "Démarrer l'essai gratuit",
+      cta: "Commencer avec Pro",
     },
     business: {
       desc: "Pour les équipes qui partagent une marque",
@@ -290,7 +290,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 رصيدًا شهريًا (عرض واحد بالذكاء الاصطناعي)",
         "عروض حتى 10 شرائح",
-        "رابط منشور وملفا PowerPoint وPDF، مع شارة",
+        "رابط منشور وملفات PowerPoint وPDF وGoogle Slides، مع شارة",
         "تحليلات كاملة للمشاهدين وقوالب محفوظة",
         "البحث والتحقق من الحقائق مشمولان",
         "فريقك، دون رسوم عن كل شخص",
@@ -323,7 +323,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
         "تحليلات كاملة للمشاهدين وقوالب محفوظة",
         "فريقك، دون رسوم عن كل شخص",
       ],
-      cta: "ابدأ التجربة المجانية",
+      cta: "ابدأ مع Pro",
     },
     business: {
       desc: "للفرق التي تتشارك علامة تجارية واحدة",
@@ -352,7 +352,7 @@ export const PLANS_COPY: Record<Locale, PlansCopy> = {
       features: [
         "150 Credits im Monat (1 KI-Präsentation)",
         "Präsentationen bis 10 Folien",
-        "Live-Link, PowerPoint und PDF, mit Badge",
+        "Live-Link, PowerPoint, PDF und Google Slides, mit Badge",
         "Volle Aufrufstatistiken und gespeicherte Vorlagen",
         "Recherche und Faktencheck inklusive",
         "Dein Team, ohne Aufpreis pro Person",

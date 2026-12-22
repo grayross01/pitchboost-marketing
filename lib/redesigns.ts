@@ -59,7 +59,7 @@ export const REDESIGNS: RedesignPage[] = [
     navLabel: "PowerPoint redesign",
     metaTitle: "PowerPoint Redesign: AI That Redesigns Your Deck | PitchBoost",
     metaDescription:
-      "Upload your PowerPoint and get it back professionally redesigned in your brand, same content, modern layout, in a few minutes. Free to try, no design skills needed.",
+      "Upload your PowerPoint and get it back professionally redesigned in your brand, same content, modern layout, in a few minutes. Free up to 10 slides, PowerPoint download included.",
     heroHeadline: "Your PowerPoint, redesigned by AI in minutes",
     heroSubhead:
       "Keep the content. Fix everything else. PitchBoost reads your .pptx, learns your brand from your website, and rebuilds every slide with professional layout, type, and color, while you watch.",
@@ -113,7 +113,7 @@ export const REDESIGNS: RedesignPage[] = [
     navLabel: "Pitch deck makeover",
     metaTitle: "Pitch Deck Makeover: AI Redesign for Founders | PitchBoost",
     metaDescription:
-      "Give your pitch deck a professional makeover with AI. Upload the deck, keep your story, and get investor-ready design in your brand, in minutes, free to try.",
+      "Give your pitch deck a professional makeover with AI. Upload the deck, keep your story, and get investor-ready design in your brand, in minutes, free up to 10 slides.",
     heroHeadline: "A pitch deck makeover that keeps your story and fixes your design",
     heroSubhead:
       "Investors decide fast, and a homemade-looking deck reads as a homemade-looking company. Upload what you have; PitchBoost rebuilds it into something you'd be proud to have forwarded.",
@@ -201,8 +201,8 @@ export const REDESIGNS: RedesignPage[] = [
         a: "Yes. Every deck opens in an editor where you can change copy, swap images, or ask the AI for specific revisions before you share or export it.",
       },
       {
-        q: "Is it really free to try?",
-        a: "The free plan includes one AI deck generation a month with no credit card. Enough to redesign your deck and judge the result yourself.",
+        q: "Is it really free?",
+        a: "Yes, up to 10 slides. The free plan includes one AI deck a month with no credit card, and a deck of up to 10 slides downloads free as a PowerPoint or a PDF, with a small PitchBoost badge.",
       },
     ],
     ctaHeadline: "Skip the design course. Upload the deck.",
@@ -413,7 +413,7 @@ export const REDESIGNS: RedesignPage[] = [
     navLabel: "Fix an ugly PowerPoint",
     metaTitle: "Fix an Ugly PowerPoint: AI Cleanup for Messy Slides | PitchBoost",
     metaDescription:
-      "Upload the deck you are embarrassed by and get it back clean: consistent type, aligned layouts, your brand colors, the same content. Free to try, a few minutes.",
+      "Upload the deck you are embarrassed by and get it back clean: consistent type, aligned layouts, your brand colors, the same content. Free up to 10 slides, in a few minutes.",
     heroHeadline: "Ugly slides in, clean slides out. Same words.",
     heroSubhead:
       "Mismatched fonts, six colors, clip art, a wall of bullets on slide 4. PitchBoost reads your .pptx, keeps every point you made, and rebuilds the deck with one type system, one palette (yours), and layouts that breathe.",
@@ -462,7 +462,7 @@ export const REDESIGNS: RedesignPage[] = [
     navLabel: "Google Slides and Keynote",
     metaTitle: "Redesign Google Slides or Keynote Decks with AI | PitchBoost",
     metaDescription:
-      "Export your Google Slides or Keynote deck to .pptx, upload it, and get a professionally redesigned version in your brand in minutes. Free to try.",
+      "Export your Google Slides or Keynote deck to .pptx, upload it, and get a professionally redesigned version in your brand in minutes. Free up to 10 slides.",
     heroHeadline: "Not just PowerPoint: Google Slides and Keynote, redesigned",
     heroSubhead:
       "Both tools export to .pptx in one click. Upload that file and PitchBoost keeps your story, learns your brand from your website, and rebuilds every slide, then hands you back an editable PowerPoint, a PDF, or a link.",
@@ -511,7 +511,7 @@ export const REDESIGNS: RedesignPage[] = [
     navLabel: "Training and course decks",
     metaTitle: "Redesign a Training Deck or Course Slides with AI | PitchBoost",
     metaDescription:
-      "Upload a training deck, workshop or course module and get it back consistent, readable and on brand, with every lesson and number intact. Free to try.",
+      "Upload a training deck, workshop or course module and get it back consistent, readable and on brand, with every lesson and number intact. Free up to 10 slides.",
     heroHeadline: "Training decks that look as good as the teaching",
     heroSubhead:
       "A twelve-week programme, an onboarding workshop, a certification module: PitchBoost keeps the sequence, the exercises and the numbers, and rebuilds the slides so people read them instead of squinting.",
@@ -560,7 +560,7 @@ export const REDESIGNS: RedesignPage[] = [
     navLabel: "Proposals and tender responses",
     metaTitle: "Redesign a Proposal or Tender Response Deck with AI | PitchBoost",
     metaDescription:
-      "Upload your proposal, RFP or tender response deck and get it back professionally laid out in your brand, with scope, pricing and commitments kept exactly. Free to try.",
+      "Upload your proposal, RFP or tender response deck and get it back professionally laid out in your brand, with scope, pricing and commitments kept exactly. Free up to 10 slides.",
     heroHeadline: "Proposals that look as considered as the offer",
     heroSubhead:
       "Scope, service levels, pricing tiers, transition plans. PitchBoost keeps every commitment word for word and rebuilds the deck so the evaluation committee reads a firm that has its act together.",
@@ -609,7 +609,7 @@ export const REDESIGNS: RedesignPage[] = [
     navLabel: "Data and survey decks",
     metaTitle: "Redesign a Data-Heavy Deck or Survey Results with AI | PitchBoost",
     metaDescription:
-      "Upload a survey results deck, dashboard summary or metrics review and get it back clean and readable, with every chart value and percentage preserved. Free to try.",
+      "Upload a survey results deck, dashboard summary or metrics review and get it back clean and readable, with every chart value and percentage preserved. Free up to 10 slides.",
     heroHeadline: "Survey results and metric decks, redesigned without losing a number",
     heroSubhead:
       "Charts, tables and forty slides of percentages. PitchBoost reads the chart data inside your .pptx, keeps every figure exactly, and rebuilds the slides so the findings land at a glance.",
@@ -946,7 +946,7 @@ export const REDESIGNS: RedesignPage[] = [
     "slug": "beautify-powerpoint",
     "navLabel": "Beautify a PowerPoint",
     "metaTitle": "Beautify Your PowerPoint with AI: Same Slides, Better Looking | PitchBoost",
-    "metaDescription": "Beautify a PowerPoint presentation with AI. Upload the .pptx, keep every slide's content, and get it back with clean layouts, real typography and your brand colors in minutes. Free to try.",
+    "metaDescription": "Beautify a PowerPoint presentation with AI. Upload the .pptx, keep every slide's content, and get it back with clean layouts, real typography and your brand colors in minutes. Free up to 10 slides.",
     "heroHeadline": "Beautify your PowerPoint without rebuilding it",
     "heroSubhead": "Most beautify-PPT tools swap your slides into a prettier template and call it done. PitchBoost reads what each slide is trying to say, then lays it out properly in your own brand: spacing, hierarchy, type, color and imagery that fit the content instead of fighting it.",
     "painPoints": [
@@ -1099,7 +1099,7 @@ export const REDESIGNS: RedesignPage[] = [
     "slug": "powerpoint-designer-alternative",
     "navLabel": "PowerPoint Designer alternative",
     "metaTitle": "PowerPoint Designer Not Working? An AI Alternative | PitchBoost",
-    "metaDescription": "Why PowerPoint Designer shows no design ideas, how to fix it, and how to redesign the whole deck at once in your brand when slide-by-slide suggestions fall short. Free to try.",
+    "metaDescription": "Why PowerPoint Designer shows no design ideas, how to fix it, and how to redesign the whole deck at once in your brand when slide-by-slide suggestions fall short. Free up to 10 slides.",
     "heroHeadline": "When PowerPoint Designer runs out of ideas, redesign the whole deck",
     "heroSubhead": "Designer suggests layouts one slide at a time, and only when a slide fits its rules. PitchBoost takes your entire .pptx, learns your brand from your website, and rebuilds every slide in one pass, then hands you an editable PowerPoint and a link that shows you who opened it.",
     "painPoints": [
@@ -1147,7 +1147,7 @@ export const REDESIGNS: RedesignPage[] = [
     "slug": "keynote-to-powerpoint",
     "navLabel": "Keynote to PowerPoint",
     "metaTitle": "Keynote to PowerPoint: Convert and Redesign in One Step | PitchBoost",
-    "metaDescription": "Export your Keynote deck to PowerPoint, then fix the fonts, spacing and layouts that break in conversion. PitchBoost rebuilds it as a clean, editable .pptx in your brand. Free to try.",
+    "metaDescription": "Export your Keynote deck to PowerPoint, then fix the fonts, spacing and layouts that break in conversion. PitchBoost rebuilds it as a clean, editable .pptx in your brand. Free up to 10 slides.",
     "heroHeadline": "Keynote to PowerPoint, without the broken slides",
     "heroSubhead": "Keynote exports to .pptx in one click, but fonts swap, text overflows and layouts drift on the way. Upload the export and PitchBoost rebuilds every slide as native PowerPoint in your brand, so it looks right on every laptop in the room.",
     "painPoints": [
@@ -1195,7 +1195,7 @@ export const REDESIGNS: RedesignPage[] = [
     "slug": "google-slides-to-powerpoint",
     "navLabel": "Google Slides to PowerPoint",
     "metaTitle": "Google Slides to PowerPoint: Convert and Redesign | PitchBoost",
-    "metaDescription": "Download your Google Slides deck as PowerPoint and get it back redesigned in your brand, with the formatting that breaks in conversion fixed. Editable .pptx in minutes. Free to try.",
+    "metaDescription": "Download your Google Slides deck as PowerPoint and get it back redesigned in your brand, with the formatting that breaks in conversion fixed. Editable .pptx in minutes. Free up to 10 slides.",
     "heroHeadline": "Google Slides to PowerPoint, and better on arrival",
     "heroSubhead": "Your team builds in Slides; the client, the board or the event wants PowerPoint. Download the .pptx, upload it, and PitchBoost rebuilds every slide in your brand, so what arrives looks designed rather than converted.",
     "painPoints": [
@@ -1243,7 +1243,7 @@ export const REDESIGNS: RedesignPage[] = [
     "slug": "change-powerpoint-template",
     "navLabel": "Apply a new template",
     "metaTitle": "How to Change the Template on an Existing PowerPoint | PitchBoost",
-    "metaDescription": "Applying a new template to an existing PowerPoint by hand breaks layouts slide by slide. The manual method, and how to move the whole deck onto your brand in minutes. Free to try.",
+    "metaDescription": "Applying a new template to an existing PowerPoint by hand breaks layouts slide by slide. The manual method, and how to move the whole deck onto your brand in minutes. Free up to 10 slides.",
     "heroHeadline": "Move an existing PowerPoint onto a new template, all at once",
     "heroSubhead": "Changing the theme is easy. Making every slide actually fit it is the hard part. PitchBoost reads your deck, takes your brand from your website, and rebuilds each slide so it looks made for the new look, not forced into it.",
     "painPoints": [

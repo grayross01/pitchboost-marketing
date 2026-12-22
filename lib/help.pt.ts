@@ -45,7 +45,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
         "heading": "O que muda e o que não muda",
         "paragraphs": [
           "O conteúdo de cada slide é preservado: títulos, texto do corpo, números, valores de gráficos e estrutura voltada ao apresentador. O que é reconstruído é tudo visual: layout, hierarquia, tipografia, cor, espaçamento e imagens, tudo na marca capturada do seu site.",
-          "Slides densos são reestruturados em vez de encolhidos. Uma parede de bullets se torna um layout que combina com seu conteúdo (etapas, uma comparação, uma grade). Nada é inventado; uma verificação de fatos compara a apresentação reconstruída com o seu original."
+          "Slides densos são reestruturados em vez de encolhidos. Uma parede de bullets se torna um layout que combina com seu conteúdo (etapas, uma comparação, uma grade). Uma verificação de fatos compara a apresentação reconstruída com o seu original."
         ]
       },
       {
@@ -66,7 +66,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       },
       {
         "q": "Quanto custa?",
-        "a": "O plano Free inclui uma apresentação com IA por mês, até 10 slides, com um pequeno selo PitchBoost. Starter custa $7 por mês para até 25 slides e sem selo; Pro custa $29 por mês para até 60 slides e domínios personalizados."
+        "a": "O plano Free inclui uma apresentação com IA por mês, até 10 slides, com um pequeno selo PitchBoost, e os downloads em PowerPoint, PDF e Google Slides são grátis. Starter custa $7 por mês para até 25 slides e sem selo; Pro custa $29 por mês para até 60 slides e domínios personalizados."
       }
     ],
     "related": [
@@ -75,7 +75,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       "download-powerpoint-or-pdf",
       "how-long-does-a-deck-take"
     ],
-    "updated": "2026-11-25"
+    "updated": "2026-12-22"
   },
   {
     "slug": "google-slides-and-keynote",
@@ -127,7 +127,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
     "category": "redesign",
     "title": "Quantos slides o PitchBoost reconstrói em cada plano",
     "metaDescription": "Free abre os primeiros 10 slides de um deck, Starter até 25, Pro e Business até 60. Um deck mais longo é reconstruído mesmo assim: os slides extras ficam bloqueados até você desbloquear.",
-    "answer": "O plano gratuito abre os primeiros 10 slides de um deck, Starter até 25, e Pro e Business até 60. Um deck mais longo é reconstruído mesmo assim, até 20 slides no plano gratuito: os slides além do seu limite ficam prontos, mas bloqueados. Eles abrem com um plano ou com um pagamento único para aquele deck (US$ 9 para decks de até 25 slides, US$ 19 até 60). Se preferir um deck mais curto, o PitchBoost pode condensá-lo para caber no seu limite.",
+    "answer": "O plano gratuito abre os primeiros 10 slides de um deck, Starter até 25, e Pro e Business até 60. Um deck mais longo é reconstruído mesmo assim, até 20 slides no plano gratuito: os slides além do seu limite ficam prontos, mas bloqueados. Eles abrem com um plano ou com um pagamento único para aquele deck (US$ 9 para decks de até 25 slides, US$ 19 até 60). Se preferir um deck mais curto, o PitchBoost pode condensá-lo para caber no seu limite. Um deck de até 10 slides também tem download grátis, em PowerPoint, PDF ou Google Slides.",
     "sections": [
       {
         "heading": "Os limites",
@@ -168,7 +168,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       "credits-and-plans",
       "download-powerpoint-or-pdf"
     ],
-    "updated": "2026-11-25"
+    "updated": "2026-12-22"
   },
   {
     "slug": "download-powerpoint-or-pdf",
@@ -215,7 +215,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       },
       {
         "q": "Existe exportação para Google Slides?",
-        "a": "Sim. Na tela de compartilhamento, a linha Google Slides, em Baixar, salva uma cópia editável da apresentação no seu Google Drive, pronta para abrir no Google Slides. Ela está disponível nos mesmos planos que os downloads em PowerPoint e PDF."
+        "a": "Sim. Na tela de compartilhamento, a linha Google Slides, em Baixar, salva uma cópia editável da apresentação no seu Google Drive, pronta para abrir no Google Slides. Funciona como os downloads em PowerPoint e PDF: grátis até 10 slides, e com um plano pago ou um pagamento único para uma apresentação mais longa."
       }
     ],
     "related": [
@@ -223,7 +223,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       "google-slides-and-keynote",
       "credits-and-plans"
     ],
-    "updated": "2026-11-27"
+    "updated": "2026-12-22"
   },
   {
     "slug": "share-a-deck-link",
@@ -320,7 +320,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
     "faqs": [
       {
         "q": "O plugin funciona em uma conta gratuita do ChatGPT?",
-        "a": "Sim. Adicione-o pelo diretório de plugins, como qualquer outro plugin. Uma conta gratuita do PitchBoost também funciona, com uma apresentação por mês."
+        "a": "Sim. Adicione-o pelo diretório de plugins, como qualquer outro plugin. Uma conta gratuita do PitchBoost também funciona: uma apresentação por mês, e as de até 10 slides têm download grátis em PowerPoint ou PDF."
       },
       {
         "q": "Para onde vai a apresentação reconstruída?",
@@ -336,7 +336,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       "redesign-a-powerpoint",
       "credits-and-plans"
     ],
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "slug": "connect-claude",
@@ -385,7 +385,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       },
       {
         "q": "Usa meus créditos?",
-        "a": "Sim, o mesmo que no app: uma reconstrução ou uma nova apresentação custa 100 créditos até 10 slides, mais 8 por slide a partir daí. Listar e buscar apresentações é gratuito."
+        "a": "Sim, o mesmo que no app: uma reconstrução ou uma nova apresentação custa 100 créditos até 10 slides, mais 8 por slide a partir daí. Listar e buscar apresentações é gratuito. Os créditos do plano gratuito cobrem uma apresentação por mês, e uma de até 10 slides tem download grátis em PowerPoint ou PDF."
       }
     ],
     "related": [
@@ -393,7 +393,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       "redesign-a-powerpoint",
       "credits-and-plans"
     ],
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "slug": "credits-and-plans",

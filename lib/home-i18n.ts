@@ -175,7 +175,7 @@ export const HOME_EN: HomeCopy = {
     // the wording that earned them. /ai-presentation-maker carries that search.
     title: "PitchBoost: Redesign Your PowerPoint or Build a New Deck, in Your Brand",
     description:
-      "Upload the PowerPoint you already have and PitchBoost rebuilds every slide in your brand, or start from a brief and get a new deck written for your audience. Share it as a tracked link, a PDF or an editable PowerPoint.",
+      "Upload the PowerPoint you already have and PitchBoost rebuilds every slide in your brand, or start from a brief and get a new deck. Free up to 10 slides, as a tracked link, a PDF or an editable PowerPoint.",
     schemaDescription:
       "AI presentation maker that builds a new presentation from a prompt (a lesson, a report, a talk or a pitch) or redesigns an existing PowerPoint or PDF deck in your brand, in a few minutes.",
   },
@@ -183,7 +183,7 @@ export const HOME_EN: HomeCopy = {
     h1: { lead: "Presentations people", mark: "actually", tail: " pay attention to." },
     body: "PitchBoost is an AI presentation maker. Start from a sentence or the deck you have, and get slides in your brand, plus the social posts, ads and website to match.",
     card: "Plus the posts, ads and website to match.",
-    fine: "Free forever plan. No credit card required.",
+    fine: "Free forever plan, PowerPoint download included. No credit card required.",
     alt: {
       deck: "A deck cover: Brightwell Solar, Q3 2026 Business Review",
       site: "A website for Brightwell Solar: Solar for your home, installed in weeks",
@@ -365,7 +365,7 @@ export const HOME_EN: HomeCopy = {
     label: "What are you presenting?",
     submit: "Make my deck",
     file: "Or redesign the PowerPoint you already have",
-    fine: "Free forever plan. No credit card required.",
+    fine: "Free forever plan, PowerPoint download included. No credit card required.",
     audienceAlt: "An audience on its feet, arms in the air, under falling confetti",
   },
 };

@@ -314,7 +314,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       },
       {
         q: "What does one defense deck cost?",
-        a: "A defense usually runs past the free plan, which makes one AI deck a month at up to 10 slides, with a small badge. The simple route is $9 once: that one deck at up to 25 slides, no badge, and every download (PDF, PowerPoint and Google Slides). Starter ($7 a month) and Pro ($29 a month) include downloads too.",
+        a: "A defense usually runs past the free plan, which makes one AI deck a month at up to 10 slides, with a small badge. The simple route is $9 once: that one deck at up to 25 slides, no badge, and every download (PDF, PowerPoint and Google Slides). Starter ($7 a month) and Pro ($29 a month) cover longer decks and their downloads too.",
       },
       {
         q: "Can't ChatGPT do this?",
@@ -323,7 +323,7 @@ export const PRESENTATIONS: PresentationPage[] = [
     ],
     relatedRedesigns: ["data-heavy-deck-redesign", "make-powerpoint-look-professional", "beautify-powerpoint"],
     ctaHeadline: "Years of research. A few minutes of slides.",
-    updated: "2026-10-22",
+    updated: "2026-12-22",
   },
 
   {

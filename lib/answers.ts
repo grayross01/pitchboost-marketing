@@ -23,6 +23,106 @@ export interface AnswerPage {
 
 export const ANSWERS: AnswerPage[] = [
   {
+    "slug": "is-pitchboost-free",
+    "question": "Is PitchBoost free?",
+    "navLabel": "Is PitchBoost free?",
+    "metaTitle": "Is PitchBoost Free? What the Free Plan Includes | PitchBoost",
+    "metaDescription": "Yes. One AI deck a month with no card, and a deck of up to 10 slides downloads free as a PowerPoint, PDF or Google Slides copy. What is included, and what costs money.",
+    "shortAnswer": "Yes: PitchBoost has a free plan with no card and no end date, and a deck of up to 10 slides downloads free as a PowerPoint, a PDF or a Google Slides copy. It makes one AI deck a month, from a prompt or from a PowerPoint you already have, with a small PitchBoost badge on each slide. Decks past 10 slides, and decks without the badge, cost $9 once or from $7 a month.",
+    "sections": [
+      {
+        "title": "What the free plan includes",
+        "body": "150 AI credits every month, enough for one deck and a few changes to it. The deck can be new, written from a prompt, or a redesign of a PowerPoint or PDF you already have. You get a live link to share, you see who opened it and which slides they read, and your team can join at no charge. The credits come back every month, and it never turns into a paid plan by itself."
+      },
+      {
+        "title": "Downloading the PowerPoint without paying",
+        "body": "When a deck has up to 10 slides, its share screen downloads it free: an editable PowerPoint with real text boxes, an exact-look PowerPoint, a PDF, or a copy in Google Slides. Each slide carries a small PitchBoost badge."
+      },
+      {
+        "title": "What works with no account at all",
+        "body": "The free tools on this site. The PowerPoint redesign (pitchboost.ai/tools/powerpoint-redesign) takes a .pptx and redesigns the whole deck, up to 10 slides, in about two minutes. The AI presentation maker (pitchboost.ai/tools/free-ai-presentation-maker) writes a new deck from a sentence. Both open at a link that works for 7 days. Keep the deck in a free account to edit it and download the file."
+      },
+      {
+        "title": "In ChatGPT and Claude",
+        "body": "A free PitchBoost account is enough there too, and so is a free ChatGPT or Claude account. The allowance is the same: one deck a month, up to 10 slides, and the PowerPoint or PDF downloads free from the deck's page in PitchBoost."
+      },
+      {
+        "title": "What costs money",
+        "body": "Decks past 10 slides, decks without the badge, and more AI credits. $9 once finishes a single deck of up to 25 slides, and $19 one of up to 60, with no subscription. Starter is $7 a month for decks up to 25 slides, Pro is $29 for up to 60, and Business is $79 for teams. Downloading social posts and ads made from a deck, and publishing a website, also come with a paid plan."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a credit card?",
+        "a": "No. You sign up with an email address, and the free plan does not ask for a card."
+      },
+      {
+        "q": "What happens if my deck has more than 10 slides?",
+        "a": "The free plan builds a deck of up to 20 slides in full and opens the first 10. The rest open with a paid plan or a one-time payment for that deck: $9 up to 25 slides, $19 up to 60. When you redesign a longer PowerPoint, PitchBoost can also condense it to fit 10."
+      },
+      {
+        "q": "Is there a watermark?",
+        "a": "A small PitchBoost badge on each slide, on the link and in the files. Starter takes it off every deck, and the $9 one-time payment takes it off one."
+      },
+      {
+        "q": "Is it free for students and teachers?",
+        "a": "Yes, on the same free plan: one deck a month of up to 10 slides, which fits most class presentations, with the PowerPoint to hand in or present from."
+      }
+    ],
+    "related": "powerpoint-redesign",
+    "updated": "2026-12-22"
+  },
+  {
+    "slug": "free-ai-presentation-maker-with-powerpoint-download",
+    "question": "Which free AI presentation makers let you download the PowerPoint?",
+    "navLabel": "Free PowerPoint downloads",
+    "metaTitle": "Free AI Presentation Makers With a PowerPoint Download (2026) | PitchBoost",
+    "metaDescription": "PitchBoost, Slidesgo, Gamma and Canva all download a .pptx without paying. What each free plan allows, what it leaves on your slides, and which one to pick.",
+    "shortAnswer": "PitchBoost, Slidesgo, Gamma and Canva all download a PowerPoint file without paying, each with a limit. PitchBoost makes one AI deck a month of up to 10 slides, new or redesigned from a PowerPoint you already have, with a small badge on each slide. Slidesgo makes up to 3 presentations a month, Gamma gives 400 credits once and puts its badge on free files, and Canva's free plan comes with a limited AI allowance.",
+    "sections": [
+      {
+        "title": "PitchBoost: one AI deck a month, up to 10 slides",
+        "body": "This one is ours, so try it next to the others. Type what the presentation is for, or upload a PowerPoint you already have, and download the result as an editable PowerPoint with real text boxes, an exact-look PowerPoint, a PDF or a Google Slides copy. No card, and a small badge on each slide. A longer deck, or one without the badge, is $9 once or from $7 a month."
+      },
+      {
+        "title": "Slidesgo: up to 3 presentations a month",
+        "body": "Its AI presentation maker fills in one of its templates and downloads as an editable .pptx. You need an account, and more than 3 a month takes Premium. A good fit for a classroom deck with a ready-made look."
+      },
+      {
+        "title": "Gamma: 400 credits, once",
+        "body": "Gamma exports to PowerPoint, PDF and Google Slides on its free plan, with its badge on the file. The free credits come at sign-up and do not refill. Its help center says the PowerPoint carries no slide master, so restyling the file later is slide by slide. Strongest when you will present from Gamma itself."
+      },
+      {
+        "title": "Canva: a limited AI allowance",
+        "body": "Canva downloads presentations as .pptx, and its free plan includes a limited amount of AI. Its help center warns that the file can look different in PowerPoint and that animations may not play. Strongest when the slides sit next to other design work."
+      },
+      {
+        "title": "ChatGPT and Gemini: a plain first draft",
+        "body": "ChatGPT can hand you a basic .pptx with plain layouts. Google's Gemini app makes a set of slides and sends them to Google Slides, which saves them as a PowerPoint. Both are fine for a first draft. PitchBoost also works inside ChatGPT and Claude, so the designed version can come back in the same chat."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there a free tool that redesigns a PowerPoint I already have?",
+        "a": "Yes. PitchBoost's free PowerPoint redesign, at pitchboost.ai/tools/powerpoint-redesign, takes a .pptx and gives the whole deck back redesigned, up to 10 slides, with no account. Keep the deck in a free account to download the PowerPoint."
+      },
+      {
+        "q": "Can I get the file without a badge?",
+        "a": "On PitchBoost, for $9 once (one deck of up to 25 slides) or with Starter at $7 a month for every deck. Gamma takes its badge off on any of its paid plans."
+      },
+      {
+        "q": "Is the downloaded PowerPoint editable?",
+        "a": "From PitchBoost, yes: pick Editable PowerPoint and every word is a real text box you can change, with the deck's fonts inside the file. Photos and charts come across as pictures."
+      },
+      {
+        "q": "When was this checked?",
+        "a": "On December 22, 2026, against each company's own pages. Free plans change often, so look at the tool's own pricing page before you count on a limit."
+      }
+    ],
+    "related": "powerpoint-redesign",
+    "updated": "2026-12-22"
+  },
+  {
     "slug": "how-much-does-it-cost-to-redesign-a-pitch-deck",
     "question": "How much does it cost to redesign a pitch deck?",
     "navLabel": "Cost of a pitch deck redesign",
@@ -128,7 +228,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "title": "Limits",
-        "body": "PitchBoost reads .pptx, not PDF; export from Google Slides or Keynote first. Plans cap deck length: 10 slides on Free, 25 on Starter, 60 on Pro. Speaker notes and SmartArt are not read yet."
+        "body": "PitchBoost reads .pptx and PDF decks; export from Google Slides or Keynote first. Plans cap deck length: 10 slides on Free, 25 on Starter, 60 on Pro. Speaker notes are not read yet."
       }
     ],
     "faqs": [

@@ -5,7 +5,7 @@ export const HOME_FR: HomeCopy = {
   meta: {
     title: "PitchBoost : refondez votre PowerPoint ou créez une présentation à vos couleurs",
     description:
-      "Importez le PowerPoint que vous avez déjà et PitchBoost reconstruit chaque diapositive à vos couleurs, ou partez d'une description et recevez une nouvelle présentation, écrite pour votre public. Partagez-la sous forme de lien avec suivi, de PDF ou de PowerPoint modifiable.",
+      "Importez le PowerPoint que vous avez déjà et PitchBoost reconstruit chaque diapositive à vos couleurs, ou partez d'une description et recevez une nouvelle présentation. Gratuit jusqu'à 10 diapositives, en lien avec suivi, en PDF ou en PowerPoint modifiable.",
     schemaDescription:
       "Créateur de présentations IA qui construit une nouvelle présentation à partir d'un prompt (un cours, un rapport, une conférence ou un pitch) ou refond à vos couleurs un PowerPoint ou un PDF existant, en quelques minutes.",
   },
@@ -13,7 +13,7 @@ export const HOME_FR: HomeCopy = {
     h1: { lead: "Des présentations qui captent", mark: "vraiment", tail: " l'attention." },
     body: "PitchBoost est un créateur de présentations IA. Partez d'une phrase ou de la présentation que vous avez déjà, et obtenez des diapositives à vos couleurs, avec les publications, les publicités et le site web assortis.",
     card: "Avec les publications, les publicités et le site web assortis.",
-    fine: "Offre gratuite, pour toujours. Sans carte bancaire.",
+    fine: "Offre gratuite, pour toujours, téléchargement PowerPoint compris. Sans carte bancaire.",
     alt: {
       deck: "La couverture d'une présentation : Brightwell Solar, bilan d'activité du troisième trimestre 2026",
       site: "Un site web pour Brightwell Solar : le solaire pour votre maison, installé en quelques semaines",
@@ -229,7 +229,7 @@ export const HOME_FR: HomeCopy = {
     label: "Que présentez-vous ?",
     submit: "Créer ma présentation",
     file: "Ou refondez le PowerPoint que vous avez déjà",
-    fine: "Offre gratuite, pour toujours. Sans carte bancaire.",
+    fine: "Offre gratuite, pour toujours, téléchargement PowerPoint compris. Sans carte bancaire.",
     audienceAlt: "Un public debout, les bras en l'air, sous une pluie de confettis",
   },
 };

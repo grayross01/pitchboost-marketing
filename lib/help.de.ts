@@ -122,7 +122,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "category": "redesign",
     "title": "Wie viele Folien PitchBoost in jedem Tarif neu aufbaut",
     "metaDescription": "Free öffnet die ersten 10 Folien einer Präsentation, Starter bis zu 25, Pro und Business bis zu 60. Längere Präsentationen werden trotzdem aufgebaut: Die übrigen Folien bleiben gesperrt, bis du sie freischaltest.",
-    "answer": "Der Free-Tarif öffnet die ersten 10 Folien einer Präsentation, Starter bis zu 25, Pro und Business bis zu 60. Eine längere Präsentation wird trotzdem neu aufgebaut, im Free-Tarif bis zu 20 Folien: Die Folien über deinem Limit sind fertig, aber gesperrt. Sie öffnen sich mit einem kostenpflichtigen Tarif oder mit einer einmaligen Zahlung für diese Präsentation (9 $ für Präsentationen bis 25 Folien, 19 $ bis 60). Wenn dir eine kürzere Präsentation lieber ist, kann PitchBoost sie stattdessen passend zu deinem Limit verdichten.",
+    "answer": "Der Free-Tarif öffnet die ersten 10 Folien einer Präsentation, Starter bis zu 25, Pro und Business bis zu 60. Eine längere Präsentation wird trotzdem neu aufgebaut, im Free-Tarif bis zu 20 Folien: Die Folien über deinem Limit sind fertig, aber gesperrt. Sie öffnen sich mit einem kostenpflichtigen Tarif oder mit einer einmaligen Zahlung für diese Präsentation (9 $ für Präsentationen bis 25 Folien, 19 $ bis 60). Wenn dir eine kürzere Präsentation lieber ist, kann PitchBoost sie stattdessen passend zu deinem Limit verdichten. Eine Präsentation mit bis zu 10 Folien lädst du außerdem kostenlos herunter, als PowerPoint, PDF oder Google Slides.",
     "sections": [
       {
         "heading": "Die Limits",
@@ -159,7 +159,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["redesign-a-powerpoint", "credits-and-plans", "download-powerpoint-or-pdf"],
-    "updated": "2026-11-25"
+    "updated": "2026-12-22"
   },
 
   {
@@ -207,11 +207,11 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "q": "Gibt es einen Export nach Google Slides?",
-        "a": "Ja. In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Download“ eine bearbeitbare Kopie der Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides. Der Export ist in denselben Tarifen enthalten wie die Downloads als PowerPoint und PDF."
+        "a": "Ja. In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Download“ eine bearbeitbare Kopie der Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides. Der Export funktioniert wie die Downloads als PowerPoint und PDF: kostenlos bis 10 Folien, für eine längere Präsentation mit einem kostenpflichtigen Tarif oder einer einmaligen Zahlung."
       }
     ],
     "related": ["share-a-deck-link", "google-slides-and-keynote", "credits-and-plans"],
-    "updated": "2026-11-27"
+    "updated": "2026-12-22"
   },
 
   {
@@ -306,7 +306,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "faqs": [
       {
         "q": "Funktioniert das Plugin mit einem kostenlosen ChatGPT-Konto?",
-        "a": "Ja. Füge es wie jedes andere Plugin aus dem Plugin-Verzeichnis hinzu. Ein kostenloses PitchBoost-Konto reicht auch, mit 150 Credits im Monat, genug für eine Präsentation."
+        "a": "Ja. Füge es wie jedes andere Plugin aus dem Plugin-Verzeichnis hinzu. Ein kostenloses PitchBoost-Konto reicht auch: 150 Credits im Monat, genug für eine Präsentation, und bis 10 Folien ist der Download als PowerPoint oder PDF kostenlos."
       },
       {
         "q": "Wo landet die neu aufgebaute Präsentation?",
@@ -318,7 +318,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["connect-claude", "redesign-a-powerpoint", "credits-and-plans"],
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
 
   {
@@ -368,11 +368,11 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "q": "Verbraucht das meine Credits?",
-        "a": "Ja, genau wie in der App: Ein Neuaufbau oder eine neue Präsentation kostet 100 Credits bis 10 Folien, plus 8 für jede weitere Folie. Präsentationen auflisten und abrufen ist kostenlos."
+        "a": "Ja, genau wie in der App: Ein Neuaufbau oder eine neue Präsentation kostet 100 Credits bis 10 Folien, plus 8 für jede weitere Folie. Präsentationen auflisten und abrufen ist kostenlos. Die Credits des Free-Tarifs reichen für eine Präsentation im Monat, und bis 10 Folien ist der Download als PowerPoint oder PDF kostenlos."
       }
     ],
     "related": ["connect-chatgpt", "redesign-a-powerpoint", "credits-and-plans"],
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
 
   {
