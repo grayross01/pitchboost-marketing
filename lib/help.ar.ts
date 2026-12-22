@@ -298,7 +298,7 @@ export const HELP_ARTICLES_AR: HelpArticle[] = [
       {
         "heading": "إذا كنت تفضّل استخدام عنوان MCP",
         "paragraphs": [
-          "تعمل الإضافة على خادم MCP الذي يشغّله PitchBoost. ويمكن للمطوّرين الذين يريدون ربطها يدويًا، في وضع المطوّر في ChatGPT أو في أي عميل MCP آخر، استخدام https://app.pitchboost.ai/api/mcp مع OAuth؛ وتجد التفاصيل في مقال Claude."
+          "تعمل الإضافة على خادم MCP الذي يشغّله PitchBoost. ويمكن للمطوّرين الذين يريدون ربط عميل MCP آخر يدويًا استخدام https://app.pitchboost.ai/api/mcp مع مفتاح API؛ وتجد التفاصيل في مقال Claude."
         ]
       }
     ],
@@ -317,7 +317,7 @@ export const HELP_ARTICLES_AR: HelpArticle[] = [
       }
     ],
     "related": ["connect-claude", "redesign-a-powerpoint", "credits-and-plans"],
-    "updated": "2026-11-17"
+    "updated": "2026-12-21"
   },
 
   {

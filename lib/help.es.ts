@@ -313,7 +313,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       {
         "heading": "Si prefieres usar la dirección MCP",
         "paragraphs": [
-          "El plugin funciona sobre el servidor MCP de PitchBoost. Los desarrolladores que quieran conectarlo a mano, en el modo desarrollador de ChatGPT o en cualquier otro cliente MCP, pueden usar https://app.pitchboost.ai/api/mcp con OAuth; el artículo sobre Claude tiene los detalles."
+          "El plugin funciona sobre el servidor MCP de PitchBoost. Los desarrolladores que quieran conectar a mano otro cliente MCP pueden usar https://app.pitchboost.ai/api/mcp con una clave de API; el artículo sobre Claude tiene los detalles."
         ]
       }
     ],
@@ -336,7 +336,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       "redesign-a-powerpoint",
       "credits-and-plans"
     ],
-    "updated": "2026-11-17"
+    "updated": "2026-12-21"
   },
   {
     "slug": "connect-claude",

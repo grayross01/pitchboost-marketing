@@ -292,7 +292,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "title": "How to connect PitchBoost to Claude",
-        "body": "On claude.ai open Settings, then Connectors, choose Add custom connector and enter https://app.pitchboost.ai/api/mcp. Sign in to PitchBoost once, then enable it from the tools menu in any chat. In Claude Code, run: claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp"
+        "body": "Go to claude.ai/customize/connectors, click Add, then Add custom connector, and enter https://app.pitchboost.ai/api/mcp. Click Connect and sign in to PitchBoost; a free account is enough. Then attach your deck in a chat and ask. In Claude Code, run claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp, then claude mcp login pitchboost."
       }
     ],
     "faqs": [
@@ -302,11 +302,11 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "q": "Does it use PitchBoost credits?",
-        "a": "Yes, the same as the app: a rebuild or a new deck counts as one of your monthly decks. Listing and opening decks is free."
+        "a": "Yes, the same as the app: a rebuild or a new deck is 100 credits up to 10 slides, plus 8 for each slide after that. Listing and opening decks is free."
       },
       {
         "q": "Does the same setup work in Cursor or Windsurf?",
-        "a": "Yes. Any MCP client that supports Streamable HTTP uses the same URL, including Cursor and Windsurf."
+        "a": "Almost. Cursor, Windsurf and any other MCP client that supports Streamable HTTP use the same URL, with a PitchBoost API key in place of the sign-in."
       },
       {
         "q": "What happens to my slide content?",
@@ -314,7 +314,7 @@ export const ANSWERS: AnswerPage[] = [
       }
     ],
     "related": "powerpoint-redesign",
-    "updated": "2026-09-25"
+    "updated": "2026-12-21"
   },
   {
     "slug": "can-copilot-redesign-a-powerpoint",
@@ -388,7 +388,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "title": "Setup in Claude, ChatGPT, Cursor and Windsurf",
-        "body": "In ChatGPT, add the PitchBoost plugin from the plugin directory; it works on free ChatGPT accounts. In Claude, add a custom connector with the URL https://app.pitchboost.ai/api/mcp. In Claude Code, run claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp. Cursor and Windsurf take the same URL in their MCP settings. Each one asks you to sign in to PitchBoost once."
+        "body": "In ChatGPT, add the PitchBoost plugin from the plugin directory; it works on free ChatGPT accounts. In Claude, add a custom connector with the URL https://app.pitchboost.ai/api/mcp and sign in when it asks. In Claude Code, run claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp, then claude mcp login pitchboost. Cursor, Windsurf and other MCP tools take the same URL with a PitchBoost API key, sent in an Authorization header."
       },
       {
         "title": "After the deck is sent",
@@ -398,7 +398,7 @@ export const ANSWERS: AnswerPage[] = [
     "faqs": [
       {
         "q": "Do I need to write code to use it?",
-        "a": "No. In ChatGPT it is a plugin you add from the directory; in Claude it is a connector you add in settings. Only Claude Code uses a one-line terminal command."
+        "a": "No. In ChatGPT it is a plugin you add from the directory; in Claude it is a connector you add in settings. Only Claude Code uses the terminal, for two short commands."
       },
       {
         "q": "Can it redesign an existing PowerPoint?",
@@ -406,7 +406,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "q": "Can I try it before signing up?",
-        "a": "Yes. The server can make a sample deck without an account, so you can see the output first."
+        "a": "In ChatGPT, yes: it can make a sample deck before you have an account, so you can see the output first. In Claude you sign in first; a free account is enough."
       },
       {
         "q": "Does it use credits?",
@@ -414,7 +414,7 @@ export const ANSWERS: AnswerPage[] = [
       }
     ],
     "related": "powerpoint-redesign",
-    "updated": "2026-09-25"
+    "updated": "2026-12-21"
   },
 ];
 

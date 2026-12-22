@@ -1,7 +1,8 @@
 ---
 title: "Building a PowerPoint from Claude Code Using MCP"
-description: "How to generate a real PowerPoint deck from Claude Code with one MCP server. Setup command, four workflows that use the codebase as source material, and what comes back."
+description: "How to generate a real PowerPoint deck from Claude Code with one MCP server. Two setup commands, four workflows that use the codebase as source material, and what comes back."
 date: "2026-09-25"
+updated: "2026-12-21"
 cta: "build"
 author: "PitchBoost Team"
 tags: ["Claude Code", "MCP", "PowerPoint", "Developer"]
@@ -21,15 +22,16 @@ For presentations, the useful move is exposing a deck generation service to Clau
 
 ## Setting up the PitchBoost MCP server in Claude Code
 
-One command:
+Two commands:
 
 ```
 claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp
+claude mcp login pitchboost
 ```
 
-That registers the PitchBoost MCP server on your Claude Code install. Restart Claude Code (or start a new session) and the deck generation tools become available. There is nothing else to configure; the server handles auth on first use.
+The first registers the PitchBoost MCP server on your Claude Code install. The second opens your browser to sign in to PitchBoost; a free account is enough. Start a new session and the deck generation tools are there.
 
-The same server URL works with Claude Desktop, Cursor, Windsurf and anything else that speaks MCP. Set it up once per tool.
+The same server URL works in Claude on the web and the desktop, where you sign in too ([the steps](/help/connect-claude)). Cursor, Windsurf and anything else that speaks MCP take a PitchBoost API key instead.
 
 For a plan-level view of what MCP access includes and what tier it lives on, see the [API and MCP feature page](/features/api-and-mcp).
 
@@ -110,16 +112,17 @@ That separation is worth making explicit because it is the whole reason to add a
 ## Practical setup notes
 
 - **Terminal restart.** After `claude mcp add`, start a new Claude Code session. Existing sessions do not pick up new MCP servers.
-- **First deck.** The first deck the tool generates will trigger authentication if you have not signed in yet. Claude Code will print a URL; open it, sign in, and the tool is ready.
+- **Signing in.** If you skipped the second command, type `/mcp` in a session and sign in to PitchBoost from there. Claude Code asks you to sign in again from time to time.
 - **Brand.** Name your website in the prompt ("use the brand from yourdomain.com"). PitchBoost scans it and applies your logo, colors and voice.
 - **Credits.** Decks built through MCP use the same credits as the app. The free plan covers roughly one deck a month up to 10 slides; longer decks and custom domains need a paid plan. See [pricing](/pricing).
 
 ## The short version
 
-One command wires PitchBoost into Claude Code as an MCP server:
+Two commands wire PitchBoost into Claude Code as an MCP server:
 
 ```
 claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp
+claude mcp login pitchboost
 ```
 
 From that point on, Claude Code can generate a real PowerPoint deck from anything already in its context: commits, issues, docs, changelogs, README files. The deck comes back as a shareable link and an editable .pptx, branded to your site, with analytics tracking who opens it.

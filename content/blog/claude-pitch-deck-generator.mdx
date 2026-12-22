@@ -2,6 +2,7 @@
 title: "Using Claude to Generate Pitch Decks: MCP Server Setup and What You Get"
 description: "How to use Claude as a pitch deck generator using the MCP protocol, and what you actually get back compared to prompting Claude directly."
 date: "2026-02-05"
+updated: "2026-12-21"
 author: "PitchBoost Team"
 tags: ["Claude", "MCP", "AI"]
 ---
@@ -69,12 +70,14 @@ This is what "AI tool calling for presentations" looks like in practice: not jus
 
 Connecting PitchBoost to Claude takes about a minute and no code:
 
-- **Claude (claude.ai or the desktop app):** open Settings, then Connectors, choose Add custom connector, and enter `https://app.pitchboost.ai/api/mcp`. Sign in to PitchBoost once, then enable it from the tools menu in any chat.
-- **Claude Code:** run `claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp`.
+- **Claude (claude.ai or the desktop app):** go to [claude.ai/customize/connectors](https://claude.ai/customize/connectors), click Add, then Add custom connector, and enter `https://app.pitchboost.ai/api/mcp`. Click Connect and sign in to PitchBoost; a free account is enough.
+- **Claude Code:** run `claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp`, then `claude mcp login pitchboost` to sign in.
+
+The [help page](/help/connect-claude) has every step.
 
 The [Claude and PowerPoint answer](/answers/can-claude-make-a-powerpoint) covers what Claude does on its own and what the connection adds, including redesigning a PowerPoint you attach.
 
-For teams using Cursor, Windsurf, or other MCP-compatible development environments, the same server works across tools. Build the connection once and it's available wherever MCP is supported.
+For teams using Cursor, Windsurf, or other MCP-compatible development environments, the same server works across tools. Those connect with an API key instead of a sign-in: create one in PitchBoost under Settings, then API keys.
 
 The output is identical regardless of which tool initiates the generation: the same branded, structured deck you'd get building in the PitchBoost app directly.
 

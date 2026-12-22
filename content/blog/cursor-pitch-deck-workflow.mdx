@@ -2,6 +2,7 @@
 title: "Cursor Pitch Deck Workflow: From Repo to Investor Deck Without Leaving the IDE"
 description: "How to generate a real investor pitch deck from Cursor using MCP. The setup, the prompt patterns that work, and why building the deck alongside the product is faster than switching to a slide tool."
 date: "2026-09-25"
+updated: "2026-12-21"
 cta: "build"
 author: "PitchBoost Team"
 tags: ["Cursor", "MCP", "Pitch Deck", "Startup", "Developer"]
@@ -24,23 +25,32 @@ The tradeoff is the deck is generated, not designed slide by slide. That is a go
 
 ## Setting up MCP for PitchBoost in Cursor
 
-Open Cursor Settings, go to the MCP section and add a new server, or add this to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in the project):
+First, create an API key in PitchBoost under Settings, then [API keys](https://app.pitchboost.ai/dashboard/settings/api-keys). It works on every plan, the free one included. Keep it in an environment variable, in your shell profile, so it never ends up in the repo:
+
+```
+export PITCHBOOST_AUTH="your-api-key"
+```
+
+Then add this to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in the project):
 
 ```json
 {
   "mcpServers": {
     "pitchboost": {
-      "url": "https://app.pitchboost.ai/api/mcp"
+      "url": "https://app.pitchboost.ai/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:PITCHBOOST_AUTH}"
+      }
     }
   }
 }
 ```
 
-Save, and the PitchBoost tools become available in Cursor's agent chat.
+Save, restart Cursor so it picks up the variable, and the PitchBoost tools become available in its agent chat. The decks land in your own PitchBoost account.
 
-The first deck you generate will trigger sign-in; Cursor will show a URL, you complete authentication in the browser, and future calls use the saved session.
+Treat the key like a password. If it ever gets out, revoke it on the same page and create a new one.
 
-The same URL works with Claude Desktop, Claude Code and Windsurf. Set up once per tool. For a plan-level view of what MCP access includes, see the [API and MCP feature page](/features/api-and-mcp).
+The same URL works in Claude and Claude Code, which ask you to sign in instead ([the steps](/help/connect-claude)), and in other MCP clients, which take a key the way Cursor does. For a plan-level view of what MCP access includes, see the [API and MCP feature page](/features/api-and-mcp).
 
 ## Four prompt patterns for pitch deck generation
 
@@ -54,7 +64,7 @@ You have not made a deck yet. You need a starting point.
 
 Cursor reads each source, structures the outline into the standard investor arc, and calls the PitchBoost tool. The deck comes back branded to your domain (logo, colors and voice picked up automatically). You review the link, edit the slides that need it, and share.
 
-The [fact check](/features/research-and-fact-checking) removes any figure it cannot trace back to the material you supplied, so the deck does not invent numbers.
+The [fact check](/features/research-and-fact-checking) takes out figures it cannot trace back to the material you supplied. Read the numbers yourself before you send the deck.
 
 ### 2. Rebuild the deck to match the product
 
@@ -124,7 +134,7 @@ The [free PowerPoint redesign](/tools/powerpoint-redesign) applies the same desi
 
 ## The short version
 
-Cursor's MCP support means you can build a real investor pitch deck from the same window you build the product in. Add the PitchBoost MCP server (URL: `https://app.pitchboost.ai/api/mcp`), give Cursor a prompt referencing your README and docs, and get a branded editable .pptx and a shareable link back in a few minutes.
+Cursor's MCP support means you can build a real investor pitch deck from the same window you build the product in. Add the PitchBoost MCP server (URL: `https://app.pitchboost.ai/api/mcp`) with your API key, give Cursor a prompt referencing your README and docs, and get a branded editable .pptx and a shareable link back in a few minutes.
 
 The workflow is well-suited for indie founders, YC applicants and small teams who live in Cursor and want the deck to keep up with the product without a separate slide-tool loop.
 

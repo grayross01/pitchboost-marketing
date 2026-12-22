@@ -1,6 +1,6 @@
 # PitchBoost agent authentication
 
-PitchBoost authenticates API and MCP requests with an **API key** (a Bearer token), not OAuth.
+PitchBoost authenticates API and MCP requests with an **API key** (a Bearer token). The ChatGPT plugin and Claude are the exceptions: there, people sign in to their PitchBoost account (OAuth) and need no key.
 
 ## Get a key
 
