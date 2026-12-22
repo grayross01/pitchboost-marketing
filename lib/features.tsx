@@ -36,6 +36,11 @@ export const FEATURES: FeatureMeta[] = [
     shortDescription: "Presentations, pitch decks, one-sheets, buyer FAQs, and more",
   },
   {
+    slug: "posts-ads-and-websites",
+    navLabel: "Posts, Ads & Websites",
+    shortDescription: "Turn a finished deck into social posts, ads, a one-page website, pictures and a one-pager",
+  },
+  {
     slug: "templates-and-slides",
     navLabel: "Templates & Saved Slides",
     shortDescription: "Build, save, and reuse your best decks and slides",
@@ -76,6 +81,6 @@ export const FEATURE_EXTRA_LINKS: { group: string; label: string; href: string }
 
 export const FEATURE_GROUPS: FeatureGroup[] = [
   { label: "Build", slugs: ["ai-deck-builder", "research-and-fact-checking", "upload-and-redesign", "bulk-rebuild", "output-types", "api-and-mcp"] },
-  { label: "Brand & Content", slugs: ["templates-and-slides", "brand-and-images"] },
+  { label: "Brand & Content", slugs: ["posts-ads-and-websites", "templates-and-slides", "brand-and-images"] },
   { label: "Share & Scale", slugs: ["publishing-and-sharing", "viewer-analytics", "team-and-permissions"] },
 ];

@@ -27,7 +27,7 @@ function CheckIcon() {
 const METRICS = [
   {
     title: "Who opened it and when",
-    body: "Know the moment your prospect opens your deck, so you can follow up while it&apos;s top of mind. If they haven&apos;t opened it in three days, you know to follow up differently than if they just finished reading it.",
+    body: "Know the moment your prospect opens your deck, so you can follow up while it's top of mind. If they haven't opened it in three days, you know to follow up differently than if they just finished reading it.",
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" /><circle cx="12" cy="12" r="3" />
@@ -36,7 +36,7 @@ const METRICS = [
   },
   {
     title: "Slide-by-slide time spent",
-    body: "See exactly which slides held your prospect&apos;s attention and which ones they skimmed past. If they spent four minutes on your pricing slide, that&apos;s a signal. If they skipped past your case studies, that&apos;s a different signal.",
+    body: "See exactly which slides held your prospect's attention and which ones they skimmed past. If they spent four minutes on your pricing slide, that's a signal. If they skipped past your case studies, that's a different signal.",
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="2" y="3" width="20" height="14" rx="2" ry="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" />
@@ -66,11 +66,11 @@ const METRICS = [
 const FOLLOWUP_SCENARIOS = [
   {
     signal: "They just opened it",
-    action: "Follow up within the hour, the deck is fresh and you&apos;re top of mind.",
+    action: "Follow up within the hour, the deck is fresh and you're top of mind.",
   },
   {
     signal: "They spent 5+ minutes on pricing",
-    action: "Lead your follow-up with pricing clarity and ROI, they&apos;re evaluating the investment.",
+    action: "Lead your follow-up with pricing clarity and ROI, they're evaluating the investment.",
   },
   {
     signal: "They skipped the case studies",
@@ -102,7 +102,7 @@ export default function ViewerAnalyticsPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    dateModified: "2026-09-12",
+    dateModified: "2026-12-22",
     name: "Viewer Analytics: Know How Your Pitch Deck Landed",
     description: "See who opened your deck, which slides they spent time on, and when they came back for a second look.",
     url: "https://pitchboost.ai/features/viewer-analytics",

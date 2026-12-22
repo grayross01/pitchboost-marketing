@@ -2538,3 +2538,134 @@ body {
     padding: 22px 20px;
   }
 }
+
+/* ============================================
+   ONE DECK, THE MATCHING SET
+   The pieces on /features/posts-ads-and-websites, and the picture of a deck
+   and what came from it (components/marketing/deck-set.tsx), which the
+   English home page shows too.
+   ============================================ */
+.marketing .deck-set {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) 48px minmax(0, 1.15fr);
+  align-items: center;
+  gap: 24px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.marketing .deck-set figure { margin: 0; }
+.marketing .deck-set img { display: block; width: 100%; height: auto; }
+.marketing .deck-set figcaption {
+  margin-top: 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ds-text);
+  text-align: center;
+}
+/* The cover, with a slide of figures laid over its lower half: 84% wide each, so the pair is 1.306 to 1. */
+.marketing .deck-set-stack { position: relative; aspect-ratio: 1.306; }
+.marketing .deck-set-stack img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 84%;
+  border-radius: 10px;
+  box-shadow: var(--ds-shadow-lg);
+}
+.marketing .deck-set-stack img + img {
+  top: auto;
+  left: auto;
+  right: 0;
+  bottom: 0;
+  border: 1px solid var(--ds-border);
+}
+.marketing .deck-set-arrow { width: 48px; height: 24px; color: var(--ds-coral); }
+/* Widths in step with each picture's shape, so all three stand equally tall. */
+.marketing .deck-set-pieces { display: flex; align-items: flex-end; gap: 20px; }
+.marketing .deck-set-pieces figure { min-width: 0; }
+.marketing .deck-set-pieces img { border-radius: 12px; box-shadow: var(--ds-shadow-lg); }
+.marketing .deck-set-post { flex: 0.8 1 0; }
+.marketing .deck-set-ad { flex: 1 1 0; }
+.marketing .deck-set-site { flex: 0.518 1 0; } /* 1 to 2, plus its 4px frame */
+.marketing .deck-set-site img { border: 4px solid var(--ds-darker); border-radius: 18px; }
+
+/* A block of words beside its picture; "flip" puts the picture first on a wide screen only. */
+.marketing .deck-act {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: 64px;
+}
+.marketing .deck-act-flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.marketing .deck-act-flip > .deck-act-words { order: 2; }
+.marketing .deck-act-words h2 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 16px;
+  color: var(--ds-dark);
+  text-wrap: balance;
+}
+.marketing .deck-act-words p { margin: 0; font-size: 1.05rem; line-height: 1.7; color: var(--ds-text-light); }
+.marketing .deck-points { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 12px; }
+.marketing .deck-points li { display: flex; align-items: flex-start; gap: 12px; line-height: 1.5; color: var(--ds-text); }
+.marketing .deck-points svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px; color: var(--ds-teal); }
+.marketing .deck-points-center { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px; margin-top: 36px; }
+
+.marketing .deck-posts { display: grid; gap: 20px; min-width: 0; }
+.marketing .deck-cards { display: flex; gap: 16px; }
+.marketing .deck-cards img { flex: 1 1 0; min-width: 0; width: 0; height: auto; aspect-ratio: 4 / 5; border-radius: 12px; box-shadow: var(--ds-shadow-lg); }
+.marketing .deck-note { padding: 18px 20px; border: 1px solid var(--ds-border); border-radius: 14px; background: var(--ds-bg-light); }
+.marketing .deck-note p { margin: 0; font-size: 0.95rem; line-height: 1.55; color: var(--ds-text); }
+.marketing .deck-kicker { display: block; margin-bottom: 8px; font-size: 0.85rem; font-weight: 700; color: var(--ds-teal); }
+.marketing .deck-week { display: flex; gap: 12px; }
+.marketing .deck-week img { flex: 1 1 0; min-width: 0; width: 0; height: auto; aspect-ratio: 4 / 5; border-radius: 6px; }
+
+/* Five shapes in one row at one height: each takes width in step with its own shape. */
+.marketing .deck-ads { display: flex; align-items: flex-end; gap: 18px; }
+.marketing .deck-ads figure { flex: var(--ratio) 1 0; min-width: 0; margin: 0; }
+.marketing .deck-ads img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: var(--ds-shadow-lg); }
+.marketing .deck-ads figcaption { margin-top: 12px; font-size: 0.85rem; font-weight: 600; line-height: 1.4; text-align: center; color: var(--ds-text); }
+.marketing .deck-ads figcaption span { font-weight: 400; color: var(--ds-text-light); white-space: nowrap; }
+
+.marketing .deck-site { position: relative; padding: 0 36px 44px 0; }
+.marketing .deck-browser { overflow: hidden; border: 1px solid var(--ds-border); border-radius: 14px; background: #fff; box-shadow: var(--ds-shadow-xl); }
+.marketing .deck-browser img { display: block; width: 100%; height: auto; }
+.marketing .deck-browser-bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: var(--ds-bg-alt); }
+.marketing .deck-browser-bar i { width: 10px; height: 10px; border-radius: 50%; background: #cbd2dc; }
+.marketing .deck-browser-bar span { margin-left: 10px; padding: 3px 14px; border-radius: 100px; background: #fff; font-size: 0.8rem; color: var(--ds-text-light); }
+.marketing .deck-phone { position: absolute; right: 0; bottom: 0; width: 24%; height: auto; border: 5px solid var(--ds-darker); border-radius: 22px; box-shadow: var(--ds-shadow-xl); }
+
+/* The app's own "Your deck changed" notice, drawn in its colors. */
+.marketing .deck-changed { display: grid; gap: 12px; padding: 22px; border: 1px solid #F0D9A6; border-radius: 20px; background: #FFFAEF; }
+.marketing .deck-changed p { margin: 0; }
+.marketing .deck-changed-title { font-size: 1.1rem; font-weight: 700; color: var(--ds-dark); }
+.marketing .deck-changed-sub { margin-top: -8px !important; font-size: 0.95rem; color: #5B4A1E; }
+.marketing .deck-changed-thing { padding: 14px 16px; border: 1px solid var(--ds-border); border-radius: 14px; background: #fff; font-size: 0.95rem; line-height: 1.5; color: var(--ds-text); }
+.marketing .deck-changed-thing strong,
+.marketing .deck-changed-thing > span { display: block; }
+.marketing .deck-changed-thing > span { margin-bottom: 8px; font-size: 0.85rem; color: var(--ds-text-light); }
+.marketing .deck-changed-thing s { color: var(--ds-text-light); text-decoration-color: rgba(180, 84, 26, 0.6); }
+.marketing .deck-changed-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.marketing .deck-changed-buttons span { padding: 10px 20px; border: 1px solid var(--ds-border); border-radius: 100px; background: #fff; font-size: 0.95rem; font-weight: 600; color: var(--ds-text); }
+.marketing .deck-changed-buttons span:first-child { border-color: var(--ds-teal); background: var(--ds-teal); color: #fff; }
+
+@media (max-width: 900px) {
+  .marketing .deck-act,
+  .marketing .deck-act-flip { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .marketing .deck-act-flip > .deck-act-words { order: 0; }
+}
+
+@media (max-width: 768px) {
+  .marketing .deck-set { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 20px; max-width: 460px; }
+  .marketing .deck-set > figure,
+  .marketing .deck-set-pieces { width: 100%; }
+  .marketing .deck-set-arrow { transform: rotate(90deg); margin: 8px 0; }
+  .marketing .deck-set-pieces { gap: 14px; }
+  .marketing .deck-week { gap: 8px; }
+  /* The two wide ads take a line each; the three tall ones share the last. */
+  .marketing .deck-ads { flex-wrap: wrap; gap: 20px 14px; }
+  .marketing .deck-ads figure:nth-child(-n + 2) { flex-basis: 100%; }
+  .marketing .deck-points-center { display: grid; justify-content: start; }
+  .marketing .deck-site { padding: 0 18px 32px 0; }
+}
