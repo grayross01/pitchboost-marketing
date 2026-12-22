@@ -63,7 +63,7 @@ const OUTPUT_TYPES = [
     label: "Business Proposals",
     when: "Best for: new client pitches, RFP responses, and service engagements",
     description:
-      "A professional proposal that frames your approach, your experience, your process, and your pricing in the context of this client&apos;s specific situation. Agencies, consultancies, and service businesses use this to win engagements without spending a day on each document.",
+      "A professional proposal that frames your approach, your experience, your process, and your pricing in the context of this client's specific situation. Agencies, consultancies, and service businesses use this to win engagements without spending a day on each document.",
     bullets: [
       "Scope and approach framed around this client's stated needs",
       "Relevant credentials and past work highlighted for their industry",
@@ -80,7 +80,7 @@ const OUTPUT_TYPES = [
     label: "One-Sheets",
     when: "Best for: leave-behinds, email attachments, and follow-ups",
     description:
-      "A single-page summary of why you&apos;re the right fit for this opportunity, designed to be shared after a meeting or attached to an email. Concise, visually clean, and personalized to reinforce the specific points that came up in the conversation.",
+      "A single-page summary of why you're the right fit for this opportunity, designed to be shared after a meeting or attached to an email. Concise, visually clean, and personalized to reinforce the specific points that came up in the conversation.",
     bullets: [
       "Single-page format optimized for quick reading",
       "Highlights the most relevant capabilities for this prospect",
@@ -123,7 +123,7 @@ export default function OutputTypesPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    dateModified: "2026-09-12",
+    dateModified: "2026-12-22",
     name: "Output Types: Pitch Decks, Proposals, One-Sheets & More",
     description: "PitchBoost builds the right format for every sales situation, pitch decks, proposals, one-sheets, buyer FAQs, and more.",
     url: "https://pitchboost.ai/features/output-types",
@@ -199,6 +199,23 @@ export default function OutputTypesPage() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* What the finished deck turns into */}
+      <section className="mkt-section" style={{ paddingTop: 0 }}>
+        <div className="mkt-container">
+          <div className="fade-up" style={{ borderRadius: 20, border: "1px solid var(--ds-border)", background: "var(--ds-bg-light)", padding: "clamp(28px, 5vw, 48px)", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 28 }}>
+            <div style={{ maxWidth: 640 }}>
+              <h2 style={{ fontSize: "clamp(1.4rem, 2.6vw, 1.8rem)", fontWeight: 800, color: "var(--ds-dark)", lineHeight: 1.15, margin: "0 0 12px" }}>
+                And once the deck is done
+              </h2>
+              <p style={{ color: "var(--ds-text-light)", fontSize: "1.02rem", lineHeight: 1.7, margin: 0 }}>
+                Turn it into social posts, an ad in every size, a one-page website, or pictures for an email. They come from the deck&apos;s own slides, in the same look.
+              </p>
+            </div>
+            <Link href="/features/posts-ads-and-websites" className="btn btn-primary btn-lg">See what one deck becomes</Link>
           </div>
         </div>
       </section>

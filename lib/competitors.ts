@@ -59,7 +59,7 @@ export const COMPETITORS: Competitor[] = [
     metaTitle: "PitchBoost vs Gamma (2026): Redesign, PowerPoint Export and Price Compared",
     metaDescription: "Gamma or PitchBoost for your next presentation? Compare redesigning a deck you already have, PowerPoint export, right-to-left languages, fact checking, and a $9 one-time option.",
     heroHeadline: "PitchBoost vs Gamma: which AI presentation maker fits the deck you need?",
-    heroSubhead: "Gamma is a fast, web-first canvas for decks, docs and simple sites. PitchBoost only makes presentations, and it is built for the deck that has to work as a file: redesigned from the one you have, every number kept, exported to a PowerPoint that opens cleanly.",
+    heroSubhead: "Gamma is a fast, web-first canvas for decks, docs and simple sites. PitchBoost starts with the presentation, and it is built for the deck that has to work as a file: redesigned from the one you have, every number kept, exported to a PowerPoint that opens cleanly.",
     verdict: "Pick Gamma if you want one canvas for decks, docs and one-page sites and you will present from Gamma itself. Pick PitchBoost if the deck already exists and needs to look professional without losing a slide or a number, if it has to leave as a PowerPoint or PDF that holds up, if it is in a right-to-left language, or if you want one finished deck without a subscription.",
     competitorSummary: "Gamma is one of the most popular AI presentation tools, making decks, documents and simple websites from a prompt. It imports PowerPoint and PDF files, which Gamma 5 (October 2026) improved. It works from ChatGPT and Claude, exports to PowerPoint, PDF and Google Slides on every plan (with Gamma branding on Free), and puts detailed analytics and custom branding on Pro.",
     pitchboostPricing: "Free plan. $9 once to finish a single deck. Starter $7/mo. Pro $29/mo. Business $79/mo.",
@@ -79,7 +79,7 @@ export const COMPETITORS: Competitor[] = [
       { label: "Personalized for one prospect or audience", pitchboost: true, competitor: false },
       { label: "Shareable links with viewer analytics", pitchboost: true, competitor: "Pro" },
       { label: "Works inside ChatGPT and Claude", pitchboost: true, competitor: true },
-      { label: "Documents and simple websites", pitchboost: false, competitor: true },
+      { label: "Documents and simple websites", pitchboost: "One-page only", competitor: true },
       { label: "Free plan available", pitchboost: true, competitor: true },
     ],
     keyDifferences: [
@@ -113,11 +113,11 @@ export const COMPETITORS: Competitor[] = [
     faqs: [
       {
         q: "Is PitchBoost a good Gamma alternative?",
-        a: "Yes, especially for decks that have to work as files and for decks you already have. PitchBoost makes any kind of presentation from a prompt (a lesson, a report, a talk or a pitch) and redesigns existing PowerPoint and PDF decks one slide per source slide, with every figure checked. If you also want documents and websites in the same tool, Gamma covers more ground.",
+        a: "Yes, especially for decks that have to work as files and for decks you already have. PitchBoost makes any kind of presentation from a prompt (a lesson, a report, a talk or a pitch) and redesigns existing PowerPoint and PDF decks one slide per source slide, with every figure checked. If you also want long documents in the same tool, Gamma covers more ground.",
       },
       {
         q: "Can PitchBoost do everything Gamma does?",
-        a: "No, and it does not try to. Gamma also makes documents and simple websites. PitchBoost only makes presentations, and puts that focus into redesigns that keep your content, PowerPoint exports that hold up, right-to-left languages and fact checking.",
+        a: "No, and it does not try to. Gamma is one canvas for decks, documents and simple websites. PitchBoost starts with the deck and makes the posts, ads, one-pager and one-page website that go with it, and puts its focus into redesigns that keep your content, PowerPoint exports that hold up, right-to-left languages and fact checking.",
       },
       {
         q: "How does PitchBoost compare to Gamma on price?",
@@ -428,7 +428,7 @@ export const COMPETITORS: Competitor[] = [
       },
       {
         "title": "Canva is the better general-purpose tool",
-        "body": "Social posts, one-pagers, print, video: Canva does all of it and PitchBoost does none of it. If decks are a small part of what you make, Canva's breadth wins."
+        "body": "Print, video, whiteboards, a template for almost anything: Canva does all of it. PitchBoost makes the deck, and the social posts, ads, one-pager and one-page website that come out of it. If decks are a small part of what you make, Canva's breadth wins."
       }
     ],
     "pitchboostBestFor": [

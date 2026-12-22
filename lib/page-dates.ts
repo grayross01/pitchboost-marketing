@@ -32,9 +32,9 @@ export const STATIC_PAGE_DATES: Record<string, string> = {
   "/support": "2026-09-15",
   "/about": "2026-09-17",
   "/security": "2026-09-17",
-  "/changelog": "2026-11-23",
+  "/changelog": "2026-12-22",
   "/ideas": "2026-10-29",
-  "/features": "2026-08-31",
+  "/features": "2026-12-22",
   "/answers": "2026-11-05",
   "/redesign": "2026-09-08",
 };
@@ -44,13 +44,14 @@ export const FEATURE_PAGE_DATES: Record<string, string> = {
   "api-and-mcp": "2026-09-12",
   "brand-and-images": "2026-09-12",
   "bulk-rebuild": "2026-09-12",
-  "output-types": "2026-09-12",
-  "publishing-and-sharing": "2026-09-12",
+  "output-types": "2026-12-22",
+  "posts-ads-and-websites": "2026-12-22",
+  "publishing-and-sharing": "2026-12-22",
   "research-and-fact-checking": "2026-08-24",
   "team-and-permissions": "2026-11-05",
   "templates-and-slides": "2026-09-12",
   "upload-and-redesign": "2026-11-05",
-  "viewer-analytics": "2026-09-12",
+  "viewer-analytics": "2026-12-22",
 };
 
 export const INDUSTRIES_UPDATED = "2026-11-05";

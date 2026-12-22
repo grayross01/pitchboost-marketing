@@ -26,6 +26,12 @@ export const CHANGELOG: ChangelogEntry[] = [
   },
   {
     date: "2026-11-23",
+    title: "Posts, ads and a website from one deck",
+    body: "A finished deck can now become social posts for LinkedIn, Facebook and Instagram, an ad drawn at five sizes, a one-page website, and pictures of its slides, numbers and quotes, all in the deck's look. They are on the deck's share screen, under Make more from this deck. Downloading posts and ads, and publishing a website, comes with a plan.",
+    area: "Decks",
+  },
+  {
+    date: "2026-11-23",
     title: "More credits on Pro and Business",
     body: "Pro now comes with 1,500 credits a month and Business with 4,400, at the same prices.",
     area: "Billing",

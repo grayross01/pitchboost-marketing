@@ -11,7 +11,7 @@ const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.pitchboost.ai";
 const SIGNUP_URL = `${APP_URL}/signup`;
 
 /** The feature pages the footer lists, by slug. The ChatGPT page follows them. */
-const FEATURE_SLUGS = ["ai-deck-builder", "upload-and-redesign", "output-types", "templates-and-slides", "brand-and-images", "publishing-and-sharing", "viewer-analytics", "team-and-permissions", "api-and-mcp"];
+const FEATURE_SLUGS = ["ai-deck-builder", "upload-and-redesign", "output-types", "posts-ads-and-websites", "templates-and-slides", "brand-and-images", "publishing-and-sharing", "viewer-analytics", "team-and-permissions", "api-and-mcp"];
 
 /** The products the comparison pages set PitchBoost against. */
 const COMPETITORS = [

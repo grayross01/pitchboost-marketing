@@ -45,7 +45,7 @@ const SHARING_OPTIONS = [
   },
   {
     title: "PowerPoint export",
-    body: "Export as a .pptx file when your prospect needs an editable version, when you&apos;re presenting from someone else&apos;s laptop, or when a deal requires submitting a file format. Everything transfers cleanly.",
+    body: "Export as a .pptx file when your prospect needs an editable version, when you're presenting from someone else's laptop, or when a deal requires submitting a file format. Everything transfers cleanly.",
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="2" y="3" width="20" height="14" rx="2" ry="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" />
@@ -70,11 +70,11 @@ const PRIVACY_OPTIONS = [
   },
   {
     title: "Private tokenized link",
-    body: "The deck is accessible only via a unique, unguessable link. It doesn&apos;t appear in search results and can&apos;t be accessed without the exact URL. Best for prospect-specific pitches and proposals.",
+    body: "The deck is accessible only via a unique, unguessable link. It doesn't appear in search results and can't be accessed without the exact URL. Best for prospect-specific pitches and proposals.",
   },
   {
     title: "Password protected",
-    body: "Add a password to your deck for situations that require an additional layer of access control, confidential proposals, sensitive pricing information, or deals where you need to verify who&apos;s viewing.",
+    body: "Add a password to your deck for situations that require an additional layer of access control, confidential proposals, sensitive pricing information, or deals where you need to verify who's viewing.",
   },
 ];
 
@@ -98,7 +98,7 @@ export default function PublishingAndSharingPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    dateModified: "2026-09-12",
+    dateModified: "2026-12-22",
     name: "Publishing & Sharing: Share Pitch Decks as Links, PDF, PPT & More",
     description: "Publish your deck as a branded link, export to PDF or PPT, host on your custom domain, and control who can view it.",
     url: "https://pitchboost.ai/features/publishing-and-sharing",
