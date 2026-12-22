@@ -5,7 +5,7 @@ export const REDESIGNS_AR_PART_1: RedesignPage[] = [
   {
     "slug": "powerpoint-redesign",
     "navLabel": "إعادة تصميم PowerPoint",
-    "metaTitle": "إعادة تصميم عرض PowerPoint بالذكاء الاصطناعي | PitchBoost",
+    "metaTitle": "إعادة تصميم عرض PowerPoint بالذكاء الاصطناعي، مجانًا حتى 10 شرائح | PitchBoost",
     "metaDescription": "ارفع ملف PowerPoint واستعده بتصميم احترافي بهوية علامتك التجارية: المحتوى نفسه بتخطيط عصري، في بضع دقائق. مجانًا حتى 10 شرائح، ويشمل ذلك تنزيل PowerPoint.",
     "heroHeadline": "الذكاء الاصطناعي يعيد تصميم عرض PowerPoint الخاص بك في دقائق",
     "heroSubhead": "احتفظ بالمحتوى، وأصلح كل ما عداه. يقرأ PitchBoost ملف PPTX الخاص بك، ويتعرّف على علامتك التجارية من موقعك الإلكتروني، ثم يعيد إنشاء كل شريحة بتخطيط وخطوط وألوان احترافية أمام عينيك.",

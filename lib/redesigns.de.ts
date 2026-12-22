@@ -15,7 +15,7 @@ export const REDESIGNS_DE: RedesignPage[] = [
   {
     "slug": "powerpoint-redesign",
     "navLabel": "PowerPoint neu gestalten",
-    "metaTitle": "PowerPoint neu gestalten: KI überarbeitet deine Folien | PitchBoost",
+    "metaTitle": "PowerPoint neu gestalten mit KI, kostenlos bis 10 Folien | PitchBoost",
     "metaDescription": "Lade deine PowerPoint hoch und bekomm sie in Minuten neu gestaltet zurück: gleicher Inhalt, modernes Layout, im Design deiner Marke. Kostenlos bis 10 Folien, PowerPoint-Download inklusive.",
     "heroHeadline": "Deine PowerPoint, in Minuten von KI neu gestaltet",
     "heroSubhead": "Behalte den Inhalt. Bring den Rest in Ordnung. PitchBoost liest deine .pptx, lernt deine Marke anhand deiner Website kennen und baut jede Folie mit Layout, Typografie und Farben wie vom Profi neu auf, während du zusiehst.",

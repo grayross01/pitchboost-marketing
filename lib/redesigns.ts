@@ -57,7 +57,7 @@ export const REDESIGNS: RedesignPage[] = [
   {
     slug: "powerpoint-redesign",
     navLabel: "PowerPoint redesign",
-    metaTitle: "PowerPoint Redesign: AI That Redesigns Your Deck | PitchBoost",
+    metaTitle: "PowerPoint Redesign with AI, Free up to 10 Slides | PitchBoost",
     metaDescription:
       "Upload your PowerPoint and get it back professionally redesigned in your brand, same content, modern layout, in a few minutes. Free up to 10 slides, PowerPoint download included.",
     heroHeadline: "Your PowerPoint, redesigned by AI in minutes",

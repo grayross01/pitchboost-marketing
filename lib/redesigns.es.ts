@@ -11,7 +11,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
   {
     "slug": "powerpoint-redesign",
     "navLabel": "Rediseño de PowerPoint",
-    "metaTitle": "Rediseño de PowerPoint con IA para tu presentación | PitchBoost",
+    "metaTitle": "Rediseño de PowerPoint con IA, gratis hasta 10 diapositivas | PitchBoost",
     "metaDescription": "Sube tu PowerPoint y recíbelo rediseñado profesionalmente con tu marca. Mismo contenido, diseño moderno, en minutos. Gratis hasta 10 diapositivas, con descarga en PowerPoint.",
     "heroHeadline": "Tu PowerPoint, rediseñado por IA en minutos",
     "heroSubhead": "Conserva el contenido. Arregla todo lo demás. PitchBoost lee tu .pptx, aprende tu marca desde tu sitio web y reconstruye cada diapositiva con diseño, tipografía y color profesionales mientras observas.",

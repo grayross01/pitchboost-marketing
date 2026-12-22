@@ -12,7 +12,7 @@ export const REDESIGNS_FR: RedesignPage[] = [
   {
     "slug": "powerpoint-redesign",
     "navLabel": "Refonte de PowerPoint",
-    "metaTitle": "Refonte PowerPoint par IA, dans votre charte | PitchBoost",
+    "metaTitle": "Refonte PowerPoint par IA, gratuite jusqu'à 10 diapositives | PitchBoost",
     "metaDescription": "Importez votre PowerPoint et récupérez-le redessiné dans votre charte : même contenu, mise en page moderne, en quelques minutes. Gratuit jusqu'à 10 diapositives, téléchargement PowerPoint compris.",
     "heroHeadline": "Votre PowerPoint redessiné par l'IA en quelques minutes",
     "heroSubhead": "Gardez le contenu. Corrigez tout le reste. PitchBoost lit votre .pptx, apprend votre charte graphique à partir de votre site web et reconstruit chaque diapositive avec une mise en page, une typographie et des couleurs professionnelles, sous vos yeux.",
