@@ -329,40 +329,42 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "answer": "Füge PitchBoost in Claude als eigenen Connector mit der URL https://app.pitchboost.ai/api/mcp hinzu, melde dich an, wenn du dazu aufgefordert wirst, und bitte Claude dann, eine hochgeladene Präsentation neu aufzubauen oder eine neue für eine Firma zu erstellen, die du gewinnen willst. Claude ruft PitchBoost über das Model Context Protocol (MCP) auf und gibt dir den Link zur fertigen Präsentation.",
     "steps": [
       {
-        "title": "Connector-Einstellungen öffnen",
-        "body": "Gehe auf claude.ai zu „Settings“, dann zu „Connectors“, und klicke auf „Add custom connector“. In einem Team- oder Enterprise-Tarif muss ihn eventuell ein Admin für die Organisation hinzufügen."
+        "title": "Connectors öffnen",
+        "body": "Gehe auf claude.ai/customize/connectors, klicke auf „Hinzufügen“ und dann auf „Benutzerdefinierten Connector hinzufügen“. In einem Team- oder Enterprise-Tarif fügt ihn ein Besitzer der Organisation einmal für alle hinzu, und zwar unter „Organisationseinstellungen“, dann „Connectors“. Danach muss sich jede Person nur noch verbinden."
       },
       {
         "title": "PitchBoost-Server hinzufügen",
-        "body": "Name: PitchBoost. URL: https://app.pitchboost.ai/api/mcp. Lass die Felder für den OAuth-Client leer; PitchBoost registriert den Client automatisch. Dann speichern."
+        "body": "Füge https://app.pitchboost.ai/api/mcp als URL ein und klicke auf „Weiter“. Nenne ihn PitchBoost, lass die Anmeldeoptionen so, wie Claude sie gesetzt hat, und klicke auf „Hinzufügen“."
       },
       {
         "title": "Konto verbinden",
-        "body": "Klicke neben PitchBoost auf „Connect“. Ein Anmeldefenster von PitchBoost öffnet sich; melde dich an oder lege ein kostenloses Konto an. Claude merkt sich die Verbindung."
+        "body": "Klicke neben PitchBoost auf „Verbinden“. Ein Anmeldefenster von PitchBoost öffnet sich; melde dich an oder lege ein kostenloses Konto an. Claude bleibt verbunden und bittet dich ab und zu, dich neu anzumelden."
       },
       {
         "title": "Präsentation anfordern",
-        "body": "Achte in einem Chat darauf, dass PitchBoost im Tools-Menü aktiviert ist. Hänge eine .pptx an und schreibe „Bau das im Design unserer Marke neu auf“, oder beschreibe die Firma, die du gewinnen willst, samt deinem Angebot, und bitte um ein Pitch-Deck. Sobald die Präsentation fertig ist, meldet sich Claude mit dem Link."
+        "body": "Klicke in einem Chat auf das + und prüfe, ob PitchBoost unter „Connectors“ oder „Plugins“ eingeschaltet ist. Hänge eine .pptx an und schreibe „Bau das im Design unserer Marke neu auf“, oder beschreibe die Firma, die du gewinnen willst, samt deinem Angebot, und bitte um ein Pitch-Deck. Sobald die Präsentation fertig ist, meldet sich Claude mit dem Link."
       }
     ],
     "sections": [
       {
         "heading": "Claude Code und andere MCP-Clients",
         "paragraphs": [
-          "Jeder Client, der MCP über Streamable HTTP spricht, kann dieselbe Adresse nutzen. In Claude Code fügst du sie über die CLI hinzu (claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp) und schließt die Anmeldung im Browserfenster ab, das sich dabei öffnet. Cursor und Windsurf nehmen dieselbe URL in ihren MCP-Einstellungen."
+          "In Claude Code fügst du PitchBoost über die CLI hinzu (claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp), führst dann claude mcp login pitchboost aus und schließt die Anmeldung im Browserfenster ab, das sich dabei öffnet.",
+          "Jeder andere Client, der MCP über Streamable HTTP spricht, kann dieselbe Adresse mit einem API-Schlüssel nutzen. Erstelle ihn in PitchBoost unter „Settings“, dann „API keys“, und lass ihn vom Client im Authorization-Header senden: das Wort Bearer, ein Leerzeichen, dann der Schlüssel."
         ]
       },
       {
         "heading": "Was Claude mit PitchBoost kann",
         "paragraphs": [
-          "Eine hochgeladene Präsentation neu aufbauen, den Neuaufbau abfragen, bis er fertig ist, eine neue Präsentation aus einem Briefing erstellen, deine letzten Präsentationen auflisten, eine davon per ID abrufen und einen Entwurf veröffentlichen. Claude kann auch ohne Konto eine Beispielpräsentation erstellen. Keine dieser Aktionen löscht etwas, und deinen Tarif ändert Claude nicht."
+          "Eine hochgeladene Präsentation neu aufbauen, den Neuaufbau abfragen, bis er fertig ist, eine neue Präsentation aus einem Briefing erstellen, deine letzten Präsentationen auflisten, eine davon per ID abrufen und den Link einer privaten Präsentation wieder einschalten. Claude arbeitet dabei in deinem eigenen PitchBoost-Konto, deshalb meldest du dich zuerst an; ein kostenloses Konto reicht. Keine dieser Aktionen löscht etwas, und deinen Tarif ändert Claude nicht.",
+          "Ein Neuaufbau geht vom Text deiner Folien aus. Bilder aus der Datei werden nicht übernommen; füge sie im Editor von PitchBoost wieder ein."
         ]
       }
     ],
     "faqs": [
       {
         "q": "Ist PitchBoost im Connector-Verzeichnis von Claude?",
-        "a": "Ein Eintrag im Verzeichnis ist in Arbeit. Bis er erscheint, führt der Weg über den eigenen Connector wie oben beschrieben, und das funktioniert in jedem claude.ai-Tarif, der eigene Connectors erlaubt."
+        "a": "Noch nicht. Der Antrag ist eingereicht und wird geprüft. Bis der Eintrag erscheint, führt der Weg über den eigenen Connector wie oben beschrieben. Eigene Connectors funktionieren in jedem Claude-Tarif; im Free-Tarif ist einer möglich."
       },
       {
         "q": "Verbraucht das meine Credits?",
@@ -370,7 +372,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["connect-chatgpt", "redesign-a-powerpoint", "credits-and-plans"],
-    "updated": "2026-10-23"
+    "updated": "2026-12-21"
   },
 
   {

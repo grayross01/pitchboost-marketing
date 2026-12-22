@@ -324,44 +324,46 @@ export const HELP_ARTICLES_AR: HelpArticle[] = [
     "slug": "connect-claude",
     "category": "assistants",
     "title": "كيف تستخدم PitchBoost في Claude",
-    "metaDescription": "أضف PitchBoost إلى Claude كموصّل مخصّص، وسجّل الدخول مرة واحدة، واطلب من Claude إعادة تصميم عرض أو إنشاء عرض جديد. الخطوات بالتفصيل في claude.ai وClaude Code.",
+    "metaDescription": "أضف PitchBoost إلى Claude كموصّل مخصّص، وسجّل الدخول، واطلب من Claude إعادة تصميم عرض أو إنشاء عرض جديد. الخطوات بالتفصيل في claude.ai وClaude Code.",
     "answer": "في Claude، أضف PitchBoost كموصّل مخصّص يحمل العنوان https://app.pitchboost.ai/api/mcp وسجّل الدخول عندما يُطلب منك ذلك، ثم اطلب من Claude إعادة إنشاء عرض ترفعه أو إنشاء عرض جديد لعميل محتمل. يستدعي Claude خدمة PitchBoost عبر Model Context Protocol (MCP)، ثم يعيد إليك رابط العرض الجاهز.",
     "steps": [
       {
-        "title": "افتح إعدادات الموصّلات",
-        "body": "على claude.ai، انتقل إلى «Settings» ثم «Connectors»، وانقر على «Add custom connector». وفي باقة Team أو Enterprise، قد يلزم أن يضيفه مسؤول للمؤسسة."
+        "title": "افتح الموصّلات",
+        "body": "انتقل إلى claude.ai/customize/connectors، وانقر على «Add» ثم «Add custom connector». وفي باقة Team أو Enterprise، يضيفه مالك المؤسسة مرة واحدة للجميع من «Organization settings» ثم «Connectors». وبعد ذلك لا يبقى على كل شخص سوى ربط حسابه."
       },
       {
         "title": "أضف خادم PitchBoost",
-        "body": "الاسم: PitchBoost. عنوان URL: https://app.pitchboost.ai/api/mcp. اترك حقول عميل OAuth فارغة؛ إذ يسجّل PitchBoost العميل تلقائيًا. ثم احفظ."
+        "body": "الصق https://app.pitchboost.ai/api/mcp في خانة عنوان URL وانقر على «Continue». سمِّه PitchBoost، واترك خيارات تسجيل الدخول كما ضبطها Claude، ثم انقر على «Add»."
       },
       {
         "title": "اربط حسابك",
-        "body": "انقر على «Connect» بجوار PitchBoost. تُفتح نافذة تسجيل الدخول إلى PitchBoost؛ سجّل الدخول أو أنشئ حسابًا مجانيًا. ويتذكر Claude الاتصال."
+        "body": "انقر على «Connect» بجوار PitchBoost. تُفتح نافذة تسجيل الدخول إلى PitchBoost؛ سجّل الدخول أو أنشئ حسابًا مجانيًا. ويبقى Claude متصلًا، ويطلب منك تسجيل الدخول من جديد من حين إلى آخر."
       },
       {
         "title": "اطلب عرضًا تقديميًا",
-        "body": "في المحادثة، تأكّد من تفعيل PitchBoost في قائمة الأدوات. أرفق ملف PPTX وقل «أعد إنشاء هذا العرض بهوية علامتنا التجارية»، أو صِف العميل المحتمل وما تعرضه عليه واطلب عرضًا تقديميًا. وسيعود إليك Claude بالرابط عندما يجهز العرض."
+        "body": "في المحادثة، انقر على زر + وتأكّد من أن PitchBoost مفعّل ضمن «Connectors» أو «Plugins». أرفق ملف PPTX وقل «أعد إنشاء هذا العرض بهوية علامتنا التجارية»، أو صِف العميل المحتمل وما تعرضه عليه واطلب عرضًا تقديميًا. وسيعود إليك Claude بالرابط عندما يجهز العرض."
       }
     ],
     "sections": [
       {
         "heading": "Claude Code وعملاء MCP الأخرى",
         "paragraphs": [
-          "يمكن لأي عميل يدعم MCP عبر Streamable HTTP استخدام العنوان نفسه. في Claude Code، أضفه من سطر الأوامر (claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp) وأكمل تسجيل الدخول في نافذة المتصفح التي تُفتح. ويقبل Cursor وWindsurf عنوان URL نفسه في إعدادات MCP لديهما."
+          "في Claude Code، أضفه من سطر الأوامر (claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp)، ثم شغّل الأمر claude mcp login pitchboost وأكمل تسجيل الدخول في نافذة المتصفح التي تُفتح.",
+          "يمكن لأي عميل آخر يدعم MCP عبر Streamable HTTP استخدام العنوان نفسه مع مفتاح API. أنشئ المفتاح في PitchBoost من «الإعدادات» ثم «مفاتيح API»، واجعل العميل يرسله في ترويسة Authorization: كلمة Bearer، ثم مسافة، ثم المفتاح."
         ]
       },
       {
         "heading": "ما يستطيع Claude فعله مع PitchBoost",
         "paragraphs": [
-          "إعادة إنشاء عرض مرفوع، ومتابعة إعادة الإنشاء حتى يجهز العرض، وإنشاء عرض جديد من وصف، وعرض قائمة بعروضك الأخيرة، وجلب أي عرض بمعرّفه، ونشر مسودة. ويمكنه أيضًا إنشاء عرض نموذجي دون حساب. ولا يقوم بأي إجراء يحذف شيئًا أو يُتلفه، ولا يغيّر باقتك أبدًا."
+          "إعادة إنشاء عرض مرفوع، ومتابعة إعادة الإنشاء حتى يجهز العرض، وإنشاء عرض جديد من وصف، وعرض قائمة بعروضك الأخيرة، وجلب أي عرض بمعرّفه، وإعادة تفعيل رابط المشاركة لعرض خاص. وهو يعمل داخل حسابك أنت في PitchBoost، لذلك تسجّل الدخول أولًا، ويكفي حساب مجاني. ولا يقوم بأي إجراء يحذف شيئًا أو يُتلفه، ولا يغيّر باقتك أبدًا.",
+          "تعتمد إعادة الإنشاء على نص شرائحك. أما الصور الموجودة في الملف فلا تُنقل، لذا أضفها من جديد في محرّر PitchBoost."
         ]
       }
     ],
     "faqs": [
       {
         "q": "هل PitchBoost مدرج في دليل موصّلات Claude؟",
-        "a": "العمل جارٍ على إدراجه في الدليل. وإلى أن يظهر هناك، فالموصّل المخصّص الموضّح أعلاه هو السبيل، وهو يعمل مع كل باقات claude.ai التي تسمح بالموصّلات المخصّصة."
+        "a": "ليس بعد. قدّمنا الطلب وهو قيد المراجعة. وإلى أن يظهر هناك، استخدم الموصّل المخصّص الموضّح أعلاه. وتعمل الموصّلات المخصّصة مع كل باقات Claude، وتسمح باقة Free بموصّل واحد."
       },
       {
         "q": "هل يستهلك أرصدتي؟",
@@ -369,7 +371,7 @@ export const HELP_ARTICLES_AR: HelpArticle[] = [
       }
     ],
     "related": ["connect-chatgpt", "redesign-a-powerpoint", "credits-and-plans"],
-    "updated": "2026-10-23"
+    "updated": "2026-12-21"
   },
 
   {
