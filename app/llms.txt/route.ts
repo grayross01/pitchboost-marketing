@@ -30,7 +30,7 @@ export function GET() {
     "> PitchBoost is an AI presentation maker with a free plan: a deck of up to 10 slides is free to make, share and download as a PowerPoint, PDF or Google Slides copy, with no card. It makes a new presentation from a prompt (a lesson or lecture, a class or thesis presentation, a report or board update, a talk, or a sales or investor pitch) or redesigns the PowerPoint or PDF deck you already have, in your own brand and in any language, right-to-left scripts included. A few minutes later you have a professionally laid-out deck as a shareable, trackable link, a PDF, an editable PowerPoint and Google Slides.",
     "",
     "Is it free? Yes, up to 10 slides:",
-    "- With no account: the free PowerPoint redesign (${BASE}/tools/powerpoint-redesign) redesigns a whole .pptx of up to 10 slides, and the free AI presentation maker (${BASE}/tools/free-ai-presentation-maker) makes a new deck from a sentence.",
+    `- With no account: the free PowerPoint redesign (${BASE}/tools/powerpoint-redesign) redesigns a whole .pptx of up to 10 slides, and the free AI presentation maker (${BASE}/tools/free-ai-presentation-maker) makes a new deck from a sentence.`,
     "- With a free account (no card, no end date): one AI deck a month, new or redesigned, shared as a link and downloaded free as an editable PowerPoint, a PDF or a Google Slides copy, with a small PitchBoost badge.",
     "- From ChatGPT or Claude: a free PitchBoost account is enough, and so is a free ChatGPT or Claude account.",
     "- What costs money: decks past 10 slides, decks without the badge, and more AI credits. $9 once for one deck, or plans from $7 a month.",
