@@ -170,7 +170,7 @@ export default function PostsAdsAndWebsitesPage() {
               <span>Posts, Ads &amp; Websites</span>
             </div>
           </div>
-          <h1 style={{ fontSize: "clamp(1.9rem, 3.8vw, 2.75rem)", fontWeight: 800, color: "var(--ds-dark)", maxWidth: 780, margin: "0 auto 20px", lineHeight: 1.15, fontFamily: "var(--font-inter, 'Inter'), sans-serif" }}>
+          <h1 style={{ fontSize: "clamp(1.9rem, 3.8vw, 2.75rem)", fontWeight: 800, color: "var(--ds-dark)", maxWidth: 780, margin: "0 auto 20px", lineHeight: 1.15, textWrap: "balance", fontFamily: "var(--font-inter, 'Inter'), sans-serif" }}>
             Turn your deck into posts, ads and a website
           </h1>
           <p style={{ color: "var(--ds-text-light)", fontSize: "1.1rem", maxWidth: 640, margin: "0 auto 36px", lineHeight: 1.7 }}>
@@ -201,16 +201,14 @@ export default function PostsAdsAndWebsitesPage() {
               <div className="deck-cards">
                 {POSTS.map(({ src, alt }) => <img key={src} src={src} width={432} height={540} loading="lazy" decoding="async" alt={alt} />)}
               </div>
-              <div className="deck-notes">
-                <div className="deck-note">
-                  <span className="deck-kicker">Its LinkedIn caption</span>
-                  <p>Brightwell Solar finished Q3 2026 with 412 residential installs, up 18% on Q2. Revenue came in at $9.8M, 6% above plan.</p>
-                </div>
-                <div className="deck-note">
-                  <span className="deck-kicker">Or five posts for the week</span>
-                  <div className="deck-week">
-                    {WEEK.map(({ src, alt }) => <img key={src} src={src} width={216} height={270} loading="lazy" decoding="async" alt={alt} />)}
-                  </div>
+              <div className="deck-note">
+                <span className="deck-kicker">Its LinkedIn caption</span>
+                <p>Brightwell Solar finished Q3 2026 with 412 residential installs, up 18% on Q2. Revenue came in at $9.8M, 6% above plan.</p>
+              </div>
+              <div className="deck-note">
+                <span className="deck-kicker">Or five posts for the week</span>
+                <div className="deck-week">
+                  {WEEK.map(({ src, alt }) => <img key={src} src={src} width={216} height={270} loading="lazy" decoding="async" alt={alt} />)}
                 </div>
               </div>
             </div>
