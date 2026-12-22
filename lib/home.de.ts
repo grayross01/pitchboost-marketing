@@ -5,7 +5,7 @@ export const HOME_DE: HomeCopy = {
   meta: {
     title: "PitchBoost: PowerPoint neu gestalten oder neu erstellen, im Design deiner Marke",
     description:
-      "Lade deine PowerPoint hoch und PitchBoost baut jede Folie im Design deiner Marke neu, oder starte mit ein paar Sätzen und bekomm eine neue Präsentation für dein Publikum. Teilen als Link mit Tracking, als PDF oder als bearbeitbare PowerPoint.",
+      "Lade deine PowerPoint hoch und PitchBoost baut jede Folie im Design deiner Marke neu, oder starte mit ein paar Sätzen und bekomm eine neue Präsentation. Kostenlos bis 10 Folien, als Link mit Tracking, als PDF oder als bearbeitbare PowerPoint.",
     schemaDescription:
       "KI-Präsentationsgenerator, der aus einem Prompt eine neue Präsentation baut (eine Unterrichtsstunde, einen Bericht, einen Vortrag oder einen Pitch) oder eine vorhandene PowerPoint- oder PDF-Präsentation in wenigen Minuten im Design deiner Marke neu gestaltet.",
   },
@@ -13,7 +13,7 @@ export const HOME_DE: HomeCopy = {
     h1: { lead: "Präsentationen, die", mark: "wirklich", tail: " Aufmerksamkeit bekommen." },
     body: "PitchBoost ist ein KI-Präsentationsgenerator. Starte mit einem Satz oder mit der Präsentation, die du schon hast, und bekomm Folien im Design deiner Marke, dazu die passenden Posts, Anzeigen und die Website.",
     card: "Dazu die passenden Posts, Anzeigen und die Website.",
-    fine: "Dauerhaft kostenloser Tarif. Keine Kreditkarte nötig.",
+    fine: "Dauerhaft kostenloser Tarif, PowerPoint-Download inklusive. Keine Kreditkarte nötig.",
     alt: {
       deck: "Titelfolie einer Präsentation: Brightwell Solar, Quartalsbericht Q3 2026",
       site: "Eine Website für Brightwell Solar: Solarstrom für dein Zuhause, in wenigen Wochen installiert",
@@ -229,7 +229,7 @@ export const HOME_DE: HomeCopy = {
     label: "Was präsentierst du?",
     submit: "Präsentation erstellen",
     file: "Oder gestalte die PowerPoint neu, die du schon hast",
-    fine: "Dauerhaft kostenloser Tarif. Keine Kreditkarte nötig.",
+    fine: "Dauerhaft kostenloser Tarif, PowerPoint-Download inklusive. Keine Kreditkarte nötig.",
     audienceAlt: "Ein Publikum, das aufgestanden ist, die Arme in der Luft, unter fallendem Konfetti",
   },
 };

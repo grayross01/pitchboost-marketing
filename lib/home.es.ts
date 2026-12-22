@@ -5,7 +5,7 @@ export const HOME_ES: HomeCopy = {
   meta: {
     title: "PitchBoost: rediseña tu PowerPoint o crea una presentación nueva, con tu marca",
     description:
-      "Sube el PowerPoint que ya tienes y PitchBoost rehace cada diapositiva con tu marca, o empieza con una descripción y recibe una presentación nueva, escrita para tu público. Compártela como enlace con seguimiento, PDF o PowerPoint editable.",
+      "Sube el PowerPoint que ya tienes y PitchBoost rehace cada diapositiva con tu marca, o empieza con una descripción y recibe una presentación nueva. Gratis hasta 10 diapositivas, como enlace con seguimiento, PDF o PowerPoint editable.",
     schemaDescription:
       "Creador de presentaciones con IA que arma una presentación nueva a partir de un prompt (una clase, un informe, una charla o un pitch) o rediseña con tu marca un PowerPoint o PDF que ya tienes, en unos minutos.",
   },
@@ -13,7 +13,7 @@ export const HOME_ES: HomeCopy = {
     h1: { lead: "Presentaciones que", mark: "de verdad", tail: " captan la atención." },
     body: "PitchBoost es un creador de presentaciones con IA. Empieza con una frase o con la presentación que ya tienes y obtén diapositivas con tu marca, además de las publicaciones, los anuncios y el sitio web que hacen juego.",
     card: "Y las publicaciones, los anuncios y el sitio web que hacen juego.",
-    fine: "Plan gratuito para siempre. Sin tarjeta de crédito.",
+    fine: "Plan gratuito para siempre, con descarga en PowerPoint. Sin tarjeta de crédito.",
     alt: {
       deck: "La portada de una presentación: Brightwell Solar, revisión de negocio del tercer trimestre de 2026",
       site: "Un sitio web de Brightwell Solar: energía solar para tu casa, instalada en semanas",
@@ -229,7 +229,7 @@ export const HOME_ES: HomeCopy = {
     label: "¿Qué vas a presentar?",
     submit: "Crear mi presentación",
     file: "O rediseña el PowerPoint que ya tienes",
-    fine: "Plan gratuito para siempre. Sin tarjeta de crédito.",
+    fine: "Plan gratuito para siempre, con descarga en PowerPoint. Sin tarjeta de crédito.",
     audienceAlt: "Un público de pie, con los brazos en alto, bajo una lluvia de confeti",
   },
 };

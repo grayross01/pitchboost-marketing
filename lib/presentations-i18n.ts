@@ -212,7 +212,7 @@ export const PRESENTATION_HUB: Record<PresentationLocale, PresentationHubCopy> =
   en: {
     title: "AI Presentation Maker: Make or Redesign Any Deck | PitchBoost",
     description:
-      "Make a presentation from a prompt or redesign the one you have. Lessons, reports, talks and pitches, shaped for their purpose, in your brand and any language.",
+      "Make a presentation from a prompt or redesign the one you have, free up to 10 slides. Lessons, reports, talks and pitches, in your brand and any language.",
     h1: "Say what it's for. Get a deck built for that room.",
     subhead:
       "PitchBoost writes and designs the whole presentation: a lesson that ends on takeaways, a board update that leads with the result, a pitch written for one buyer. Or bring the deck you already have and get it back redesigned, every number kept.",
@@ -263,7 +263,7 @@ export const PRESENTATION_HUB: Record<PresentationLocale, PresentationHubCopy> =
   es: {
     title: "Creador de presentaciones con IA: crea o rediseña | PitchBoost",
     description:
-      "Crea una presentación desde un prompt o rediseña la que tienes. Clases, informes, charlas y pitches, cada uno con su estructura, con tu marca y en tu idioma.",
+      "Crea una presentación desde un prompt o rediseña la que tienes, gratis hasta 10 diapositivas. Clases, informes, charlas y pitches, con tu marca y en tu idioma.",
     h1: "Di para qué es. Recibe una presentación hecha para ese público.",
     subhead:
       "PitchBoost escribe y diseña la presentación completa: una clase que cierra con las ideas clave, un informe para el directorio que empieza por el resultado, un pitch escrito para un solo cliente. O trae la presentación que ya tienes y recíbela rediseñada, con todas sus cifras intactas.",
@@ -314,7 +314,7 @@ export const PRESENTATION_HUB: Record<PresentationLocale, PresentationHubCopy> =
   pt: {
     title: "Criador de apresentações com IA: crie ou redesenhe | PitchBoost",
     description:
-      "Crie uma apresentação com um prompt ou redesenhe a que você já tem. Aulas, relatórios, palestras e pitches, cada um com sua estrutura, na sua marca e idioma.",
+      "Crie uma apresentação com um prompt ou redesenhe a que você já tem, grátis até 10 slides. Aulas, relatórios, palestras e pitches, na sua marca e idioma.",
     h1: "Diga para que é. Receba uma apresentação feita para esse público.",
     subhead:
       "O PitchBoost escreve e faz o design da apresentação inteira: uma aula que fecha com os pontos principais, uma atualização para o conselho que abre com o resultado, um pitch escrito para um único cliente. Ou traga a apresentação que você já tem e receba de volta com novo design, sem perder nenhum número.",
@@ -365,7 +365,7 @@ export const PRESENTATION_HUB: Record<PresentationLocale, PresentationHubCopy> =
   fr: {
     title: "Créateur de présentations IA : créez ou refondez | PitchBoost",
     description:
-      "Créez une présentation à partir d'un prompt ou refondez celle que vous avez. Cours, rapports, conférences et pitchs, chacun avec sa structure, à votre image et dans votre langue.",
+      "Créez une présentation à partir d'un prompt ou refondez celle que vous avez, gratuitement jusqu'à 10 diapositives. Cours, rapports, conférences et pitchs, à votre image et dans votre langue.",
     h1: "Dites à quoi elle sert. Recevez une présentation pensée pour ce public.",
     subhead:
       "PitchBoost rédige et met en page toute la présentation : un cours qui se termine sur les points clés, un point au conseil d'administration qui commence par le résultat, un pitch écrit pour un seul acheteur. Ou apportez la présentation que vous avez déjà et récupérez-la refondue, sans perdre un seul chiffre.",

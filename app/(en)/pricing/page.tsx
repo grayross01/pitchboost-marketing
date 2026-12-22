@@ -1,24 +1,26 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import PricingPlans from "@/components/marketing/pricing-plans";
+import { FREE_OFFER } from "@/lib/free-offer";
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.pitchboost.ai";
 const SIGNUP_URL = `${APP_URL}/signup`;
 
 export const metadata: Metadata = {
-  title: "Pricing",
+  title: "Pricing: a Free Plan, Then from $7 a Month",
   description:
-    "PitchBoost pricing: a free plan to try it, Starter at $7/mo without the badge, Pro at $29/mo for people who present every week, Business at $79/mo for teams, or pay once for a single deck: $9 up to 25 slides, $19 up to 60. No credit card to start.",
+    "The free plan makes one AI deck a month, up to 10 slides, PowerPoint and PDF downloads included. Starter is $7/mo without the badge, Pro $29/mo, Business $79/mo, or pay once for a single deck: $9 up to 25 slides, $19 up to 60. No credit card to start.",
   alternates: { canonical: "/pricing" },
 };
 
 const FAQS: { q: string; a: string }[] = [
   {
     q: "Is there a free plan?",
-    a: "Yes. The Free plan is free forever: one AI-generated deck a month (up to 10 slides), a few AI edits, a small PitchBoost badge, and a shareable live link, free.",
+    a: "Yes. The Free plan is free forever and needs no card: one AI-generated deck a month (up to 10 slides) and a few AI edits. You can share the deck as a live link and download it free as a PowerPoint, a PDF or a Google Slides copy, with a small PitchBoost badge.",
   },
   {
     q: "What does Starter add over Free?",
-    a: "Starter is $7 a month: more AI credits (300 a month, double the free plan's 150), decks up to 25 slides, no PitchBoost badge on any deck or export, PowerPoint, PDF and Google Slides downloads, and top-up packs when you need more. Cancel anytime.",
+    a: "Starter is $7 a month: more AI credits (300 a month, double the free plan's 150), decks and downloads up to 25 slides instead of 10, no PitchBoost badge on any deck or export, and top-up packs when you need more. Cancel anytime.",
   },
   {
     q: "What is the difference between Starter, Pro and Business?",
@@ -73,7 +75,7 @@ export default function PricingPage() {
     description: "AI presentation maker that builds new presentations from a prompt and redesigns existing PowerPoint and PDF decks in your brand, with shareable links that show who opened them.",
     brand: { "@type": "Brand", name: "PitchBoost" },
     offers: [
-      { "@type": "Offer", name: "Free", price: "0", priceCurrency: "USD", url: "https://pitchboost.ai/pricing" },
+      FREE_OFFER,
       { "@type": "Offer", name: "Starter", price: "7", priceCurrency: "USD", url: "https://pitchboost.ai/pricing" },
       { "@type": "Offer", name: "Finish this deck, up to 25 slides (one time)", price: "9", priceCurrency: "USD", url: "https://pitchboost.ai/pricing" },
       { "@type": "Offer", name: "Finish this deck, up to 60 slides (one time)", price: "19", priceCurrency: "USD", url: "https://pitchboost.ai/pricing" },
@@ -96,7 +98,7 @@ export default function PricingPage() {
             Simple, transparent pricing
           </h1>
           <p style={{ color: "var(--ds-text-light)", fontSize: "1.1rem", maxWidth: 600, margin: "0 auto", lineHeight: 1.7 }}>
-            Start free and upgrade when you&apos;re ready. Every plan includes a monthly AI budget that resets automatically.
+            Start free, PowerPoint download included, and upgrade when you&apos;re ready. Every plan includes a monthly AI budget that resets automatically.
           </p>
         </div>
       </section>
@@ -106,7 +108,8 @@ export default function PricingPage() {
         <div className="mkt-container">
           <PricingPlans oneDeckNote={false} />
           <p style={{ textAlign: "center", color: "var(--ds-text-light)", fontSize: "0.9rem", marginTop: 28 }}>
-            No credit card required to start. Upgrade, downgrade, or cancel anytime.
+            No credit card required to start. Upgrade, downgrade, or cancel anytime.{" "}
+            <Link href="/answers/is-pitchboost-free" style={{ color: "#1F6B6B", fontWeight: 600 }}>What the free plan includes</Link>
           </p>
 
           {/* ── Just one deck? Always below the plans: plans lead, paying once is second. ── */}

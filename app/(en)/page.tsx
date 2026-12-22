@@ -5,6 +5,7 @@ import { FAQS } from "@/components/marketing/faq-data";
 import PricingPlans from "@/components/marketing/pricing-plans";
 import DeckSet from "@/components/marketing/deck-set";
 import { homeLanguages } from "@/lib/home-i18n";
+import { FREE_OFFER } from "@/lib/free-offer";
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.pitchboost.ai";
 const SIGNUP_URL = `${APP_URL}/signup`;
@@ -14,7 +15,7 @@ const SIGNUP_REBUILD = `${APP_URL}/signup?intent=rebuild`;
 // the wording that earned them. /ai-presentation-maker carries that search.
 const TITLE = "PitchBoost: Redesign Your PowerPoint or Build a New Deck, in Your Brand";
 const DESCRIPTION =
-  "Upload the PowerPoint you already have and PitchBoost rebuilds every slide in your brand, or start from a brief and get a new deck written for your audience. Share it as a tracked link, a PDF or an editable PowerPoint.";
+  "Upload the PowerPoint you already have and PitchBoost rebuilds every slide in your brand, or start from a brief and get a new deck. Free up to 10 slides, as a tracked link, a PDF or an editable PowerPoint.";
 
 // The page is the one that was live until Nov 22 2026, put back as it was. Only
 // the language alternates are new: the other languages have home pages of their
@@ -46,7 +47,9 @@ const softwareSchema = {
     "@type": "AggregateOffer",
     priceCurrency: "USD",
     lowPrice: "0",
+    highPrice: "79",
     offerCount: "4",
+    offers: [FREE_OFFER],
   },
   publisher: { "@type": "Organization", name: "PitchBoost", url: "https://pitchboost.ai" },
 };
@@ -83,7 +86,7 @@ export default function MarketingPage() {
             <a href={SIGNUP_URL} className="btn btn-light btn-lg">Start From Scratch</a>
           </div>
           <p className="rise rise-3" style={{ marginTop: 14, fontSize: 13, color: "rgba(255,255,255,0.7)" }}>
-            Free forever plan. No credit card required.
+            Free forever plan, PowerPoint download included. No credit card required.
           </p>
 
           <div className="hero-proof-bar rise rise-4">

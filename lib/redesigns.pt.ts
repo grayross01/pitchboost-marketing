@@ -11,8 +11,8 @@ export const REDESIGNS_PT: RedesignPage[] = [
   {
     "slug": "powerpoint-redesign",
     "navLabel": "Redesign de PowerPoint",
-    "metaTitle": "Redesign de PowerPoint: IA que redesenha seu deck | PitchBoost",
-    "metaDescription": "Envie seu PowerPoint e receba-o redesenhado na sua marca: mesmo conteúdo, layout moderno, em poucos minutos. Grátis para testar, sem precisar saber design.",
+    "metaTitle": "Redesign de PowerPoint com IA, grátis até 10 slides | PitchBoost",
+    "metaDescription": "Envie seu PowerPoint e receba-o redesenhado na sua marca: mesmo conteúdo, layout moderno, em poucos minutos. Grátis até 10 slides, com download em PowerPoint.",
     "heroHeadline": "Seu PowerPoint, redesenhado por IA em minutos",
     "heroSubhead": "Mantenha o conteúdo. Conserte todo o resto. O PitchBoost lê seu .pptx, aprende sua marca pelo seu site e reconstrói cada slide com layout, tipografia e cores profissionais, enquanto você acompanha.",
     "painPoints": [
@@ -147,8 +147,8 @@ export const REDESIGNS_PT: RedesignPage[] = [
         "a": "Sim. Cada deck abre num editor onde você pode mudar textos, trocar imagens ou pedir revisões específicas para a IA antes de compartilhar ou exportar."
       },
       {
-        "q": "É realmente grátis para testar?",
-        "a": "O plano grátis inclui uma geração de deck com IA por mês, sem cartão de crédito. Suficiente para redesenhar seu deck e julgar o resultado você mesmo."
+        "q": "É realmente grátis?",
+        "a": "Sim, até 10 slides. O plano grátis inclui um deck com IA por mês, sem cartão de crédito, e um deck de até 10 slides tem download grátis em PowerPoint ou PDF, com um pequeno selo do PitchBoost."
       }
     ],
     "ctaHeadline": "Pule o curso de design. Envie o deck."
@@ -346,7 +346,7 @@ export const REDESIGNS_PT: RedesignPage[] = [
     "slug": "fix-ugly-powerpoint",
     "navLabel": "Consertar um PowerPoint feio",
     "metaTitle": "Consertar um PowerPoint Feio: Limpeza com IA | PitchBoost",
-    "metaDescription": "Envie o deck que você tem vergonha de mostrar e receba de volta limpo: tipografia consistente, layouts alinhados, suas cores, o mesmo conteúdo. Grátis para testar.",
+    "metaDescription": "Envie o deck que você tem vergonha de mostrar e receba de volta limpo: tipografia consistente, layouts alinhados, suas cores, o mesmo conteúdo. Grátis até 10 slides.",
     "heroHeadline": "Slides feios entram, slides limpos saem. Mesmas palavras.",
     "heroSubhead": "Fontes misturadas, seis cores, clip art, uma parede de bullets no slide 4. PitchBoost lê seu .pptx, mantém cada ponto que você fez e reconstrói o deck com um sistema de tipografia, uma paleta (a sua) e layouts que respiram.",
     "painPoints": [
@@ -393,7 +393,7 @@ export const REDESIGNS_PT: RedesignPage[] = [
     "slug": "google-slides-and-keynote-redesign",
     "navLabel": "Google Slides e Keynote",
     "metaTitle": "Redesenhe Google Slides ou Keynote com IA | PitchBoost",
-    "metaDescription": "Exporte seu deck do Google Slides ou Keynote para .pptx, carregue e receba uma versão redesenhada profissionalmente na sua marca em minutos. Teste grátis.",
+    "metaDescription": "Exporte seu deck do Google Slides ou Keynote para .pptx, carregue e receba uma versão redesenhada profissionalmente na sua marca em minutos. Grátis até 10 slides.",
     "heroHeadline": "Não só PowerPoint: Google Slides e Keynote, redesenhados",
     "heroSubhead": "As duas ferramentas exportam para .pptx em um clique. Carregue o arquivo e o PitchBoost mantém sua história, aprende sua marca do seu site e reconstrói cada slide, depois devolve um PowerPoint editável, um PDF ou um link.",
     "painPoints": [
@@ -487,7 +487,7 @@ export const REDESIGNS_PT: RedesignPage[] = [
     "slug": "proposal-deck-redesign",
     "navLabel": "Propostas e respostas a licitações",
     "metaTitle": "Redesenhe Proposta ou Resposta a Licitação com IA | PitchBoost",
-    "metaDescription": "Envie sua proposta, RFP ou resposta a licitação e receba de volta com layout profissional na sua marca, mantendo escopo, preços e compromissos exatos. Grátis para testar.",
+    "metaDescription": "Envie sua proposta, RFP ou resposta a licitação e receba de volta com layout profissional na sua marca, mantendo escopo, preços e compromissos exatos. Grátis até 10 slides.",
     "heroHeadline": "Propostas com aparência tão cuidada quanto a oferta",
     "heroSubhead": "Escopo, níveis de serviço, faixas de preço, planos de transição. O PitchBoost mantém cada compromisso palavra por palavra e reconstrói o deck para que a comissão de avaliação veja uma empresa organizada.",
     "painPoints": [
@@ -534,7 +534,7 @@ export const REDESIGNS_PT: RedesignPage[] = [
     "slug": "data-heavy-deck-redesign",
     "navLabel": "Decks de dados e pesquisas",
     "metaTitle": "Redesign de decks com dados e pesquisas com IA | PitchBoost",
-    "metaDescription": "Envie um deck de resultados de pesquisa, dashboard ou revisão de métricas e receba-o limpo e legível, com cada valor e porcentagem preservados. Grátis para testar.",
+    "metaDescription": "Envie um deck de resultados de pesquisa, dashboard ou revisão de métricas e receba-o limpo e legível, com cada valor e porcentagem preservados. Grátis até 10 slides.",
     "heroHeadline": "Decks de resultados de pesquisa e métricas, redesenhados sem perder um número",
     "heroSubhead": "Gráficos, tabelas e quarenta slides de porcentagens. PitchBoost lê os dados dos gráficos dentro do seu .pptx, mantém cada número exatamente e reconstrói os slides para que as descobertas sejam compreendidas de relance.",
     "painPoints": [
@@ -870,7 +870,7 @@ export const REDESIGNS_PT: RedesignPage[] = [
     "slug": "beautify-powerpoint",
     "navLabel": "Embelezar um PowerPoint",
     "metaTitle": "Embeleze Seu PowerPoint com IA: Mesmos Slides | PitchBoost",
-    "metaDescription": "Embeleze uma apresentação PowerPoint com IA. Envie o .pptx, mantenha o conteúdo de cada slide e receba de volta com layouts limpos, tipografia real e as cores da sua marca em minutos. Grátis para testar.",
+    "metaDescription": "Embeleze uma apresentação PowerPoint com IA. Envie o .pptx, mantenha o conteúdo de cada slide e receba de volta com layouts limpos, tipografia real e as cores da sua marca em minutos. Grátis até 10 slides.",
     "heroHeadline": "Embeleze seu PowerPoint sem reconstruí-lo",
     "heroSubhead": "A maioria das ferramentas de embelezamento de PPT troca seus slides por um modelo mais bonito e considera pronto. PitchBoost lê o que cada slide está tentando dizer e então organiza adequadamente na sua própria marca: espaçamento, hierarquia, tipografia, cor e imagens que se encaixam no conteúdo em vez de brigar com ele.",
     "painPoints": [
@@ -1023,7 +1023,7 @@ export const REDESIGNS_PT: RedesignPage[] = [
     "slug": "powerpoint-designer-alternative",
     "navLabel": "Alternativa ao PowerPoint Designer",
     "metaTitle": "PowerPoint Designer Não Funciona? Alternativa com IA | PitchBoost",
-    "metaDescription": "Por que o PowerPoint Designer não mostra ideias, como resolver e como redesenhar o deck inteiro na sua marca quando as sugestões slide a slide não bastam. Grátis.",
+    "metaDescription": "Por que o PowerPoint Designer não mostra ideias, como resolver e como redesenhar o deck inteiro na sua marca quando as sugestões slide a slide não bastam. Grátis até 10 slides.",
     "heroHeadline": "Quando o PowerPoint Designer fica sem ideias, redesenhe o deck inteiro",
     "heroSubhead": "O Designer sugere layouts um slide por vez, e só quando o slide se encaixa nas regras dele. O PitchBoost pega seu .pptx inteiro, aprende sua marca pelo seu site e reconstrói todos os slides de uma vez, depois entrega um PowerPoint editável e um link que mostra quem abriu.",
     "painPoints": [
@@ -1119,7 +1119,7 @@ export const REDESIGNS_PT: RedesignPage[] = [
     "slug": "google-slides-to-powerpoint",
     "navLabel": "Google Slides para PowerPoint",
     "metaTitle": "Google Slides para PowerPoint: Converta e Redesenhe | PitchBoost",
-    "metaDescription": "Baixe o deck do Google Slides como PowerPoint e receba-o redesenhado na sua marca, sem a formatação que quebra na conversão. .pptx editável em minutos. Grátis.",
+    "metaDescription": "Baixe o deck do Google Slides como PowerPoint e receba-o redesenhado na sua marca, sem a formatação que quebra na conversão. .pptx editável em minutos. Grátis até 10 slides.",
     "heroHeadline": "Do Google Slides para o PowerPoint, e melhor na chegada",
     "heroSubhead": "Seu time cria no Slides; o cliente, o conselho ou o evento quer PowerPoint. Baixe o .pptx, envie e o PitchBoost reconstrói cada slide na sua marca, para que o que chega pareça desenhado, e não convertido.",
     "painPoints": [
@@ -1167,7 +1167,7 @@ export const REDESIGNS_PT: RedesignPage[] = [
     "slug": "change-powerpoint-template",
     "navLabel": "Aplicar um novo template",
     "metaTitle": "Como Mudar o Template de um PowerPoint Existente | PitchBoost",
-    "metaDescription": "Aplicar à mão um template novo a um PowerPoint existente quebra os layouts slide a slide. O método manual e como levar o deck todo para sua marca em minutos. Grátis.",
+    "metaDescription": "Aplicar à mão um template novo a um PowerPoint existente quebra os layouts slide a slide. O método manual e como levar o deck todo para sua marca em minutos. Grátis até 10 slides.",
     "heroHeadline": "Leve um PowerPoint existente para um novo template, tudo de uma vez",
     "heroSubhead": "Trocar o tema é fácil. Fazer cada slide realmente se encaixar nele é a parte difícil. O PitchBoost lê seu deck, pega sua marca do seu site e reconstrói cada slide para que pareça feito para o novo visual, e não forçado a caber nele.",
     "painPoints": [

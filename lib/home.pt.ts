@@ -5,7 +5,7 @@ export const HOME_PT: HomeCopy = {
   meta: {
     title: "PitchBoost: redesenhe seu PowerPoint ou crie uma apresentação nova, com a sua marca",
     description:
-      "Envie o PowerPoint que você já tem e o PitchBoost refaz cada slide com a sua marca, ou comece com uma descrição e receba uma apresentação nova, escrita para o seu público. Compartilhe como link rastreável, PDF ou PowerPoint editável.",
+      "Envie o PowerPoint que você já tem e o PitchBoost refaz cada slide com a sua marca, ou comece com uma descrição e receba uma apresentação nova. Grátis até 10 slides, como link rastreável, PDF ou PowerPoint editável.",
     schemaDescription:
       "Criador de apresentações com IA que monta uma apresentação nova a partir de um prompt (uma aula, um relatório, uma palestra ou um pitch) ou redesenha com a sua marca um PowerPoint ou PDF que você já tem, em poucos minutos.",
   },
@@ -13,7 +13,7 @@ export const HOME_PT: HomeCopy = {
     h1: { lead: "Apresentações que prendem a atenção", mark: "de verdade", tail: "." },
     body: "O PitchBoost é um criador de apresentações com IA. Comece com uma frase ou com a apresentação que você já tem e receba slides com a sua marca, além dos posts, anúncios e site para combinar.",
     card: "E os posts, anúncios e site para combinar.",
-    fine: "Plano gratuito para sempre. Sem cartão de crédito.",
+    fine: "Plano gratuito para sempre, com download em PowerPoint. Sem cartão de crédito.",
     alt: {
       deck: "A capa de uma apresentação: Brightwell Solar, revisão de negócios do terceiro trimestre de 2026",
       site: "Um site da Brightwell Solar: energia solar para a sua casa, instalada em semanas",
@@ -229,7 +229,7 @@ export const HOME_PT: HomeCopy = {
     label: "O que você vai apresentar?",
     submit: "Criar minha apresentação",
     file: "Ou redesenhe o PowerPoint que você já tem",
-    fine: "Plano gratuito para sempre. Sem cartão de crédito.",
+    fine: "Plano gratuito para sempre, com download em PowerPoint. Sem cartão de crédito.",
     audienceAlt: "Uma plateia de pé, de braços para o alto, sob uma chuva de confete",
   },
 };

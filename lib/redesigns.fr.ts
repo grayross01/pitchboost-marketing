@@ -12,8 +12,8 @@ export const REDESIGNS_FR: RedesignPage[] = [
   {
     "slug": "powerpoint-redesign",
     "navLabel": "Refonte de PowerPoint",
-    "metaTitle": "Refonte PowerPoint par IA, dans votre charte | PitchBoost",
-    "metaDescription": "Importez votre PowerPoint et récupérez-le redessiné dans votre charte : même contenu, mise en page moderne, en quelques minutes. Gratuit, sans compétence en design.",
+    "metaTitle": "Refonte PowerPoint par IA, gratuite jusqu'à 10 diapositives | PitchBoost",
+    "metaDescription": "Importez votre PowerPoint et récupérez-le redessiné dans votre charte : même contenu, mise en page moderne, en quelques minutes. Gratuit jusqu'à 10 diapositives, téléchargement PowerPoint compris.",
     "heroHeadline": "Votre PowerPoint redessiné par l'IA en quelques minutes",
     "heroSubhead": "Gardez le contenu. Corrigez tout le reste. PitchBoost lit votre .pptx, apprend votre charte graphique à partir de votre site web et reconstruit chaque diapositive avec une mise en page, une typographie et des couleurs professionnelles, sous vos yeux.",
     "painPoints": [
@@ -148,8 +148,8 @@ export const REDESIGNS_FR: RedesignPage[] = [
         "a": "Oui. Chaque présentation s'ouvre dans un éditeur où vous pouvez changer le texte, remplacer des images ou demander à l'IA des révisions précises avant de la partager ou de l'exporter."
       },
       {
-        "q": "L'essai est-il vraiment gratuit ?",
-        "a": "L'offre gratuite inclut une génération de présentation par IA par mois, sans carte bancaire. De quoi refaire votre présentation et juger le résultat par vous-même."
+        "q": "Est-ce vraiment gratuit ?",
+        "a": "Oui, jusqu'à 10 diapositives. L'offre gratuite comprend une présentation par IA par mois, sans carte bancaire, et une présentation de 10 diapositives au plus se télécharge gratuitement en PowerPoint ou en PDF, avec un petit badge PitchBoost."
       }
     ],
     "ctaHeadline": "Oubliez la formation en design. Importez la présentation."
@@ -347,7 +347,7 @@ export const REDESIGNS_FR: RedesignPage[] = [
     "slug": "fix-ugly-powerpoint",
     "navLabel": "Corriger un PowerPoint moche",
     "metaTitle": "Corriger un PowerPoint moche grâce à l'IA | PitchBoost",
-    "metaDescription": "Importez la présentation qui vous fait honte et récupérez-la propre : typographie cohérente, mises en page alignées, vos couleurs, même contenu. Gratuit, en minutes.",
+    "metaDescription": "Importez la présentation qui vous fait honte et récupérez-la propre : typographie cohérente, mises en page alignées, vos couleurs, même contenu. Gratuit jusqu'à 10 diapositives.",
     "heroHeadline": "Des diapositives moches en entrée, des diapositives propres en sortie. Mêmes mots.",
     "heroSubhead": "Des polices dépareillées, six couleurs, du clip art, un mur de puces sur la diapositive 4. PitchBoost lit votre .pptx, garde chaque point que vous avez fait et reconstruit la présentation avec un seul système typographique, une seule palette (la vôtre) et des mises en page qui respirent.",
     "painPoints": [
@@ -394,7 +394,7 @@ export const REDESIGNS_FR: RedesignPage[] = [
     "slug": "google-slides-and-keynote-redesign",
     "navLabel": "Google Slides et Keynote",
     "metaTitle": "Refonte Google Slides ou Keynote par IA | PitchBoost",
-    "metaDescription": "Exportez votre présentation Google Slides ou Keynote en .pptx, importez-la et obtenez en quelques minutes une version redessinée dans votre charte. Essai gratuit.",
+    "metaDescription": "Exportez votre présentation Google Slides ou Keynote en .pptx, importez-la et obtenez en quelques minutes une version redessinée dans votre charte. Gratuit jusqu'à 10 diapositives.",
     "heroHeadline": "Pas seulement PowerPoint : Google Slides et Keynote aussi, redessinés",
     "heroSubhead": "Les deux outils exportent en .pptx en un clic. Importez ce fichier : PitchBoost garde votre histoire, apprend votre charte à partir de votre site web et reconstruit chaque diapositive, puis vous rend un PowerPoint modifiable, un PDF ou un lien.",
     "painPoints": [
@@ -441,7 +441,7 @@ export const REDESIGNS_FR: RedesignPage[] = [
     "slug": "training-deck-redesign",
     "navLabel": "Supports de formation et de cours",
     "metaTitle": "Refonte de supports de formation ou de cours par IA | PitchBoost",
-    "metaDescription": "Importez un support de formation, d'atelier ou de cours et récupérez-le cohérent, lisible et dans votre charte, leçons et chiffres intacts. Essai gratuit.",
+    "metaDescription": "Importez un support de formation, d'atelier ou de cours et récupérez-le cohérent, lisible et dans votre charte, leçons et chiffres intacts. Gratuit jusqu'à 10 diapositives.",
     "heroHeadline": "Des supports de formation aussi soignés que l'enseignement",
     "heroSubhead": "Un programme de douze semaines, un atelier d'intégration, un module de certification : PitchBoost garde l'ordre, les exercices et les chiffres, et reconstruit les diapositives pour qu'on les lise au lieu de plisser les yeux.",
     "painPoints": [
@@ -488,7 +488,7 @@ export const REDESIGNS_FR: RedesignPage[] = [
     "slug": "proposal-deck-redesign",
     "navLabel": "Propositions et réponses aux appels d'offres",
     "metaTitle": "Propositions et appels d'offres : refonte par IA | PitchBoost",
-    "metaDescription": "Importez votre proposition ou réponse à un appel d'offres et récupérez-la mise en page dans votre charte, périmètre, prix et engagements intacts. Essai gratuit.",
+    "metaDescription": "Importez votre proposition ou réponse à un appel d'offres et récupérez-la mise en page dans votre charte, périmètre, prix et engagements intacts. Gratuit jusqu'à 10 diapositives.",
     "heroHeadline": "Des propositions aussi soignées que l'offre",
     "heroSubhead": "Périmètre, niveaux de service, grilles tarifaires, plans de transition. PitchBoost conserve chaque engagement mot pour mot et reconstruit la présentation pour que le comité d'évaluation lise une entreprise qui maîtrise son sujet.",
     "painPoints": [
@@ -870,7 +870,7 @@ export const REDESIGNS_FR: RedesignPage[] = [
     "slug": "beautify-powerpoint",
     "navLabel": "Embellir un PowerPoint",
     "metaTitle": "Embellissez votre PowerPoint avec l'IA | PitchBoost",
-    "metaDescription": "Embellissez une présentation PowerPoint avec l'IA. Importez le .pptx, gardez le contenu et récupérez des mises en page soignées et vos couleurs en minutes. Gratuit.",
+    "metaDescription": "Embellissez une présentation PowerPoint avec l'IA. Importez le .pptx, gardez le contenu et récupérez des mises en page soignées et vos couleurs en minutes. Gratuit jusqu'à 10 diapositives.",
     "heroHeadline": "Embellissez votre PowerPoint sans le refaire vous-même",
     "heroSubhead": "La plupart des outils pour embellir un PowerPoint glissent vos diapositives dans un modèle plus joli et s'arrêtent là. PitchBoost lit ce que chaque diapositive cherche à dire, puis la met en page correctement dans votre propre charte : espacement, hiérarchie, typographie, couleurs et images adaptés au contenu au lieu de le contrarier.",
     "painPoints": [
@@ -1021,7 +1021,7 @@ export const REDESIGNS_FR: RedesignPage[] = [
     "slug": "powerpoint-designer-alternative",
     "navLabel": "Alternative à PowerPoint Designer",
     "metaTitle": "PowerPoint Designer ne marche pas ? Alternative IA | PitchBoost",
-    "metaDescription": "Pourquoi le Concepteur de PowerPoint (Designer) n'affiche aucune idée, comment le réparer, et comment refaire toute la présentation dans votre charte. Gratuit.",
+    "metaDescription": "Pourquoi le Concepteur de PowerPoint (Designer) n'affiche aucune idée, comment le réparer, et comment refaire toute la présentation dans votre charte. Gratuit jusqu'à 10 diapositives.",
     "heroHeadline": "Quand PowerPoint Designer est à court d'idées, refaites toute la présentation",
     "heroSubhead": "Designer (« Concepteur » dans PowerPoint en français) propose des mises en page une diapositive à la fois, et seulement quand une diapositive respecte ses règles. PitchBoost prend tout votre .pptx, apprend votre charte à partir de votre site web et reconstruit chaque diapositive en une seule passe, puis vous rend un PowerPoint modifiable et un lien qui vous montre qui l'a ouvert.",
     "painPoints": [
@@ -1069,7 +1069,7 @@ export const REDESIGNS_FR: RedesignPage[] = [
     "slug": "keynote-to-powerpoint",
     "navLabel": "Keynote vers PowerPoint",
     "metaTitle": "Keynote vers PowerPoint : conversion et refonte | PitchBoost",
-    "metaDescription": "Exportez votre Keynote en PowerPoint, puis corrigez les polices, espacements et mises en page cassés. PitchBoost en fait un .pptx propre dans votre charte. Gratuit.",
+    "metaDescription": "Exportez votre Keynote en PowerPoint, puis corrigez les polices, espacements et mises en page cassés. PitchBoost en fait un .pptx propre dans votre charte. Gratuit jusqu'à 10 diapositives.",
     "heroHeadline": "Keynote vers PowerPoint, sans diapositives cassées",
     "heroSubhead": "Keynote exporte en .pptx en un clic, mais en route les polices changent, le texte déborde et les mises en page dérivent. Importez l'export et PitchBoost reconstruit chaque diapositive en PowerPoint natif dans votre charte, pour un rendu juste sur chaque ordinateur de la salle.",
     "painPoints": [
@@ -1117,7 +1117,7 @@ export const REDESIGNS_FR: RedesignPage[] = [
     "slug": "google-slides-to-powerpoint",
     "navLabel": "Google Slides vers PowerPoint",
     "metaTitle": "Google Slides vers PowerPoint, conversion et refonte | PitchBoost",
-    "metaDescription": "Téléchargez votre Google Slides en PowerPoint et récupérez-le redessiné dans votre charte, la mise en forme cassée réparée. Un .pptx modifiable en minutes. Gratuit.",
+    "metaDescription": "Téléchargez votre Google Slides en PowerPoint et récupérez-le redessiné dans votre charte, la mise en forme cassée réparée. Un .pptx modifiable en minutes. Gratuit jusqu'à 10 diapositives.",
     "heroHeadline": "Google Slides vers PowerPoint, et en mieux à l'arrivée",
     "heroSubhead": "Votre équipe travaille dans Slides ; le client, le conseil d'administration ou l'événement veut du PowerPoint. Téléchargez le .pptx, importez-le, et PitchBoost reconstruit chaque diapositive dans votre charte, pour que le résultat ait l'air conçu plutôt que converti.",
     "painPoints": [

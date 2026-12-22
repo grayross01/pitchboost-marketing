@@ -295,7 +295,7 @@ export const REDESIGNS_AR_PART_2: RedesignPage[] = [
     "slug": "beautify-powerpoint",
     "navLabel": "تجميل عرض PowerPoint",
     "metaTitle": "تجميل عرض PowerPoint بالذكاء الاصطناعي | PitchBoost",
-    "metaDescription": "جمّل عرض PowerPoint بالذكاء الاصطناعي: ارفع ملف PPTX، واحتفظ بمحتوى كل شريحة، واستلمه في دقائق بتخطيطات نظيفة وخطوط متقنة وألوان علامتك التجارية. جرّبه مجانًا.",
+    "metaDescription": "جمّل عرض PowerPoint بالذكاء الاصطناعي: ارفع ملف PPTX، واحتفظ بمحتوى كل شريحة، واستلمه في دقائق بتخطيطات نظيفة وخطوط متقنة وألوان علامتك التجارية. مجانًا حتى 10 شرائح.",
     "heroHeadline": "جمّل عرض PowerPoint دون أن تعيد إنشاءه بنفسك",
     "heroSubhead": "معظم أدوات تجميل عروض PowerPoint تنقل شرائحك إلى قالب أجمل وتعتبر المهمة منتهية. أما PitchBoost فيقرأ ما تحاول كل شريحة قوله، ثم ينسّقها كما ينبغي بعلامتك التجارية: مسافات وتسلسل بصري وخطوط وألوان وصور تخدم المحتوى بدل أن تتعارض معه.",
     "painPoints": [
@@ -446,7 +446,7 @@ export const REDESIGNS_AR_PART_2: RedesignPage[] = [
     "slug": "powerpoint-designer-alternative",
     "navLabel": "بديل PowerPoint Designer",
     "metaTitle": "لا يعمل PowerPoint Designer؟ بديل بالذكاء الاصطناعي | PitchBoost",
-    "metaDescription": "لماذا لا يعرض PowerPoint Designer أفكار تصميم، وكيف تصلح ذلك، وكيف تعيد تصميم العرض دفعة واحدة بعلامتك التجارية حين لا تكفي اقتراحاته لكل شريحة. جرّبه مجانًا.",
+    "metaDescription": "لماذا لا يعرض PowerPoint Designer أفكار تصميم، وكيف تصلح ذلك، وكيف تعيد تصميم العرض دفعة واحدة بعلامتك التجارية حين لا تكفي اقتراحاته لكل شريحة. مجانًا حتى 10 شرائح.",
     "heroHeadline": "حين تنفد أفكار PowerPoint Designer، أعد تصميم العرض كله",
     "heroSubhead": "يقترح Designer التخطيطات لشريحة واحدة في كل مرة، وفقط حين تستوفي الشريحة قواعده. أما PitchBoost فيأخذ ملف PPTX كاملًا، ويتعرّف على علامتك التجارية من موقعك الإلكتروني، ويعيد إنشاء كل الشرائح دفعة واحدة، ثم يسلّمك ملف PowerPoint قابلًا للتعديل ورابطًا يُظهر لك من فتحه.",
     "painPoints": [
@@ -494,7 +494,7 @@ export const REDESIGNS_AR_PART_2: RedesignPage[] = [
     "slug": "keynote-to-powerpoint",
     "navLabel": "من Keynote إلى PowerPoint",
     "metaTitle": "تحويل Keynote إلى PowerPoint وإعادة تصميمه معًا | PitchBoost",
-    "metaDescription": "صدّر عرض Keynote إلى PowerPoint وأصلح ما يختل من خطوط ومسافات وتخطيطات: يعيد PitchBoost إنشاءه ملف PPTX نظيفًا قابلًا للتعديل بعلامتك التجارية. جرّبه مجانًا.",
+    "metaDescription": "صدّر عرض Keynote إلى PowerPoint وأصلح ما يختل من خطوط ومسافات وتخطيطات: يعيد PitchBoost إنشاءه ملف PPTX نظيفًا قابلًا للتعديل بعلامتك التجارية. مجانًا حتى 10 شرائح.",
     "heroHeadline": "من Keynote إلى PowerPoint، دون شرائح معطوبة",
     "heroSubhead": "يصدّر Keynote ملف PPTX بنقرة واحدة، لكن الخطوط تتبدّل والنصوص تفيض والتخطيطات تنزاح في الطريق. ارفع الملف المصدّر، وسيعيد PitchBoost إنشاء كل شريحة بصيغة PowerPoint أصلية بعلامتك التجارية، لتظهر سليمة على كل حاسوب محمول في القاعة.",
     "painPoints": [
@@ -542,7 +542,7 @@ export const REDESIGNS_AR_PART_2: RedesignPage[] = [
     "slug": "google-slides-to-powerpoint",
     "navLabel": "من Google Slides إلى PowerPoint",
     "metaTitle": "من Google Slides إلى PowerPoint: تحويل وإعادة تصميم | PitchBoost",
-    "metaDescription": "نزّل عرض Google Slides بصيغة PowerPoint واستلمه بتصميم جديد بعلامتك التجارية، مع إصلاح ما يختل من تنسيق بالتحويل. ملف PPTX قابل للتعديل في دقائق. جرّبه مجانًا.",
+    "metaDescription": "نزّل عرض Google Slides بصيغة PowerPoint واستلمه بتصميم جديد بعلامتك التجارية، مع إصلاح ما يختل من تنسيق بالتحويل. ملف PPTX قابل للتعديل في دقائق. مجانًا حتى 10 شرائح.",
     "heroHeadline": "من Google Slides إلى PowerPoint، ويصل في حال أفضل",
     "heroSubhead": "فريقك يعمل في Google Slides؛ والعميل أو مجلس الإدارة أو الفعالية يريد PowerPoint. نزّل ملف PPTX ثم ارفعه، وسيعيد PitchBoost إنشاء كل شريحة بعلامتك التجارية، فيصل العرض مصممًا لا محوّلًا.",
     "painPoints": [
@@ -590,7 +590,7 @@ export const REDESIGNS_AR_PART_2: RedesignPage[] = [
     "slug": "change-powerpoint-template",
     "navLabel": "تطبيق قالب جديد",
     "metaTitle": "كيفية تغيير قالب عرض PowerPoint موجود | PitchBoost",
-    "metaDescription": "تطبيق قالب جديد يدويًا على عرض PowerPoint قائم يُفسد تخطيطاته شريحة بشريحة. إليك الطريقة اليدوية وكيف تنقل العرض كله إلى علامتك التجارية في دقائق. جرّبه مجانًا.",
+    "metaDescription": "تطبيق قالب جديد يدويًا على عرض PowerPoint قائم يُفسد تخطيطاته شريحة بشريحة. إليك الطريقة اليدوية وكيف تنقل العرض كله إلى علامتك التجارية في دقائق. مجانًا حتى 10 شرائح.",
     "heroHeadline": "انقل عرض PowerPoint موجودًا إلى قالب جديد دفعة واحدة",
     "heroSubhead": "تغيير السمة سهل. أما جعل كل شريحة تناسبها فعلًا فهو الجزء الصعب. يقرأ PitchBoost عرضك، ويأخذ علامتك التجارية من موقعك الإلكتروني، ويعيد إنشاء كل شريحة لتبدو مصممة للمظهر الجديد، لا محشورة فيه.",
     "painPoints": [

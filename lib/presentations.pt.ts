@@ -278,7 +278,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       },
       {
         q: "Quanto custa uma apresentação de defesa?",
-        a: "Uma defesa costuma passar do plano gratuito, que faz uma apresentação com IA por mês com até 10 slides e um pequeno selo. O caminho mais simples é pagar $9 uma única vez: essa apresentação com até 25 slides, sem selo e com todos os downloads (PDF, PowerPoint e Google Slides). Starter ($7 por mês) e Pro ($29 por mês) também incluem downloads.",
+        a: "Uma defesa costuma passar do plano gratuito, que faz uma apresentação com IA por mês com até 10 slides e um pequeno selo. O caminho mais simples é pagar $9 uma única vez: essa apresentação com até 25 slides, sem selo e com todos os downloads (PDF, PowerPoint e Google Slides). Starter ($7 por mês) e Pro ($29 por mês) também cobrem apresentações mais longas, com os downloads.",
       },
       {
         q: "O ChatGPT não faz isso?",
@@ -287,7 +287,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
     ],
     relatedRedesigns: ["data-heavy-deck-redesign", "make-powerpoint-look-professional", "beautify-powerpoint"],
     ctaHeadline: "Anos de pesquisa. Poucos minutos de slides.",
-    updated: "2026-10-22",
+    updated: "2026-12-22",
   },
 
   {

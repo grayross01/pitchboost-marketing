@@ -68,7 +68,7 @@ export interface RedesignToolCopy {
 
 const en: RedesignToolCopy = {
   metaTitle: "Free PowerPoint Redesign, No Sign-Up | PitchBoost",
-  metaDescription: "Drop a .pptx and get the whole deck back redesigned, up to 10 slides, in your own words, pictures and colors. Free, with no account, in about two minutes.",
+  metaDescription: "Drop a .pptx and get the whole deck back redesigned, up to 10 slides, in your own words, pictures and colors. Free, with no account; a free account downloads the PowerPoint.",
   ogTitle: "Redesign your PowerPoint for free",
   navLabel: "Free PowerPoint redesign",
   eyebrow: "Free tool, no account",
@@ -146,7 +146,7 @@ const en: RedesignToolCopy = {
 
 const es: RedesignToolCopy = {
   metaTitle: "Rediseña tu PowerPoint gratis, sin registro | PitchBoost",
-  metaDescription: "Sube un .pptx y recibe la presentación entera rediseñada, hasta 10 diapositivas, con tus palabras, tus imágenes y tus colores. Gratis, sin cuenta, en unos dos minutos.",
+  metaDescription: "Sube un .pptx y recibe la presentación entera rediseñada, hasta 10 diapositivas, con tus palabras, tus imágenes y tus colores. Gratis y sin cuenta; con una cuenta gratis descargas el PowerPoint.",
   ogTitle: "Rediseña tu PowerPoint gratis",
   navLabel: "Rediseño de PowerPoint gratis",
   eyebrow: "Herramienta gratis, sin cuenta",
@@ -224,7 +224,7 @@ const es: RedesignToolCopy = {
 
 const pt: RedesignToolCopy = {
   metaTitle: "Refaça o design do seu PowerPoint grátis, sem cadastro | PitchBoost",
-  metaDescription: "Envie um .pptx e receba a apresentação inteira com um novo design, até 10 slides, com suas palavras, suas imagens e suas cores. Grátis, sem conta, em uns dois minutos.",
+  metaDescription: "Envie um .pptx e receba a apresentação inteira com um novo design, até 10 slides, com suas palavras, suas imagens e suas cores. Grátis e sem conta; com uma conta grátis você baixa o PowerPoint.",
   ogTitle: "Refaça o design do seu PowerPoint grátis",
   navLabel: "Redesign de PowerPoint grátis",
   eyebrow: "Ferramenta grátis, sem conta",
@@ -302,7 +302,7 @@ const pt: RedesignToolCopy = {
 
 const fr: RedesignToolCopy = {
   metaTitle: "Refaire un PowerPoint gratuitement, sans compte | PitchBoost",
-  metaDescription: "Déposez un .pptx et récupérez toute la présentation redessinée, jusqu'à 10 diapositives, avec vos mots, vos images et vos couleurs. Gratuit, sans compte, en deux minutes environ.",
+  metaDescription: "Déposez un .pptx et récupérez toute la présentation redessinée, jusqu'à 10 diapositives, avec vos mots, vos images et vos couleurs. Gratuit et sans compte ; avec un compte gratuit, vous téléchargez le PowerPoint.",
   ogTitle: "Refaites votre PowerPoint gratuitement",
   navLabel: "Refonte de PowerPoint gratuite",
   eyebrow: "Outil gratuit, sans compte",
@@ -380,7 +380,7 @@ const fr: RedesignToolCopy = {
 
 const ar: RedesignToolCopy = {
   metaTitle: "أعد تصميم ملف PowerPoint مجانًا ودون تسجيل | PitchBoost",
-  metaDescription: "أفلت ملف ‎.pptx واستلم العرض كاملًا بتصميم جديد، حتى 10 شرائح، بكلماتك وصورك وألوانك. مجانًا ودون حساب، خلال دقيقتين تقريبًا.",
+  metaDescription: "أفلت ملف ‎.pptx واستلم العرض كاملًا بتصميم جديد، حتى 10 شرائح، بكلماتك وصورك وألوانك. مجانًا ودون حساب، ومع حساب مجاني تنزّل ملف PowerPoint.",
   ogTitle: "أعد تصميم ملف PowerPoint مجانًا",
   navLabel: "إعادة تصميم PowerPoint مجانًا",
   eyebrow: "أداة مجانية دون حساب",
@@ -458,7 +458,7 @@ const ar: RedesignToolCopy = {
 
 const de: RedesignToolCopy = {
   metaTitle: "PowerPoint kostenlos neu gestalten, ohne Anmeldung | PitchBoost",
-  metaDescription: "Leg eine .pptx ab und bekomm die ganze Präsentation neu gestaltet zurück, bis zu 10 Folien, mit deinen Worten, Bildern und Farben. Kostenlos, ohne Konto, in rund zwei Minuten.",
+  metaDescription: "Leg eine .pptx ab und bekomm die ganze Präsentation neu gestaltet zurück, bis zu 10 Folien, mit deinen Worten, Bildern und Farben. Kostenlos und ohne Konto; mit einem kostenlosen Konto lädst du die PowerPoint herunter.",
   ogTitle: "Gestalte deine PowerPoint kostenlos neu",
   navLabel: "PowerPoint kostenlos neu gestalten",
   eyebrow: "Kostenloses Tool, ohne Konto",

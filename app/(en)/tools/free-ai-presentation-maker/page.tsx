@@ -9,7 +9,7 @@ const inSentence = (label: string) => (/^(AI|PDF)\b/.test(label) ? label : label
 
 const TITLE = "Free AI Presentation Maker, No Sign-Up | PitchBoost";
 const DESCRIPTION =
-  "Type what your presentation is about and get a designed deck in about two minutes, free and with no account. Lessons, reports, talks and pitches, any language.";
+  "Type what your presentation is about and get a designed deck in about two minutes, free and with no account. Keep it in a free account to download the PowerPoint. Any language.";
 const URL = "https://pitchboost.ai/tools/free-ai-presentation-maker";
 
 export const metadata: Metadata = {

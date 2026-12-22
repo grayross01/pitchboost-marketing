@@ -188,8 +188,8 @@ export const CHANGELOG: ChangelogEntry[] = [
   },
   {
     date: "2026-10-20",
-    title: "Free links, paid downloads, and Starter at $7",
-    body: "Every deck's link stays free to share and present. The PowerPoint, PDF and Google Slides files come with Starter (now $7 a month, decks up to 25 slides), Pro or Business, or $9 once for a single deck up to 25 slides. Accounts created before Oct 20 keep their downloads.",
+    title: "Starter at $7, and free links",
+    body: "Starter is now $7 a month, for decks up to 25 slides, and every deck's link stays free to share and present. From this date the PowerPoint, PDF and Google Slides files came with a plan or $9 once for a single deck. That changed on December 20, 2026: a deck of up to 10 slides now downloads free on every plan. Accounts created before Oct 20 keep all their downloads.",
     area: "Billing",
   },
   {

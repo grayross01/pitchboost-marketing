@@ -278,7 +278,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       },
       {
         q: "¿Cuánto cuesta una presentación de defensa?",
-        a: "Una defensa suele superar el plan gratuito, que crea una presentación con IA al mes de hasta 10 diapositivas, con una pequeña insignia. Lo más simple es pagar $9 una sola vez: esa presentación de hasta 25 diapositivas, sin insignia y con todas las descargas (PDF, PowerPoint y Google Slides). Starter ($7 al mes) y Pro ($29 al mes) también incluyen descargas.",
+        a: "Una defensa suele superar el plan gratuito, que crea una presentación con IA al mes de hasta 10 diapositivas, con una pequeña insignia. Lo más simple es pagar $9 una sola vez: esa presentación de hasta 25 diapositivas, sin insignia y con todas las descargas (PDF, PowerPoint y Google Slides). Starter ($7 al mes) y Pro ($29 al mes) también cubren presentaciones más largas, con sus descargas.",
       },
       {
         q: "¿No puede hacer esto ChatGPT?",
@@ -287,7 +287,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
     ],
     relatedRedesigns: ["data-heavy-deck-redesign", "make-powerpoint-look-professional", "beautify-powerpoint"],
     ctaHeadline: "Años de investigación. Unos minutos de diapositivas.",
-    updated: "2026-10-22",
+    updated: "2026-12-22",
   },
 
   {

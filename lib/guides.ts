@@ -29,6 +29,8 @@ const GUIDES_BY_REDESIGN: Record<string, string[]> = {
 };
 
 const GUIDES_BY_ANSWER: Record<string, string[]> = {
+  "is-pitchboost-free": ["how-to-redesign-an-existing-powerpoint-with-ai", "can-chatgpt-make-slides", "class-presentation"],
+  "free-ai-presentation-maker-with-powerpoint-download": ["best-ai-presentation-makers", "best-ai-tools-to-redesign-an-existing-powerpoint", "can-chatgpt-make-slides"],
   "can-ai-redesign-an-existing-powerpoint": ["can-chatgpt-make-slides", "how-to-redesign-an-existing-powerpoint-with-ai", "class-presentation"],
   "can-claude-make-a-powerpoint": ["can-chatgpt-make-slides", "powerpoint-from-claude-code-mcp"],
   "can-copilot-redesign-a-powerpoint": ["word-document-to-powerpoint", "can-chatgpt-make-slides"],

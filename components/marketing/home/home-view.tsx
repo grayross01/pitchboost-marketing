@@ -14,6 +14,7 @@ import Finale from "./finale";
 import { HOME_COPY, homeLanguages } from "@/lib/home-i18n";
 import { LOCALE_PREFIX, OG_LOCALE, type Locale } from "@/lib/redesign-i18n";
 import { localeDir, sharedCard } from "@/lib/locale-dir";
+import { FREE_OFFER } from "@/lib/free-offer";
 
 const BASE = "https://pitchboost.ai";
 
@@ -90,7 +91,9 @@ export default function HomeView({ locale }: { locale: Locale }) {
       "@type": "AggregateOffer",
       priceCurrency: "USD",
       lowPrice: "0",
+      highPrice: "79",
       offerCount: "4",
+      offers: [FREE_OFFER],
     },
     publisher: { "@type": "Organization", name: "PitchBoost", url: BASE },
   };

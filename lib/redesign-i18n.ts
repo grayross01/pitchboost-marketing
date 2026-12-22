@@ -219,7 +219,7 @@ export interface RedesignHubCopy {
 export const HUB_EN: RedesignHubCopy = {
   metaTitle: "PowerPoint Deck Redesign in Your Brand | PitchBoost",
   metaDescription:
-    "Redesign any presentation with AI: upload the .pptx, keep the content, get back professional design in your brand in minutes. PowerPoint redesigns, pitch deck makeovers, rebrands, and sales deck refreshes.",
+    "Redesign any presentation with AI: upload the .pptx, keep the content, get back professional design in your brand in minutes, free up to 10 slides. PowerPoint redesigns, pitch deck makeovers, rebrands, and sales deck refreshes.",
   h1: "Bring us the deck you have. Leave with the deck you meant.",
   subhead:
     "PitchBoost reads your PowerPoint, keeps the story, and rebuilds the design in your brand, pulled straight from your website. A few minutes, not a few weeks.",

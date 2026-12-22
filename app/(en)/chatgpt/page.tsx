@@ -11,7 +11,7 @@ const URL = "https://pitchboost.ai/chatgpt";
 
 const TITLE = "PitchBoost and ChatGPT: ChatGPT Writes It, PitchBoost Designs It";
 const DESCRIPTION =
-  "How PitchBoost works with ChatGPT. Add the plugin and redesign a PowerPoint without leaving the chat, or bring the outline or .pptx ChatGPT made to PitchBoost and get a designed deck with your numbers kept. Free ChatGPT accounts included.";
+  "How PitchBoost works with ChatGPT. Add the plugin and redesign a PowerPoint without leaving the chat, or bring the outline or .pptx ChatGPT made to PitchBoost and get a designed deck with your numbers kept. Free up to 10 slides, free ChatGPT accounts included.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/chatgpt" },
@@ -114,7 +114,7 @@ const FAQS = [
   },
   {
     q: "Does it work on a free ChatGPT account?",
-    a: "Yes. The plugin works on free ChatGPT accounts as well as paid plans, and a free PitchBoost account includes one deck a month of up to 10 slides.",
+    a: "Yes. The plugin works on free ChatGPT accounts as well as paid plans, and a free PitchBoost account includes one deck a month of up to 10 slides, PowerPoint and PDF downloads included.",
   },
   {
     q: "How is this different from asking ChatGPT to make a PowerPoint?",

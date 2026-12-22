@@ -15,8 +15,8 @@ export const REDESIGNS_DE: RedesignPage[] = [
   {
     "slug": "powerpoint-redesign",
     "navLabel": "PowerPoint neu gestalten",
-    "metaTitle": "PowerPoint neu gestalten: KI überarbeitet deine Folien | PitchBoost",
-    "metaDescription": "Lade deine PowerPoint hoch und bekomm sie in Minuten neu gestaltet zurück: gleicher Inhalt, modernes Layout, im Design deiner Marke. Kostenlos testen.",
+    "metaTitle": "PowerPoint neu gestalten mit KI, kostenlos bis 10 Folien | PitchBoost",
+    "metaDescription": "Lade deine PowerPoint hoch und bekomm sie in Minuten neu gestaltet zurück: gleicher Inhalt, modernes Layout, im Design deiner Marke. Kostenlos bis 10 Folien, PowerPoint-Download inklusive.",
     "heroHeadline": "Deine PowerPoint, in Minuten von KI neu gestaltet",
     "heroSubhead": "Behalte den Inhalt. Bring den Rest in Ordnung. PitchBoost liest deine .pptx, lernt deine Marke anhand deiner Website kennen und baut jede Folie mit Layout, Typografie und Farben wie vom Profi neu auf, während du zusiehst.",
     "painPoints": [
@@ -68,7 +68,7 @@ export const REDESIGNS_DE: RedesignPage[] = [
     "slug": "pitch-deck-makeover",
     "navLabel": "Pitch-Deck-Makeover",
     "metaTitle": "Pitch-Deck-Makeover: KI-Redesign für Start-ups | PitchBoost",
-    "metaDescription": "Gib deinem Pitch-Deck mit KI ein Makeover: hochladen, Story behalten, investorentaugliches Design im Stil deiner Marke. In Minuten, kostenlos testen.",
+    "metaDescription": "Gib deinem Pitch-Deck mit KI ein Makeover: hochladen, Story behalten, investorentaugliches Design im Stil deiner Marke. In Minuten, kostenlos bis 10 Folien.",
     "heroHeadline": "Ein Pitch-Deck-Makeover, das deine Story in Ruhe lässt und das Design in Ordnung bringt",
     "heroSubhead": "Investoren entscheiden schnell, und ein Pitch-Deck aus dem Bastelkeller lässt auf eine Firma aus dem Bastelkeller schließen. Lade hoch, was du hast: PitchBoost baut daraus etwas, das du gern weitergeleitet siehst.",
     "painPoints": [
@@ -153,8 +153,8 @@ export const REDESIGNS_DE: RedesignPage[] = [
         "a": "Ja. Jede Präsentation öffnet sich in einem Editor, in dem du Texte ändern, Bilder austauschen oder die KI um gezielte Überarbeitungen bitten kannst, bevor du sie teilst oder exportierst."
       },
       {
-        "q": "Kann ich das wirklich kostenlos testen?",
-        "a": "Der Free-Tarif enthält jeden Monat 150 Credits, genug für eine Präsentation mit bis zu 10 Folien, und du brauchst keine Kreditkarte. Das reicht, um deine Präsentation neu gestalten zu lassen und das Ergebnis selbst zu beurteilen."
+        "q": "Ist das wirklich kostenlos?",
+        "a": "Ja, bis 10 Folien. Der Free-Tarif enthält jeden Monat 150 Credits, genug für eine Präsentation mit bis zu 10 Folien, und du brauchst keine Kreditkarte. Eine Präsentation mit bis zu 10 Folien lädst du kostenlos als PowerPoint oder PDF herunter, mit einem kleinen PitchBoost-Badge."
       }
     ],
     "ctaHeadline": "Spar dir den Designkurs. Lade die Präsentation hoch."
@@ -357,7 +357,7 @@ export const REDESIGNS_DE: RedesignPage[] = [
     "slug": "fix-ugly-powerpoint",
     "navLabel": "Hässliche PowerPoint retten",
     "metaTitle": "Hässliche PowerPoint retten: KI räumt die Folien auf | PitchBoost",
-    "metaDescription": "Peinliche Präsentation? Hochladen und aufgeräumt zurückbekommen: einheitliche Schrift, saubere Layouts, deine Markenfarben, gleicher Inhalt. Kostenlos testen.",
+    "metaDescription": "Peinliche Präsentation? Hochladen und aufgeräumt zurückbekommen: einheitliche Schrift, saubere Layouts, deine Markenfarben, gleicher Inhalt. Kostenlos bis 10 Folien.",
     "heroHeadline": "Hässliche Folien rein, saubere Folien raus. Derselbe Text.",
     "heroSubhead": "Wild gemischte Schriften, sechs Farben, Clipart, eine Wand aus Stichpunkten auf Folie 4. PitchBoost liest deine .pptx, behält jedes deiner Argumente und baut die Präsentation neu auf: mit einem Schriftsystem, einer Farbpalette (deiner) und Layouts mit Luft zum Atmen.",
     "painPoints": [
@@ -405,7 +405,7 @@ export const REDESIGNS_DE: RedesignPage[] = [
     "slug": "google-slides-and-keynote-redesign",
     "navLabel": "Google Slides und Keynote",
     "metaTitle": "Google Slides oder Keynote mit KI neu gestalten | PitchBoost",
-    "metaDescription": "Google Slides oder Keynote? Als .pptx exportieren, hochladen und in Minuten professionell neu gestaltet zurückbekommen, im Design deiner Marke. Kostenlos testen.",
+    "metaDescription": "Google Slides oder Keynote? Als .pptx exportieren, hochladen und in Minuten professionell neu gestaltet zurückbekommen, im Design deiner Marke. Kostenlos bis 10 Folien.",
     "heroHeadline": "Nicht nur PowerPoint: Google Slides und Keynote, neu gestaltet",
     "heroSubhead": "Beide Programme exportieren mit einem Klick als .pptx. Lade diese Datei hoch: PitchBoost behält deine Story, lernt deine Marke anhand deiner Website kennen und baut jede Folie neu auf. Zurück bekommst du eine bearbeitbare PowerPoint-Datei, ein PDF oder einen Link.",
     "painPoints": [
@@ -453,7 +453,7 @@ export const REDESIGNS_DE: RedesignPage[] = [
     "slug": "training-deck-redesign",
     "navLabel": "Schulungs- und Kursfolien",
     "metaTitle": "Schulungs- und Kursfolien mit KI neu gestalten | PitchBoost",
-    "metaDescription": "Schulung, Workshop oder Kursmodul hochladen und einheitlich, lesbar und markenkonform zurückbekommen, Lektionen und Zahlen übernommen. Kostenlos testen.",
+    "metaDescription": "Schulung, Workshop oder Kursmodul hochladen und einheitlich, lesbar und markenkonform zurückbekommen, Lektionen und Zahlen übernommen. Kostenlos bis 10 Folien.",
     "heroHeadline": "Schulungsfolien, die mit deiner Schulung mithalten",
     "heroSubhead": "Ein zwölfwöchiges Programm, ein Onboarding-Workshop, ein Zertifizierungsmodul: PitchBoost übernimmt die Reihenfolge, die Übungen und die Zahlen und baut die Folien so neu auf, dass man sie liest, statt die Augen zusammenzukneifen.",
     "painPoints": [
@@ -884,7 +884,7 @@ export const REDESIGNS_DE: RedesignPage[] = [
     "slug": "beautify-powerpoint",
     "navLabel": "PowerPoint verschönern",
     "metaTitle": "PowerPoint mit KI verschönern, ohne neu anzufangen | PitchBoost",
-    "metaDescription": "PowerPoint mit KI verschönern: .pptx hochladen, Inhalt behalten, in Minuten mit klaren Layouts, echter Typografie und deinen Markenfarben zurück. Kostenlos testen.",
+    "metaDescription": "PowerPoint mit KI verschönern: .pptx hochladen, Inhalt behalten, in Minuten mit klaren Layouts, echter Typografie und deinen Markenfarben zurück. Kostenlos bis 10 Folien.",
     "heroHeadline": "PowerPoint verschönern, ohne von vorn anzufangen",
     "heroSubhead": "Die meisten Tools zum PowerPoint-Verschönern stecken deine Folien in eine hübschere Vorlage und erklären die Sache damit für erledigt. PitchBoost liest, was jede Folie sagen will, und setzt es dann sauber im Design deiner Marke um: Abstände, Hierarchie, Schrift, Farbe und Bilder, die zum Inhalt passen, statt gegen ihn zu arbeiten.",
     "painPoints": [
@@ -1035,7 +1035,7 @@ export const REDESIGNS_DE: RedesignPage[] = [
     "slug": "powerpoint-designer-alternative",
     "navLabel": "PowerPoint-Designer-Alternative",
     "metaTitle": "PowerPoint-Designer funktioniert nicht? KI-Alternative | PitchBoost",
-    "metaDescription": "Warum PowerPoint-Designer keine Designideen zeigt, was dagegen hilft und wie du die ganze Präsentation auf einmal in deiner Marke neu gestaltest. Kostenlos testen.",
+    "metaDescription": "Warum PowerPoint-Designer keine Designideen zeigt, was dagegen hilft und wie du die ganze Präsentation auf einmal in deiner Marke neu gestaltest. Kostenlos bis 10 Folien.",
     "heroHeadline": "Dem PowerPoint-Designer gehen die Ideen aus? Dann gestalte gleich die ganze Präsentation neu.",
     "heroSubhead": "Designer schlägt Layouts Folie für Folie vor, und nur, wenn eine Folie seinen Regeln entspricht. PitchBoost nimmt deine komplette .pptx, lernt deine Marke von deiner Website und baut jede Folie in einem Durchgang neu auf. Dann bekommst du eine bearbeitbare PowerPoint-Datei und einen Link, der dir zeigt, wer die Präsentation geöffnet hat.",
     "painPoints": [

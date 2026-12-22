@@ -9,13 +9,13 @@
  * change daily but does not gets discounted.
  */
 export const STATIC_PAGE_DATES: Record<string, string> = {
-  "": "2026-11-23",
+  "": "2026-12-22",
   "/ai-presentation-maker": "2026-10-23",
   "/industries": "2026-09-28",
   "/students": "2026-10-22",
-  "/chatgpt": "2026-11-17",
+  "/chatgpt": "2026-12-22",
   "/compare": "2026-10-22",
-  "/pricing": "2026-11-25",
+  "/pricing": "2026-12-22",
   "/use-cases": "2026-09-12",
   "/real-estate": "2026-09-08",
   "/best-listing-presentation-software": "2026-07-11",
@@ -35,13 +35,13 @@ export const STATIC_PAGE_DATES: Record<string, string> = {
   "/changelog": "2026-12-22",
   "/ideas": "2026-10-29",
   "/features": "2026-12-22",
-  "/answers": "2026-11-05",
-  "/redesign": "2026-09-08",
+  "/answers": "2026-12-22",
+  "/redesign": "2026-12-22",
 };
 
 export const FEATURE_PAGE_DATES: Record<string, string> = {
   "ai-deck-builder": "2026-10-22",
-  "api-and-mcp": "2026-09-12",
+  "api-and-mcp": "2026-12-22",
   "brand-and-images": "2026-09-12",
   "bulk-rebuild": "2026-09-12",
   "output-types": "2026-12-22",
@@ -56,8 +56,8 @@ export const FEATURE_PAGE_DATES: Record<string, string> = {
 
 export const INDUSTRIES_UPDATED = "2026-11-05";
 export const COMPETITORS_UPDATED = "2026-11-05";
-export const REDESIGNS_UPDATED = "2026-11-05";
-export const HELP_UPDATED = "2026-12-21";
+export const REDESIGNS_UPDATED = "2026-12-22";
+export const HELP_UPDATED = "2026-12-22";
 export const CITIES_UPDATED = "2026-07-10";
 export const NET_SHEET_UPDATED = "2026-07-16";
 

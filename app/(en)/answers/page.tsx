@@ -5,7 +5,7 @@ import { siteTitle } from "@/lib/site-title";
 
 export const metadata: Metadata = {
   title: siteTitle("Straight Answers About Pitch Decks and Redesigns"),
-  description: "Short, numbered answers to the questions people ask about pitch deck cost, length, timing and design, each with the number in the first sentence.",
+  description: "Short, numbered answers to the questions people ask about free plans, pitch deck cost, length, timing and design, each with the number in the first sentence.",
   alternates: { canonical: "/answers" },
 };
 

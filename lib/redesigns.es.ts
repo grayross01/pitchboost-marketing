@@ -11,8 +11,8 @@ export const REDESIGNS_ES: RedesignPage[] = [
   {
     "slug": "powerpoint-redesign",
     "navLabel": "Rediseño de PowerPoint",
-    "metaTitle": "Rediseño de PowerPoint con IA para tu presentación | PitchBoost",
-    "metaDescription": "Sube tu PowerPoint y recíbelo rediseñado profesionalmente con tu marca. Mismo contenido, diseño moderno, en minutos. Pruébalo gratis, sin conocimientos de diseño.",
+    "metaTitle": "Rediseño de PowerPoint con IA, gratis hasta 10 diapositivas | PitchBoost",
+    "metaDescription": "Sube tu PowerPoint y recíbelo rediseñado profesionalmente con tu marca. Mismo contenido, diseño moderno, en minutos. Gratis hasta 10 diapositivas, con descarga en PowerPoint.",
     "heroHeadline": "Tu PowerPoint, rediseñado por IA en minutos",
     "heroSubhead": "Conserva el contenido. Arregla todo lo demás. PitchBoost lee tu .pptx, aprende tu marca desde tu sitio web y reconstruye cada diapositiva con diseño, tipografía y color profesionales mientras observas.",
     "painPoints": [
@@ -147,8 +147,8 @@ export const REDESIGNS_ES: RedesignPage[] = [
         "a": "Sí. Cada presentación se abre en un editor donde puedes cambiar textos, intercambiar imágenes o pedirle a la IA revisiones específicas antes de compartir o exportar."
       },
       {
-        "q": "¿De verdad es gratis probarlo?",
-        "a": "El plan gratuito incluye una generación de presentación con IA al mes sin tarjeta de crédito. Suficiente para rediseñar tu presentación y juzgar el resultado tú mismo."
+        "q": "¿De verdad es gratis?",
+        "a": "Sí, hasta 10 diapositivas. El plan gratuito incluye una presentación con IA al mes, sin tarjeta de crédito, y una presentación de hasta 10 diapositivas se descarga gratis como PowerPoint o PDF, con una pequeña insignia de PitchBoost."
       }
     ],
     "ctaHeadline": "Olvida el curso de diseño. Sube la presentación."
@@ -346,7 +346,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
     "slug": "fix-ugly-powerpoint",
     "navLabel": "Arreglar un PowerPoint feo",
     "metaTitle": "Arregla un PowerPoint feo: limpieza con IA | PitchBoost",
-    "metaDescription": "Sube el archivo que te avergüenza y recíbelo limpio: tipografía consistente, diseños alineados, tus colores de marca, el mismo contenido. Gratis para probar.",
+    "metaDescription": "Sube el archivo que te avergüenza y recíbelo limpio: tipografía consistente, diseños alineados, tus colores de marca, el mismo contenido. Gratis hasta 10 diapositivas.",
     "heroHeadline": "Diapositivas feas entran, diapositivas limpias salen. Las mismas palabras.",
     "heroSubhead": "Fuentes que no coinciden, seis colores, clip art, una pared de viñetas en la diapositiva 4. PitchBoost lee tu .pptx, conserva cada punto que hiciste y reconstruye el archivo con un sistema tipográfico, una paleta (la tuya) y diseños que respiran.",
     "painPoints": [
@@ -393,7 +393,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
     "slug": "google-slides-and-keynote-redesign",
     "navLabel": "Google Slides y Keynote",
     "metaTitle": "Rediseña tus Google Slides o Keynote con IA | PitchBoost",
-    "metaDescription": "Exporta tu presentación de Google Slides o Keynote a .pptx, súbela y obtén una versión rediseñada profesionalmente con tu marca en minutos. Prueba gratis.",
+    "metaDescription": "Exporta tu presentación de Google Slides o Keynote a .pptx, súbela y obtén una versión rediseñada profesionalmente con tu marca en minutos. Gratis hasta 10 diapositivas.",
     "heroHeadline": "No solo PowerPoint: Google Slides y Keynote, rediseñados",
     "heroSubhead": "Ambas herramientas exportan a .pptx en un clic. Sube ese archivo y PitchBoost mantiene tu historia, aprende tu marca desde tu sitio web y reconstruye cada diapositiva. Luego te devuelve un PowerPoint editable, un PDF o un enlace.",
     "painPoints": [
@@ -440,7 +440,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
     "slug": "training-deck-redesign",
     "navLabel": "Decks de formación y cursos",
     "metaTitle": "Rediseña un Deck de Formación o Curso con IA | PitchBoost",
-    "metaDescription": "Sube un deck de formación, taller o módulo de curso y recíbelo coherente, legible y alineado con tu marca, con cada lección y número intactos. Prueba gratis.",
+    "metaDescription": "Sube un deck de formación, taller o módulo de curso y recíbelo coherente, legible y alineado con tu marca, con cada lección y número intactos. Gratis hasta 10 diapositivas.",
     "heroHeadline": "Decks de formación que lucen tan bien como la enseñanza",
     "heroSubhead": "Un programa de doce semanas, un taller de onboarding, un módulo de certificación: PitchBoost mantiene la secuencia, los ejercicios y los números, y reconstruye las diapositivas para que la gente las lea en lugar de entrecerrar los ojos.",
     "painPoints": [
@@ -487,7 +487,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
     "slug": "proposal-deck-redesign",
     "navLabel": "Propuestas y respuestas a licitaciones",
     "metaTitle": "Rediseña Propuestas o Respuestas a Licitación con IA | PitchBoost",
-    "metaDescription": "Sube tu propuesta, RFP o respuesta a licitación y recíbela con diseño profesional en tu marca, con alcance, precios y compromisos exactos. Prueba gratis.",
+    "metaDescription": "Sube tu propuesta, RFP o respuesta a licitación y recíbela con diseño profesional en tu marca, con alcance, precios y compromisos exactos. Gratis hasta 10 diapositivas.",
     "heroHeadline": "Propuestas que lucen tan cuidadas como la oferta",
     "heroSubhead": "Alcance, niveles de servicio, tablas de precios, planes de transición. PitchBoost conserva cada compromiso palabra por palabra y reconstruye el deck para que el comité evaluador lea una empresa que tiene todo bajo control.",
     "painPoints": [
@@ -534,7 +534,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
     "slug": "data-heavy-deck-redesign",
     "navLabel": "Presentaciones de datos y encuestas",
     "metaTitle": "Rediseño de presentaciones con datos y encuestas | PitchBoost",
-    "metaDescription": "Sube una presentación de resultados de encuesta, resumen de métricas o dashboard y recíbela limpia y legible, con cada valor y porcentaje preservado. Prueba gratis.",
+    "metaDescription": "Sube una presentación de resultados de encuesta, resumen de métricas o dashboard y recíbela limpia y legible, con cada valor y porcentaje preservado. Gratis hasta 10 diapositivas.",
     "heroHeadline": "Presentaciones de resultados de encuestas y métricas, rediseñadas sin perder un número",
     "heroSubhead": "Gráficos, tablas y cuarenta diapositivas de porcentajes. PitchBoost lee los datos de los gráficos dentro de tu .pptx, mantiene cada cifra exacta y reconstruye las diapositivas para que los hallazgos se capten de un vistazo.",
     "painPoints": [
@@ -1024,7 +1024,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
     "slug": "powerpoint-designer-alternative",
     "navLabel": "Alternativa al Diseñador de PowerPoint",
     "metaTitle": "Diseñador de PowerPoint no funciona: alternativa IA | PitchBoost",
-    "metaDescription": "Por qué el Diseñador de PowerPoint no muestra ideas de diseño, cómo arreglarlo y cómo rediseñar toda la presentación con tu marca de una vez. Pruébalo gratis.",
+    "metaDescription": "Por qué el Diseñador de PowerPoint no muestra ideas de diseño, cómo arreglarlo y cómo rediseñar toda la presentación con tu marca de una vez. Gratis hasta 10 diapositivas.",
     "heroHeadline": "Si el Diseñador de PowerPoint se queda sin ideas, rediseña toda la presentación",
     "heroSubhead": "El Diseñador sugiere diseños diapositiva por diapositiva, y solo cuando una diapositiva cumple sus reglas. PitchBoost toma tu .pptx completo, aprende tu marca desde tu sitio web y reconstruye todas las diapositivas de una sola pasada; luego te entrega un PowerPoint editable y un enlace que te muestra quién lo abrió.",
     "painPoints": [
@@ -1073,7 +1073,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
     "slug": "keynote-to-powerpoint",
     "navLabel": "De Keynote a PowerPoint",
     "metaTitle": "Keynote a PowerPoint: convierte y rediseña a la vez | PitchBoost",
-    "metaDescription": "Exporta tu Keynote a PowerPoint y arregla fuentes, espaciado y diseños rotos: PitchBoost lo reconstruye como un .pptx limpio y editable con tu marca. Pruébalo gratis.",
+    "metaDescription": "Exporta tu Keynote a PowerPoint y arregla fuentes, espaciado y diseños rotos: PitchBoost lo reconstruye como un .pptx limpio y editable con tu marca. Gratis hasta 10 diapositivas.",
     "heroHeadline": "De Keynote a PowerPoint, sin diapositivas rotas",
     "heroSubhead": "Keynote exporta a .pptx con un clic, pero por el camino las fuentes cambian, el texto se desborda y los diseños se descolocan. Sube la exportación y PitchBoost reconstruye cada diapositiva como PowerPoint nativo con tu marca, para que se vea bien en cada laptop de la sala.",
     "painPoints": [
@@ -1122,7 +1122,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
     "slug": "google-slides-to-powerpoint",
     "navLabel": "De Google Slides a PowerPoint",
     "metaTitle": "Google Slides a PowerPoint: convierte y rediseña | PitchBoost",
-    "metaDescription": "Descarga tu presentación de Google Slides como PowerPoint y recíbela rediseñada con tu marca y sin errores de conversión. Un .pptx editable en minutos. Pruébalo gratis.",
+    "metaDescription": "Descarga tu presentación de Google Slides como PowerPoint y recíbela rediseñada con tu marca y sin errores de conversión. Un .pptx editable en minutos. Gratis hasta 10 diapositivas.",
     "heroHeadline": "De Google Slides a PowerPoint, y mejor al llegar",
     "heroSubhead": "Tu equipo trabaja en Slides; el cliente, el directorio o el evento quiere PowerPoint. Descarga el .pptx, súbelo y PitchBoost reconstruye cada diapositiva con tu marca, para que lo que llegue se vea diseñado y no convertido.",
     "painPoints": [
@@ -1171,7 +1171,7 @@ export const REDESIGNS_ES: RedesignPage[] = [
     "slug": "change-powerpoint-template",
     "navLabel": "Aplicar una plantilla nueva",
     "metaTitle": "Cómo cambiar la plantilla de un PowerPoint existente | PitchBoost",
-    "metaDescription": "Aplicar a mano una plantilla nueva a un PowerPoint rompe los diseños uno a uno. El método manual y cómo pasar toda la presentación a tu marca en minutos. Pruébalo gratis.",
+    "metaDescription": "Aplicar a mano una plantilla nueva a un PowerPoint rompe los diseños uno a uno. El método manual y cómo pasar toda la presentación a tu marca en minutos. Gratis hasta 10 diapositivas.",
     "heroHeadline": "Pasa un PowerPoint existente a una plantilla nueva, todo de una vez",
     "heroSubhead": "Cambiar el tema es fácil. Lo difícil es que cada diapositiva encaje de verdad en él. PitchBoost lee tu presentación, toma tu marca de tu sitio web y reconstruye cada diapositiva para que parezca hecha para el nuevo estilo, no forzada a entrar en él.",
     "painPoints": [

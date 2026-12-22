@@ -279,7 +279,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       },
       {
         q: "Combien coûte une présentation de soutenance ?",
-        a: "Une soutenance dépasse généralement l'offre gratuite, qui crée une présentation par IA par mois jusqu'à 10 diapositives, avec un petit badge. Le plus simple : $9 une fois, pour cette présentation jusqu'à 25 diapositives, sans badge, avec tous les téléchargements (PDF, PowerPoint et Google Slides). Starter ($7 par mois) et Pro ($29 par mois) incluent aussi les téléchargements.",
+        a: "Une soutenance dépasse généralement l'offre gratuite, qui crée une présentation par IA par mois jusqu'à 10 diapositives, avec un petit badge. Le plus simple : $9 une fois, pour cette présentation jusqu'à 25 diapositives, sans badge, avec tous les téléchargements (PDF, PowerPoint et Google Slides). Starter ($7 par mois) et Pro ($29 par mois) couvrent aussi les présentations plus longues, téléchargements compris.",
       },
       {
         q: "ChatGPT ne peut-il pas faire ça ?",
@@ -288,7 +288,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
     ],
     relatedRedesigns: ["data-heavy-deck-redesign", "make-powerpoint-look-professional", "beautify-powerpoint"],
     ctaHeadline: "Des années de recherche. Quelques minutes de diapositives.",
-    updated: "2026-10-22",
+    updated: "2026-12-22",
   },
 
   {
