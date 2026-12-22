@@ -3,6 +3,7 @@ import Link from "next/link";
 import FAQ from "@/components/marketing/faq";
 import { FAQS } from "@/components/marketing/faq-data";
 import PricingPlans from "@/components/marketing/pricing-plans";
+import DeckSet from "@/components/marketing/deck-set";
 import { homeLanguages } from "@/lib/home-i18n";
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.pitchboost.ai";
@@ -497,6 +498,21 @@ export default function MarketingPage() {
                 <p>{body}</p>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── One deck, the matching set ── */}
+      <section className="mkt-section" style={{ background: "var(--ds-bg-light)" }}>
+        <div className="mkt-container">
+          <div className="section-header fade-up" style={{ marginBottom: 48 }}>
+            <div className="section-label"><span>More from one deck</span></div>
+            <h2>Make one thing. Get the matching set.</h2>
+            <p>Start with a deck, then turn it into social posts, ads and a website. Same look, same story, different jobs.</p>
+          </div>
+          <div className="fade-up"><DeckSet /></div>
+          <div className="fade-up" style={{ textAlign: "center", marginTop: 36 }}>
+            <Link href="/features/posts-ads-and-websites" className="btn btn-secondary btn-lg">See what one deck becomes</Link>
           </div>
         </div>
       </section>
