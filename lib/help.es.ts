@@ -342,44 +342,46 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
     "slug": "connect-claude",
     "category": "assistants",
     "title": "Cómo usar PitchBoost en Claude",
-    "metaDescription": "Agrega PitchBoost a Claude como conector personalizado, inicia sesión una vez y pídele a Claude que rediseñe una presentación o cree una nueva. Los pasos exactos para claude.ai y Claude Code.",
+    "metaDescription": "Agrega PitchBoost a Claude como conector personalizado, inicia sesión y pídele a Claude que rediseñe una presentación o cree una nueva. Los pasos exactos para claude.ai y Claude Code.",
     "answer": "En Claude, agrega PitchBoost como conector personalizado con la URL https://app.pitchboost.ai/api/mcp, inicia sesión cuando se te solicite y luego pídele a Claude que reconstruya una presentación que subas o que cree una nueva para un prospecto. Claude llama a PitchBoost mediante el Model Context Protocol (MCP) y devuelve el enlace a la presentación terminada.",
     "steps": [
       {
-        "title": "Abre la configuración de conectores",
-        "body": "En claude.ai ve a Ajustes, luego a Conectores y haz clic en Agregar conector personalizado. En un plan Team o Enterprise, puede que un administrador necesite agregarlo para la organización."
+        "title": "Abre tus conectores",
+        "body": "Ve a claude.ai/customize/connectors, haz clic en Añadir y luego en Añadir conector personalizado. En un plan Team o Enterprise, un propietario de la organización lo agrega una sola vez para todos, en Configuración de la organización, Conectores. Después, cada persona solo tiene que conectarse."
       },
       {
         "title": "Agrega el servidor de PitchBoost",
-        "body": "Nombre: PitchBoost. URL: https://app.pitchboost.ai/api/mcp. Deja los campos de cliente OAuth vacíos: PitchBoost registra el cliente automáticamente. Guarda."
+        "body": "Pega https://app.pitchboost.ai/api/mcp como URL y haz clic en Continuar. Ponle el nombre PitchBoost, deja las opciones de inicio de sesión como las puso Claude y haz clic en Añadir."
       },
       {
         "title": "Conecta tu cuenta",
-        "body": "Haz clic en Conectar junto a PitchBoost. Se abre una ventana de inicio de sesión de PitchBoost: inicia sesión o crea una cuenta gratuita. Claude recuerda la conexión."
+        "body": "Haz clic en Conectar junto a PitchBoost. Se abre una ventana de inicio de sesión de PitchBoost: inicia sesión o crea una cuenta gratuita. Claude mantiene la conexión y de vez en cuando te pide que inicies sesión de nuevo."
       },
       {
         "title": "Pide una presentación",
-        "body": "En un chat, asegúrate de que PitchBoost esté habilitado en el menú de herramientas. Adjunta un .pptx y di \"reconstruye esto con nuestra marca\", o describe al prospecto y la oferta y pide una presentación de ventas. Claude responde con el enlace cuando esté lista."
+        "body": "En un chat, haz clic en el botón + y comprueba que PitchBoost esté activado, en Conectores o en Plugins. Adjunta un .pptx y di \"reconstruye esto con nuestra marca\", o describe al prospecto y la oferta y pide una presentación de ventas. Claude responde con el enlace cuando esté lista."
       }
     ],
     "sections": [
       {
         "heading": "Claude Code y otros clientes MCP",
         "paragraphs": [
-          "Cualquier cliente que hable MCP sobre Streamable HTTP puede usar la misma dirección. En Claude Code, agrégalo con el CLI (claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp) y completa el inicio de sesión en la ventana del navegador que se abre. Cursor y Windsurf aceptan la misma URL en su configuración de MCP."
+          "En Claude Code, agrégalo con el CLI (claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp), luego ejecuta claude mcp login pitchboost y completa el inicio de sesión en la ventana del navegador que se abre.",
+          "Cualquier otro cliente que hable MCP sobre Streamable HTTP puede usar la misma dirección con una clave de API. Créala en PitchBoost, en Configuración, Claves de API, y haz que el cliente la envíe en un encabezado Authorization: la palabra Bearer, un espacio y la clave."
         ]
       },
       {
         "heading": "Qué puede hacer Claude con PitchBoost",
         "paragraphs": [
-          "Reconstruir una presentación cargada, sondear la reconstrucción hasta que esté lista, crear una presentación nueva a partir de un resumen, listar tus presentaciones recientes, obtener una por id y publicar un borrador. También puede hacer una presentación de muestra sin cuenta. Nada de lo que hace es destructivo y nunca cambia tu plan."
+          "Reconstruir una presentación cargada, sondear la reconstrucción hasta que esté lista, crear una presentación nueva a partir de un resumen, listar tus presentaciones recientes, obtener una por id y volver a activar el enlace de una presentación privada. Trabaja en tu propia cuenta de PitchBoost, así que primero inicias sesión; basta con una cuenta gratuita. Nada de lo que hace es destructivo y nunca cambia tu plan.",
+          "Una reconstrucción parte del texto de tus diapositivas. Las imágenes del archivo no se conservan, así que vuelve a agregarlas en el editor de PitchBoost."
         ]
       }
     ],
     "faqs": [
       {
         "q": "¿Está PitchBoost en el directorio de conectores de Claude?",
-        "a": "Hay una inclusión en el directorio en curso. Hasta que aparezca, el conector personalizado de arriba es la ruta y funciona en todos los planes de claude.ai que permiten conectores personalizados."
+        "a": "Todavía no. Ya lo enviamos y está en revisión. Hasta que aparezca, usa el conector personalizado de arriba. Los conectores personalizados funcionan en todos los planes de Claude; el plan Free permite uno."
       },
       {
         "q": "¿Usa mis créditos?",
@@ -391,7 +393,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       "redesign-a-powerpoint",
       "credits-and-plans"
     ],
-    "updated": "2026-10-23"
+    "updated": "2026-12-21"
   },
   {
     "slug": "credits-and-plans",

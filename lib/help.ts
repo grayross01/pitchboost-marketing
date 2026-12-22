@@ -361,45 +361,47 @@ export const HELP_ARTICLES: HelpArticle[] = [
     category: "assistants",
     title: "How to use PitchBoost in Claude",
     metaDescription:
-      "Add PitchBoost to Claude as a custom connector, sign in once, and ask Claude to redesign a deck or build a new one. The exact steps for claude.ai and Claude Code.",
+      "Add PitchBoost to Claude as a custom connector, sign in, and ask Claude to redesign a deck or build a new one. The exact steps for claude.ai and Claude Code.",
     answer:
       "In Claude, add PitchBoost as a custom connector with the URL https://app.pitchboost.ai/api/mcp, sign in when prompted, and then ask Claude to rebuild a deck you upload or to build a new one for a prospect. Claude calls PitchBoost through the Model Context Protocol (MCP) and returns the link to the finished deck.",
     steps: [
       {
-        title: "Open connector settings",
-        body: "On claude.ai go to Settings, then Connectors, and click Add custom connector. On a Team or Enterprise plan an admin may need to add it for the organisation.",
+        title: "Open your connectors",
+        body: "Go to claude.ai/customize/connectors, click Add, then Add custom connector. On a Team or Enterprise plan, an Owner adds it once for everyone, under Organization settings, then Connectors. After that, each person only has to connect.",
       },
       {
         title: "Add the PitchBoost server",
-        body: "Name: PitchBoost. URL: https://app.pitchboost.ai/api/mcp. Leave the OAuth client fields empty; PitchBoost registers the client automatically. Save.",
+        body: "Paste https://app.pitchboost.ai/api/mcp as the URL and click Continue. Name it PitchBoost, leave the sign-in settings as Claude set them, and click Add.",
       },
       {
         title: "Connect your account",
-        body: "Click Connect next to PitchBoost. A PitchBoost sign-in window opens; sign in or create a free account. Claude remembers the connection.",
+        body: "Click Connect next to PitchBoost. A PitchBoost sign-in window opens; sign in or create a free account. Claude stays connected, and asks you to sign in again from time to time.",
       },
       {
         title: "Ask for a deck",
-        body: "In a chat, make sure PitchBoost is enabled under the tools menu. Attach a .pptx and say \"rebuild this in our brand\", or describe the prospect and the offer and ask for a pitch deck. Claude reports back with the link when it is ready.",
+        body: "In a chat, click the + button and check that PitchBoost is on, under Connectors or Plugins. Attach a .pptx and say \"rebuild this in our brand\", or describe the prospect and the offer and ask for a pitch deck. Claude reports back with the link when it is ready.",
       },
     ],
     sections: [
       {
         heading: "Claude Code and other MCP clients",
         paragraphs: [
-          "Any client that speaks MCP over Streamable HTTP can use the same address. In Claude Code, add it with the CLI (claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp) and complete the sign-in in the browser window it opens. Cursor and Windsurf take the same URL in their MCP settings.",
+          "In Claude Code, add it with the CLI (claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp), then run claude mcp login pitchboost and complete the sign-in in the browser window it opens.",
+          "Any other client that speaks MCP over Streamable HTTP can use the same address with an API key. Create one in PitchBoost under Settings, then API keys, and have the client send it in an Authorization header: the word Bearer, a space, then the key.",
         ],
       },
       {
         heading: "What Claude can do with PitchBoost",
         paragraphs: [
-          "Rebuild an uploaded deck, poll the rebuild until it is ready, build a new deck from a brief, list your recent decks, fetch one by id, and publish a draft. It can also make a sample deck without an account. Nothing it does is destructive, and it never changes your plan.",
+          "Rebuild an uploaded deck, poll the rebuild until it is ready, build a new deck from a brief, list your recent decks, fetch one by id, and turn a private deck's share link back on. It works in your own PitchBoost account, so you sign in first; a free account is enough. Nothing it does is destructive, and it never changes your plan.",
+          "A rebuild works from the text of your slides. Pictures in the file are not carried over, so add them back in the PitchBoost editor.",
         ],
       },
     ],
     faqs: [
       {
         q: "Is PitchBoost in the Claude connector directory?",
-        a: "A directory listing is in progress. Until it appears, the custom connector above is the route, and it works on every claude.ai plan that allows custom connectors.",
+        a: "Not yet. We have submitted it, and it is being reviewed. Until it appears, the custom connector above is the route. Custom connectors work on every Claude plan; the Free plan allows one.",
       },
       {
         q: "Does it use my credits?",
@@ -407,7 +409,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
     ],
     related: ["connect-chatgpt", "redesign-a-powerpoint", "credits-and-plans"],
-    updated: "2026-10-23",
+    updated: "2026-12-21",
   },
 
   {
