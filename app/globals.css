@@ -1714,6 +1714,10 @@ body {
   overflow-x: auto;
 }
 
+/* A web address in a sentence breaks when a phone has no room for it. */
+.marketing .blog-content code {
+  overflow-wrap: anywhere;
+}
 /* A long command scrolls inside its own box; without this it widens the whole page on a phone. */
 .marketing .blog-content pre {
   overflow-x: auto;
