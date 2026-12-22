@@ -56,7 +56,7 @@ A few things we would love feedback on:
 - Is the PowerPoint you download still easy to edit?
 - What would you want it to do inside ChatGPT or Claude?
 
-You can try two of your own slides without an account at pitchboost.ai/tools/redesign-preview. The free plan rebuilds one deck a month.
+You can redesign a whole deck of up to 10 slides without an account at pitchboost.ai/tools/powerpoint-redesign. The free plan makes one AI deck a month and downloads it as a PowerPoint.
 
 **Launch day checklist:**
 - Schedule for 12:01 AM Pacific on a Tuesday or Wednesday.
@@ -82,9 +82,9 @@ You can try two of your own slides without an account at pitchboost.ai/tools/red
 **Short description (150 chars):** AI that rebuilds the deck you already have: same content, professional design, your brand from your website, every number checked. Minutes, not weeks.
 
 **Long description:**
-PitchBoost redesigns existing presentations. Upload a .pptx and it reads every slide, learns your brand from your website (logo, colours, tone), and rebuilds the deck slide by slide with professional layout and typography. Text and chart values are kept; anything the AI cannot trace to your material is removed and listed, so nothing gets invented. You get a shareable link with viewer analytics, a PDF, and an editable PowerPoint. It also builds new pitch decks, proposals and one-pagers from a brief, personalised for a specific prospect, and connects to ChatGPT and Claude through an MCP server.
+PitchBoost redesigns existing presentations. Upload a .pptx and it reads every slide, learns your brand from your website (logo, colours, tone), and rebuilds the deck slide by slide with professional layout and typography. Text and chart values are kept; anything the AI cannot trace to your material is removed and listed. You get a shareable link with viewer analytics, a PDF, and an editable PowerPoint. It also builds new pitch decks, proposals and one-pagers from a brief, personalised for a specific prospect, and connects to ChatGPT and Claude through an MCP server.
 
-Free plan: one AI deck a month, up to 10 slides, with a small badge. Starter: $7 a month, 300 credits, decks up to 25 slides, no badge, downloads included. The free deck can be shared as a live link or downloaded as a PowerPoint, PDF or Google Slides file, with the badge; one longer deck with no badge is a one-time $9 (up to 25 slides). Pro: $29 a month, 1,500 credits, decks up to 60 slides, full analytics, custom domains, API.
+Free plan: one AI deck a month, up to 10 slides, with a small badge. Starter: $7 a month, 300 credits, decks up to 25 slides, no badge. The free deck can be shared as a live link or downloaded as a PowerPoint, PDF or Google Slides file, with the badge; one longer deck with no badge is a one-time $9 (up to 25 slides). Pro: $29 a month, 1,500 credits, decks up to 60 slides, custom domains, API. Viewer analytics are on every plan.
 
 **Categories:** Presentation software; AI presentation maker; Pitch deck software; Sales enablement.
 
