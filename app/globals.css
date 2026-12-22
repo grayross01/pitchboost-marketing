@@ -1499,6 +1499,16 @@ body {
   margin-bottom: 16px;
 }
 
+/* Tailwind's reset takes the numbers and bullets off every list; help articles, posts and legal pages need theirs. */
+.marketing .legal-content ol,
+.marketing .blog-content ol {
+  list-style: decimal;
+}
+.marketing .legal-content ul,
+.marketing .blog-content ul {
+  list-style: disc;
+}
+
 .marketing .legal-content li {
   font-size: 0.95rem;
   color: var(--ds-text-light);
@@ -1702,6 +1712,23 @@ body {
   line-height: 1.5;
   display: block;
   overflow-x: auto;
+}
+
+/* A web address in a sentence breaks when a phone has no room for it. */
+.marketing .blog-content code {
+  overflow-wrap: anywhere;
+}
+/* A long command scrolls inside its own box; without this it widens the whole page on a phone. */
+.marketing .blog-content pre {
+  overflow-x: auto;
+  margin: 0 0 24px;
+  padding: 16px 18px;
+  background: var(--ds-bg-light);
+  border: 1px solid var(--ds-border);
+  border-radius: var(--ds-radius);
+  color: var(--ds-text);
+  font-size: 0.9rem;
+  line-height: 1.6;
 }
 
 .marketing .blog-content th,
