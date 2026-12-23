@@ -155,7 +155,7 @@ const FAQS = [
   },
   {
     q: "Is there a REST API for generating pitch decks programmatically?",
-    a: "Yes. Send your brief to POST https://app.pitchboost.ai/api/v1/decks with an API key (Pro and Business plans), and the answer holds the deck's share link and edit link. To try it first, POST https://app.pitchboost.ai/api/v1/decks/sample takes the same prompt with no key and no account: the deck is ready in about half a minute, on a link that works for 7 days, three a day. The reference is at pitchboost.ai/openapi.json.",
+    a: "Yes. Send your brief to POST https://app.pitchboost.ai/api/v1/decks with an API key (Pro and Business plans), and the answer holds the deck's share link and edit link. To try it first, POST https://app.pitchboost.ai/api/v1/decks/sample takes the same prompt with no key and no account: the deck is ready in about a minute, on a link that works for 7 days, three a day. The reference is at pitchboost.ai/openapi.json.",
   },
   {
     q: "Can I trigger pitch deck generation from my CRM or sales automation tool?",

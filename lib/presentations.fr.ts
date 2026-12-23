@@ -275,7 +275,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       },
       {
         q: "Mon directeur veut des modifications sur trois diapositives. Dois-je tout recommencer ?",
-        a: "Non. Demandez à l'IA de modifier chacune de ces diapositives et les autres restent exactement comme elles étaient, ou modifiez-les vous-même. Pour la version que vous présenterez, téléchargez le PowerPoint modifiable, avec de vraies zones de texte et de courtes notes de l'orateur ; au-delà de 10 diapositives, il demande une offre payante ou l'option à $9.",
+        a: "Non. Demandez à l'IA de modifier chacune de ces diapositives et les autres restent exactement comme elles étaient, ou modifiez-les vous-même. Pour la version que vous présenterez, téléchargez le PowerPoint modifiable, avec de vraies zones de texte et de courtes notes de l'orateur : les 10 premières diapositives sont gratuites, et une présentation plus longue, en entier, demande une offre payante ou l'option à $9.",
       },
       {
         q: "Combien coûte une présentation de soutenance ?",
@@ -765,7 +765,7 @@ export const PRESENTATIONS_FR: PresentationPage[] = [
       },
       {
         q: "Quel fichier envoyer aux organisateurs ?",
-        a: "Celui qu'ils demandent : un PDF, un PowerPoint fidèle à l'identique, un PowerPoint modifiable avec de vraies zones de texte, ou Google Slides. Les téléchargements sont gratuits jusqu'à 10 diapositives, avec un petit badge ; au-delà, ils demandent une offre payante (Starter à $7 par mois, Pro à $29) ou $9 une fois pour cette seule présentation.",
+        a: "Celui qu'ils demandent : un PDF, un PowerPoint fidèle à l'identique, un PowerPoint modifiable avec de vraies zones de texte, ou Google Slides. Les 10 premières diapositives se téléchargent gratuitement, avec un petit badge ; une présentation plus longue, en entier, demande une offre payante (Starter à $7 par mois, Pro à $29) ou $9 une fois pour cette seule présentation.",
       },
       {
         q: "Puis-je donner l'intervention dans une autre langue ?",

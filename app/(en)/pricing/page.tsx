@@ -44,7 +44,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "Do I need design or PowerPoint skills?",
-    a: "No. PitchBoost generates the deck for you, on your brand. Every plan shares it as a live link and downloads it as a PDF or PowerPoint: on the free plan up to 10 slides, with a small badge. A longer deck takes a paid plan or a one-time payment for that deck ($9 up to 25 slides, $19 up to 60). No design work required.",
+    a: "No. PitchBoost generates the deck for you, on your brand. Every plan shares it as a live link and downloads it as a PDF or PowerPoint: on the free plan the first 10 slides, with a small badge. Every slide of a longer deck takes a paid plan or a one-time payment for that deck ($9 up to 25 slides, $19 up to 60). No design work required.",
   },
 ];
 

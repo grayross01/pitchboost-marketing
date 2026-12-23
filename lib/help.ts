@@ -154,7 +154,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
     metaDescription:
       "Free opens the first 10 slides of a deck, Starter up to 25, Pro and Business up to 60. A longer deck is still built: the extra slides are locked until you unlock them.",
     answer:
-      "The free plan opens the first 10 slides of a deck, Starter up to 25, and Pro and Business up to 60. A longer deck is still built, up to 20 slides on the free plan: the slides past your limit are finished but locked. They open with a plan, or with a one-time payment for that deck ($9 for decks up to 25 slides, $19 up to 60). If you would rather have a shorter deck, PitchBoost can condense it to fit your limit instead. A deck of up to 10 slides also downloads free, as a PowerPoint, PDF or Google Slides copy.",
+      "The free plan opens the first 10 slides of a deck, Starter up to 25, and Pro and Business up to 60. A longer deck is still built, up to 20 slides on the free plan: the slides past your limit are finished but locked. They open with a plan, or with a one-time payment for that deck ($9 for decks up to 25 slides, $19 up to 60). If you would rather have a shorter deck, PitchBoost can condense it to fit your limit instead. The first 10 slides also download free, as a PowerPoint, PDF or Google Slides copy.",
     sections: [
       {
         heading: "The limits",
@@ -165,7 +165,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       {
         heading: "Locked slides, or a shorter deck",
         paragraphs: [
-          "When a deck is over your limit, PitchBoost builds it anyway. The slides inside your limit are open; the rest are finished too, and shown blurred with a lock. The free link shows the open slides to anyone, and every slide from the moment you unlock. You unlock from the share screen, with a plan whose limit covers the deck or with a one-time payment for that deck, which also brings the PowerPoint, PDF and Google Slides downloads and removes the badge.",
+          "When a deck is over your limit, PitchBoost builds it anyway. The slides inside your limit are open; the rest are finished too, and shown blurred with a lock. The free link shows the open slides to anyone, and every slide from the moment you unlock. On the free plan the open slides also download free, as a PowerPoint, PDF or Google Slides copy with a small badge. You unlock the rest from the share screen, with a plan whose limit covers the deck or with a one-time payment for that deck, which also brings the download of the whole deck and removes the badge.",
           "Prefer a shorter deck? Before it builds you can choose to condense it to your limit instead. Condensing keeps the story and rewrites slides to fit, which suits a pitch: most strong pitch decks are 10 to 15 slides. Keep every slide when the deck is a sequence (a training module, a step-by-step process) where the order matters more than the length.",
         ],
       },
@@ -201,7 +201,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
     metaDescription:
       "Download a deck as an editable PowerPoint, an exact-look PowerPoint, or a PDF, free up to 10 slides. Where the buttons are and which file to pick.",
     answer:
-      "Open the deck's share screen and use the download buttons: \"Download PowerPoint\" gives you an exact-look .pptx where each slide is an image of the web deck, \"Editable PowerPoint\" gives you a .pptx that looks like the web deck, with every word as a real PowerPoint text box you can change, and \"PDF\" gives you one page per slide. On the free plan a deck of up to 10 slides downloads free, with a small PitchBoost badge on each slide. Paid plans download longer decks with no badge, and so does a one-time payment for one deck ($9 up to 25 slides, $19 up to 60).",
+      "Open the deck's share screen and use the download buttons: \"Download PowerPoint\" gives you an exact-look .pptx where each slide is an image of the web deck, \"Editable PowerPoint\" gives you a .pptx that looks like the web deck, with every word as a real PowerPoint text box you can change, and \"PDF\" gives you one page per slide. On the free plan the first 10 slides of a deck download free, with a small PitchBoost badge on each one. Paid plans download the whole deck with no badge, and so does a one-time payment for one deck ($9 up to 25 slides, $19 up to 60).",
     steps: [
       {
         title: "Open the deck",
@@ -226,11 +226,15 @@ export const HELP_ARTICLES: HelpArticle[] = [
       {
         heading: "The badge",
         paragraphs: [
-          "On the free plan, every slide carries a small \"Powered by PitchBoost\" badge, including the live link. Starter ($7 a month) removes it from every deck and export, and you can also remove it from a single deck with a one-time $9 purchase from the share screen, which also opens the downloads of a longer deck.",
+          "On the free plan, every slide carries a small \"Powered by PitchBoost\" badge, including the live link. Starter ($7 a month) removes it from every deck and export, and you can also remove it from a single deck with a one-time $9 purchase from the share screen, which also opens every slide of a longer deck, downloads included.",
         ],
       },
     ],
     faqs: [
+      {
+        q: "Can I download a deck of more than 10 slides for free?",
+        a: "Yes, its first 10 slides, as a PowerPoint, PDF or Google Slides copy with a small badge on each one. The whole deck comes with a paid plan, or with a one-time payment for that deck.",
+      },
       {
         q: "Can I download without publishing?",
         a: "Yes. Downloads work on a private draft. Publishing only matters for the web link.",
@@ -241,7 +245,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
       {
         q: "Is there a Google Slides export?",
-        a: "Yes. On the share screen, the Google Slides row under Download puts an editable copy of the deck in your Google Drive, ready to open in Google Slides. It works like the PowerPoint and PDF downloads: free up to 10 slides, and with a paid plan or a one-time payment for a longer deck.",
+        a: "Yes. On the share screen, the Google Slides row under Download puts an editable copy of the deck in your Google Drive, ready to open in Google Slides. It works like the PowerPoint and PDF downloads: the first 10 slides free, and a longer deck in full with a paid plan or a one-time payment.",
       },
     ],
     related: ["share-a-deck-link", "google-slides-and-keynote", "credits-and-plans"],

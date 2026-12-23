@@ -9,18 +9,17 @@ const TRY_API = `${APP_URL}/api/public/try-deck`;
 /** The most the app takes in one request, the page's own instruction included (its lib/sample-deck). It was 1,000 until Dec 22 2026,
  *  and a brief pasted here stopped in the middle of a sentence. */
 const MAX_SENT = 10_000;
-/** The most of it that goes along to sign-up, in an address: the app cuts what is too long for it by itself. */
-const MAX_KEPT = 1400;
 
 type State =
   | { kind: "idle" }
   | { kind: "empty" }
   | { kind: "sending" }
-  | { kind: "made"; shareUrl: string; typed: string }
+  | { kind: "made"; shareUrl: string; keepUrl: string }
   | { kind: "error"; message: string };
 
 /** The live deck page, scaled into a 16:9 box. It shows its own progress
- *  while the deck is being written and swaps itself in when it is ready. */
+ *  while the deck is being written and swaps itself in when it is ready.
+ *  `embed` leaves out that page's own bar: the same button is under the box. */
 function DeckFrame({ src, title }: { src: string; title: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(0.4);
@@ -36,7 +35,7 @@ function DeckFrame({ src, title }: { src: string; title: string }) {
   return (
     <div ref={ref} dir="ltr" style={{ position: "relative", width: "100%", aspectRatio: "16 / 9", overflow: "hidden", borderRadius: 14, border: "1px solid var(--ds-border)", background: "#fff" }}>
       <iframe
-        src={src}
+        src={`${src}?embed=1`}
         title={title}
         style={{ position: "absolute", top: 0, left: 0, width: 1280, height: 720, border: 0, transform: `scale(${scale})`, transformOrigin: "0 0" }}
       />
@@ -51,8 +50,11 @@ function DeckFrame({ src, title }: { src: string; title: string }) {
  * `kind` is sent beside what is typed, as `shape` (a pitch deck generator's
  * box says which slides it wants). The app puts it in front of the visitor's
  * words for the writer, so the room left for typing is what the quick maker
- * takes less that. `forLabel` is what the app is told the deck is when it is
- * kept. `tool` names the page in the events.
+ * takes less that. `tool` names the page in the events.
+ *
+ * "Keep this deck" goes to sign-up and back to this very deck, in the new
+ * account; it may be pressed while the deck is still being written. Until
+ * Dec 2026 it carried the words alone to sign-up, and a second deck was made.
  */
 export default function DeckMaker({
   tool,
@@ -61,7 +63,6 @@ export default function DeckMaker({
   button,
   hint,
   kind = "",
-  forLabel,
   examples = [],
   id = "deck-maker",
   strings = DECK_MAKER_STRINGS,
@@ -72,7 +73,6 @@ export default function DeckMaker({
   button: string;
   hint: string;
   kind?: string;
-  forLabel?: string;
   examples?: string[];
   id?: string;
   strings?: DeckMakerStrings;
@@ -102,7 +102,7 @@ export default function DeckMaker({
       // The instruction travels beside the visitor's words, not in front of them: the app hands both to the
       // writer, and names the deck by the words alone.
       const res = await fetch(TRY_API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(kind ? { prompt: t, shape: kind } : { prompt: t }) });
-      const data = (await res.json().catch(() => ({}))) as { shareUrl?: string; error?: string };
+      const data = (await res.json().catch(() => ({}))) as { shareUrl?: string; keepUrl?: string; error?: string };
       if (!res.ok || !data.shareUrl) {
         // The app explains a refusal in English. A page in another language uses its own words for the two
         // refusals a visitor can meet, and its general line for anything else.
@@ -113,28 +113,26 @@ export default function DeckMaker({
         return;
       }
       trackEvent("tool_deck_made", { tool });
-      setState({ kind: "made", shareUrl: data.shareUrl, typed: t });
+      // The deck's own page has the same button, so it stands in should the answer ever lack the link.
+      setState({ kind: "made", shareUrl: data.shareUrl, keepUrl: data.keepUrl ?? data.shareUrl });
     } catch {
       setState({ kind: "error", message: strings.unreachable });
     }
   }
 
   if (state.kind === "made") {
-    const q = new URLSearchParams({ intent: "present", prompt: state.typed.slice(0, MAX_KEPT) });
-    if (forLabel) q.set("for", forLabel);
-    const keep = `${APP_URL}/signup?${q.toString()}`;
     return (
       <div style={{ maxWidth: 880, margin: "0 auto" }}>
         <DeckFrame src={state.shareUrl} title={strings.frameTitle} />
-        <p style={{ textAlign: "center", fontSize: 14, color: "var(--ds-text-secondary)", marginTop: 14, lineHeight: 1.6 }}>
+        <p style={{ textAlign: "center", textWrap: "balance", fontSize: 14, color: "var(--ds-text-secondary)", marginTop: 14, lineHeight: 1.6 }}>
           {strings.progress}{" "}
           <a href={state.shareUrl} target="_blank" rel="noopener" style={{ color: "#1F6B6B", fontWeight: 600 }}>{strings.openFull}</a>. {strings.linkLife}
         </p>
         <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap", marginTop: 18 }}>
-          <a href={keep} className="btn btn-primary btn-lg" onClick={() => trackEvent("tool_keep_clicked", { tool })}>{strings.keep}</a>
+          <a href={state.keepUrl} className="btn btn-primary btn-lg" onClick={() => trackEvent("tool_keep_clicked", { tool })}>{strings.keep}</a>
           <button type="button" className="btn btn-ghost btn-lg" onClick={() => { setState({ kind: "idle" }); setTyped(""); }}>{strings.another}</button>
         </div>
-        <p style={{ textAlign: "center", fontSize: 12, color: "var(--ds-text-tertiary)", marginTop: 10 }}>{strings.keepNote}</p>
+        <p style={{ textAlign: "center", textWrap: "balance", fontSize: 12, color: "var(--ds-text-tertiary)", marginTop: 10 }}>{strings.keepNote}</p>
       </div>
     );
   }

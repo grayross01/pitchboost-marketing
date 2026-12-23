@@ -122,7 +122,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
     "category": "redesign",
     "title": "Combien de diapositives PitchBoost refait selon l'offre",
     "metaDescription": "L'offre gratuite ouvre les 10 premières diapositives d'une présentation, Starter jusqu'à 25, Pro et Business jusqu'à 60. Une présentation plus longue est refaite quand même : les diapositives en trop restent verrouillées jusqu'au déverrouillage.",
-    "answer": "L'offre gratuite ouvre les 10 premières diapositives d'une présentation, Starter jusqu'à 25, et Pro et Business jusqu'à 60. Une présentation plus longue est refaite quand même, jusqu'à 20 diapositives avec l'offre gratuite : les diapositives au-delà de votre limite sont terminées, mais verrouillées. Elles s'ouvrent avec une offre, ou avec un paiement unique pour cette présentation ($9 pour les présentations jusqu'à 25 diapositives, $19 jusqu'à 60). Si vous préférez une présentation plus courte, PitchBoost peut la condenser pour qu'elle tienne dans votre limite. Une présentation de 10 diapositives au plus se télécharge aussi gratuitement, en PowerPoint, PDF ou Google Slides.",
+    "answer": "L'offre gratuite ouvre les 10 premières diapositives d'une présentation, Starter jusqu'à 25, et Pro et Business jusqu'à 60. Une présentation plus longue est refaite quand même, jusqu'à 20 diapositives avec l'offre gratuite : les diapositives au-delà de votre limite sont terminées, mais verrouillées. Elles s'ouvrent avec une offre, ou avec un paiement unique pour cette présentation ($9 pour les présentations jusqu'à 25 diapositives, $19 jusqu'à 60). Si vous préférez une présentation plus courte, PitchBoost peut la condenser pour qu'elle tienne dans votre limite. Les 10 premières diapositives se téléchargent aussi gratuitement, en PowerPoint, PDF ou Google Slides.",
     "sections": [
       {
         "heading": "Les limites",
@@ -133,7 +133,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       {
         "heading": "Diapositives verrouillées, ou présentation plus courte",
         "paragraphs": [
-          "Quand une présentation dépasse votre limite, PitchBoost la refait quand même. Les diapositives comprises dans votre limite sont ouvertes ; les autres sont terminées elles aussi, et affichées floutées avec un cadenas. Le lien gratuit montre les diapositives ouvertes à tout le monde, et toutes les diapositives dès que vous déverrouillez. Le déverrouillage se fait depuis l'écran de partage, avec une offre dont la limite couvre la présentation ou avec un paiement unique pour cette présentation, qui donne aussi les téléchargements PowerPoint, PDF et Google Slides et retire le badge.",
+          "Quand une présentation dépasse votre limite, PitchBoost la refait quand même. Les diapositives comprises dans votre limite sont ouvertes ; les autres sont terminées elles aussi, et affichées floutées avec un cadenas. Le lien gratuit montre les diapositives ouvertes à tout le monde, et toutes les diapositives dès que vous déverrouillez. Avec l'offre gratuite, les diapositives ouvertes se téléchargent aussi gratuitement, en PowerPoint, PDF ou Google Slides, avec un petit badge. Les autres se déverrouillent depuis l'écran de partage, avec une offre dont la limite couvre la présentation ou avec un paiement unique pour cette présentation, qui donne aussi le téléchargement de la présentation entière et retire le badge.",
           "Vous préférez une présentation plus courte ? Avant la génération, vous pouvez choisir de la condenser à votre limite. Condenser conserve le fil du récit et réécrit des diapositives pour que tout tienne, ce qui convient à un pitch : la plupart des bons pitch decks font 10 à 15 diapositives. Gardez toutes les diapositives quand la présentation est une séquence (un module de formation, un processus étape par étape) où l'ordre compte plus que la longueur."
         ]
       },
@@ -167,7 +167,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
     "category": "output",
     "title": "Comment télécharger votre présentation en PowerPoint ou en PDF",
     "metaDescription": "Téléchargez une présentation en PowerPoint modifiable, en PowerPoint fidèle au rendu ou en PDF, gratuitement jusqu'à 10 diapositives. Où se trouvent les boutons et quel fichier choisir.",
-    "answer": "Ouvrez l'écran de partage de la présentation et utilisez les boutons de téléchargement : « Télécharger le PowerPoint » vous donne un .pptx fidèle au rendu, où chaque diapositive est une image de la présentation web ; « PowerPoint modifiable » vous donne un .pptx qui ressemble à la présentation web, où chaque mot est une vraie zone de texte PowerPoint que vous pouvez modifier ; et « PDF » vous donne une page par diapositive. Avec l'offre gratuite, une présentation de 10 diapositives au plus se télécharge gratuitement, avec un petit badge PitchBoost sur chaque diapositive. Les offres payantes téléchargent des présentations plus longues et sans badge, tout comme un paiement unique pour une présentation ($9 jusqu'à 25 diapositives, $19 jusqu'à 60).",
+    "answer": "Ouvrez l'écran de partage de la présentation et utilisez les boutons de téléchargement : « Télécharger le PowerPoint » vous donne un .pptx fidèle au rendu, où chaque diapositive est une image de la présentation web ; « PowerPoint modifiable » vous donne un .pptx qui ressemble à la présentation web, où chaque mot est une vraie zone de texte PowerPoint que vous pouvez modifier ; et « PDF » vous donne une page par diapositive. Avec l'offre gratuite, les 10 premières diapositives d'une présentation se téléchargent gratuitement, avec un petit badge PitchBoost sur chacune. Les offres payantes téléchargent la présentation entière et sans badge, tout comme un paiement unique pour une présentation ($9 jusqu'à 25 diapositives, $19 jusqu'à 60).",
     "steps": [
       {
         "title": "Ouvrez la présentation",
@@ -192,11 +192,15 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       {
         "heading": "Le badge",
         "paragraphs": [
-          "Avec l'offre gratuite, chaque diapositive porte un petit badge « Powered by PitchBoost », y compris sur le lien en direct. Starter ($7 par mois) le retire de toutes les présentations et de tous les exports, et vous pouvez aussi le retirer d'une seule présentation avec un achat unique de $9 depuis l'écran de partage, qui ouvre aussi les téléchargements d'une présentation plus longue."
+          "Avec l'offre gratuite, chaque diapositive porte un petit badge « Powered by PitchBoost », y compris sur le lien en direct. Starter ($7 par mois) le retire de toutes les présentations et de tous les exports, et vous pouvez aussi le retirer d'une seule présentation avec un achat unique de $9 depuis l'écran de partage, qui ouvre aussi toutes les diapositives d'une présentation plus longue, téléchargements compris."
         ]
       }
     ],
     "faqs": [
+      {
+        "q": "Puis-je télécharger gratuitement une présentation de plus de 10 diapositives ?",
+        "a": "Oui, ses 10 premières diapositives, en PowerPoint, PDF ou Google Slides, avec un petit badge sur chacune. La présentation entière est fournie avec une offre payante ou avec un paiement unique pour cette présentation."
+      },
       {
         "q": "Puis-je télécharger sans publier ?",
         "a": "Oui. Les téléchargements fonctionnent sur un brouillon privé. La publication ne compte que pour le lien web."
@@ -207,7 +211,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       },
       {
         "q": "Existe-t-il un export Google Slides ?",
-        "a": "Oui. Dans la liste « Télécharger » de l'écran de partage, la ligne « Google Slides » enregistre une copie modifiable de la présentation dans votre Google Drive, prête à être ouverte dans Google Slides. L'export Google Slides fonctionne comme les téléchargements PowerPoint et PDF : gratuit jusqu'à 10 diapositives, puis avec une offre payante ou un paiement unique pour une présentation plus longue."
+        "a": "Oui. Dans la liste « Télécharger » de l'écran de partage, la ligne « Google Slides » enregistre une copie modifiable de la présentation dans votre Google Drive, prête à être ouverte dans Google Slides. L'export Google Slides fonctionne comme les téléchargements PowerPoint et PDF : les 10 premières diapositives sont gratuites, et une présentation plus longue s'obtient en entier avec une offre payante ou un paiement unique."
       }
     ],
     "related": ["share-a-deck-link", "google-slides-and-keynote", "credits-and-plans"],

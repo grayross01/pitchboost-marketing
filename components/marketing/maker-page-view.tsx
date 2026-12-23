@@ -138,7 +138,6 @@ export default function MakerPageView({ locale = "en", page }: { locale?: Presen
             button={page.box.button}
             hint={page.box.hint}
             kind={page.box.kind}
-            forLabel={page.box.forLabel}
             examples={page.examples}
             id={`maker-${page.slug}`}
             strings={ui.box}

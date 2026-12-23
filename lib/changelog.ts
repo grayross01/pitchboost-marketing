@@ -14,6 +14,18 @@ export interface ChangelogEntry {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-22",
+    title: "The first 10 slides of a longer deck download free too",
+    body: "On the free plan a deck of more than 10 slides used to give you no file at all. Now its first 10 slides download as a PowerPoint, a PDF or a Google Slides copy, with a small PitchBoost badge on each one. The whole deck comes with a plan or a one-time payment for that deck.",
+    area: "Billing",
+  },
+  {
+    date: "2026-12-22",
+    title: "Keep this deck keeps the deck you are looking at",
+    body: "Make a deck with the free presentation maker, press Keep this deck and sign up, and that same deck is in your account, ready to edit, share and download. It used to start a new one from your words. You can press it while the deck is still being written.",
+    area: "Decks",
+  },
+  {
+    date: "2026-12-22",
     title: "PitchBoost is in Claude's directory",
     body: "Open PitchBoost in Claude's connector directory, click Connect and sign in. Then attach a deck and ask for a redesign, or describe a new one, and the link comes back in the chat. It works on every Claude plan, Free included, and a free PitchBoost account is enough.",
     area: "Integrations",
@@ -21,7 +33,7 @@ export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-22",
     title: "The deck you make with no account is a better one",
-    body: "The free presentation maker now draws your deck with the app's own layouts: a lesson looks like a lesson, a pitch like a pitch, and it is ready in about half a minute. The box takes a whole brief, up to about 10,000 characters instead of 1,000. The same goes for the API that needs no key.",
+    body: "The free presentation maker now draws your deck with the app's own layouts: a lesson looks like a lesson, a pitch like a pitch, and it is ready in about a minute. The box takes a whole brief, up to about 10,000 characters instead of 1,000. The same goes for the API that needs no key.",
     area: "Decks",
   },
   {

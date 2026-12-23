@@ -310,7 +310,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       },
       {
         q: "My advisor wants changes to three slides. Do I start over?",
-        a: "No. Ask the AI to change each of those slides and the rest stay exactly as they were, or edit them yourself. For the version you'll present, download the editable PowerPoint, real text boxes and short speaker notes included; past 10 slides it takes a paid plan or the $9 option.",
+        a: "No. Ask the AI to change each of those slides and the rest stay exactly as they were, or edit them yourself. For the version you'll present, download the editable PowerPoint, real text boxes and short speaker notes included: the first 10 slides are free, and a longer deck in full takes a paid plan or the $9 option.",
       },
       {
         q: "What does one defense deck cost?",
@@ -800,7 +800,7 @@ export const PRESENTATIONS: PresentationPage[] = [
       },
       {
         q: "What file do I send the organizers?",
-        a: "Whatever they ask for: a PDF, an exact-look PowerPoint, an editable PowerPoint with real text boxes, or Google Slides. Downloads are free up to 10 slides, with a small badge; past that they take a paid plan (Starter at $7 a month, Pro at $29) or $9 once for that one deck.",
+        a: "Whatever they ask for: a PDF, an exact-look PowerPoint, an editable PowerPoint with real text boxes, or Google Slides. The first 10 slides download free, with a small badge; a longer deck in full takes a paid plan (Starter at $7 a month, Pro at $29) or $9 once for that one deck.",
       },
       {
         q: "Can I give the talk in another language?",

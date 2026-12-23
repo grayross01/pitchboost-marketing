@@ -14,12 +14,12 @@ export const MAKER_UI_PT: MakerUi = {
   "box": {
     "examplesLabel": "Ou comece por um destes",
     "sending": "Começando...",
-    "progress": "Leva cerca de dois minutos, e a apresentação aparece aqui em cima quando estiver pronta.",
+    "progress": "Leva cerca de um minuto, e a apresentação aparece aqui em cima quando estiver pronta.",
     "openFull": "Abrir em tela cheia",
     "linkLife": "O link funciona por 7 dias.",
-    "keep": "Guarde, edite, faça mais",
+    "keep": "Guardar esta apresentação",
     "another": "Fazer outra",
-    "keepNote": "Uma conta gratuita monta a versão completa na sua marca: sua primeira apresentação de cada mês é gratuita.",
+    "keepNote": "Conta gratuita, sem cartão. Edite, compartilhe e baixe até 10 slides em PowerPoint ou PDF.",
     "frameTitle": "Sua apresentação",
     "failed": "Não deu certo. Tente de novo daqui a um minuto, ou crie uma conta gratuita e faça por lá.",
     "unreachable": "Não conseguimos falar com o PitchBoost agora. Tente de novo daqui a um minuto.",
@@ -35,21 +35,20 @@ export const MAKERS_PT: MakerPage[] = [
     "slug": "ai-pitch-deck-generator",
     "family": "generator",
     "navLabel": "Gerador de pitch deck com IA",
-    "hubDesc": "Descreva a empresa, os números que você tem e quanto está captando. Receba um pitch deck para investidores em cerca de dois minutos, na ordem em que investidores leem. Sem conta.",
+    "hubDesc": "Descreva a empresa, os números que você tem e quanto está captando. Receba um pitch deck para investidores em cerca de um minuto, na ordem em que investidores leem. Sem conta.",
     "hubTag": "Para fundadores em captação",
     "metaTitle": "Gerador de pitch deck com IA grátis, sem cadastro | PitchBoost",
-    "metaDescription": "Descreva sua startup em poucas linhas e receba em uns dois minutos um pitch deck com problema, solução, mercado, tração, equipe e captação. Grátis, sem conta.",
-    "ogTitle": "Um pitch deck para investidores em cerca de dois minutos.",
+    "metaDescription": "Descreva sua startup em poucas linhas e receba em cerca de um minuto um pitch deck com problema, solução, mercado, tração, equipe e captação. Grátis, sem conta.",
+    "ogTitle": "Um pitch deck para investidores em cerca de um minuto.",
     "eyebrow": "Ferramenta grátis, sem cadastro",
     "heroHeadline": "Gerador de pitch deck com IA grátis: entra a sua startup, sai uma apresentação para investidores",
-    "heroSubhead": "Descreva a empresa, os números que você tem e quanto está captando. Ele monta a apresentação que os investidores esperam, na ordem em que eles esperam, em cerca de dois minutos. A captação em si continua por sua conta.",
+    "heroSubhead": "Descreva a empresa, os números que você tem e quanto está captando. Ele monta a apresentação que os investidores esperam, na ordem em que eles esperam, em cerca de um minuto. A captação em si continua por sua conta.",
     "box": {
       "label": "O que a empresa faz, e quanto você está captando?",
       "placeholder": "Ledgerly: software de contabilidade para clínicas odontológicas. 140 clínicas pagantes, $31k de receita mensal, crescendo 12% ao mês. Captando uma rodada seed de $1.5M para contratar dois engenheiros e abrir operação no Reino Unido.",
       "button": "Gerar meu pitch deck",
       "hint": "Use seus números reais: ele não inventa nenhum. Duas apresentações grátis por dia, sem conta.",
-      "kind": "Um pitch deck para investidores de uma startup em captação. 9 slides: capa, depois problema, solução, produto, mercado, tração, modelo de negócio, equipe e a captação (quanto e para quê). Escreva tudo em português do Brasil.",
-      "forLabel": "um pitch deck para investidores"
+      "kind": "Um pitch deck para investidores de uma startup em captação. 9 slides: capa, depois problema, solução, produto, mercado, tração, modelo de negócio, equipe e a captação (quanto e para quê). Escreva tudo em português do Brasil."
     },
     "examples": [
       "Brightloop: um app que transforma os áudios dos técnicos de campo em relatórios de serviço. 60 empresas de climatização pagam $400 por mês, crescendo 9% ao mês. Captando uma rodada seed de $2M para contratar o time de vendas.",
@@ -107,14 +106,14 @@ export const MAKERS_PT: MakerPage[] = [
         "body": "A apresentação abre em qualquer notebook ou celular e é apresentada direto do navegador. O link funciona por sete dias."
       },
       {
-        "title": "A versão completa quando você quiser",
-        "body": "Uma conta gratuita refaz a apresentação na sua marca a partir do seu site, permite editar qualquer slide e mostra quando o link foi aberto."
+        "title": "Fica com você",
+        "body": "Guarde a apresentação em uma conta gratuita para editar qualquer slide, colocá-la na sua marca a partir do seu site e ver quando o link foi aberto."
       }
     ],
     "faqs": [
       {
         "q": "O gerador de pitch deck é grátis mesmo?",
-        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de dois minutos, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
+        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de um minuto, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
       },
       {
         "q": "O que eu digito para ter um bom pitch deck?",
@@ -155,28 +154,27 @@ export const MAKERS_PT: MakerPage[] = [
         "label": "Já tem uma apresentação? Redesign de pitch deck"
       }
     ],
-    "ctaHeadline": "A apresentação leva dois minutos. Use o resto da semana nos números.",
+    "ctaHeadline": "A apresentação leva um minuto. Use o resto da semana nos números.",
     "updated": "2026-11-19"
   },
   {
     "slug": "ai-sales-pitch-generator",
     "family": "generator",
     "navLabel": "Gerador de pitch de vendas com IA",
-    "hubDesc": "Diga quem é o cliente e o que você vende. Em cerca de dois minutos, receba uma apresentação de vendas curta, montada em torno do problema desse comprador. Sem conta.",
+    "hubDesc": "Diga quem é o cliente e o que você vende. Em cerca de um minuto, receba uma apresentação de vendas curta, montada em torno do problema desse comprador. Sem conta.",
     "hubTag": "Para a reunião de quinta",
     "metaTitle": "Gerador de pitch de vendas com IA grátis, sem conta | PitchBoost",
-    "metaDescription": "Informe o cliente e o que vende: em cerca de dois minutos sai uma apresentação de vendas para ele, com problema, solução, provas e próximo passo. Grátis.",
-    "ogTitle": "Um pitch de vendas para este cliente, em dois minutos.",
+    "metaDescription": "Informe o cliente e o que vende: em cerca de um minuto sai uma apresentação de vendas para ele, com problema, solução, provas e próximo passo. Grátis.",
+    "ogTitle": "Um pitch de vendas para este cliente, em cerca de um minuto.",
     "eyebrow": "Ferramenta grátis, sem criar conta",
     "heroHeadline": "Gerador de pitch de vendas com IA grátis: uma apresentação para este cliente, não para clientes em geral",
-    "heroSubhead": "Diga com quem você vai se reunir e o que vende. Em cerca de dois minutos, ele monta um pitch curto em torno do problema dessa empresa, e a apresentação deixa de ser o motivo de o follow-up ficar para sexta.",
+    "heroSubhead": "Diga com quem você vai se reunir e o que vende. Em cerca de um minuto, ele monta um pitch curto em torno do problema dessa empresa, e a apresentação deixa de ser o motivo de o follow-up ficar para sexta.",
     "box": {
       "label": "Para quem é o pitch, e o que você está vendendo?",
       "placeholder": "Pitch para a Northwind Freight (transportadora regional, 80 caminhões) do nosso software de roteirização. A equipe de programação deles ainda planeja as rotas por telefone. Reduzimos em 12% a rodagem sem carga em duas frotas parecidas. A reunião é com o diretor de operações.",
       "button": "Gerar meu pitch de vendas",
       "hint": "Diga quem é o comprador e qual é o problema dele. Duas apresentações grátis por dia, sem conta.",
-      "kind": "Uma apresentação de pitch de vendas para um cliente específico, citado pelo nome. 7 slides: capa com o nome do cliente, depois a situação dele, o problema e quanto isso custa a ele, nossa solução, como funciona, provas, próximo passo. Escreva tudo em português do Brasil.",
-      "forLabel": "um pitch de vendas"
+      "kind": "Uma apresentação de pitch de vendas para um cliente específico, citado pelo nome. 7 slides: capa com o nome do cliente, depois a situação dele, o problema e quanto isso custa a ele, nossa solução, como funciona, provas, próximo passo. Escreva tudo em português do Brasil."
     },
     "examples": [
       "Pitch do nosso serviço de limpeza comercial para o Harbor Dental Group (6 clínicas). Hoje eles usam três empresas de limpeza diferentes. Oferecemos um contrato único, limpeza toda noite e uma auditoria mensal.",
@@ -233,7 +231,7 @@ export const MAKERS_PT: MakerPage[] = [
     "faqs": [
       {
         "q": "O gerador de pitch de vendas é grátis mesmo?",
-        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de dois minutos, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
+        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de um minuto, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
       },
       {
         "q": "O que faz uma apresentação de vendas funcionar?",
@@ -281,10 +279,10 @@ export const MAKERS_PT: MakerPage[] = [
     "slug": "ai-proposal-generator",
     "family": "generator",
     "navLabel": "Gerador de propostas com IA",
-    "hubDesc": "Diga quem é o cliente, qual é o trabalho e quanto custa. Receba a proposta como uma apresentação com design em cerca de dois minutos: escopo, cronograma, preço e próximos passos. Sem criar conta.",
+    "hubDesc": "Diga quem é o cliente, qual é o trabalho e quanto custa. Receba a proposta como uma apresentação com design em cerca de um minuto: escopo, cronograma, preço e próximos passos. Sem criar conta.",
     "hubTag": "Para agências e consultores",
     "metaTitle": "Gerador de propostas com IA grátis, sem cadastro | PitchBoost",
-    "metaDescription": "Descreva o cliente, o trabalho e o preço e receba a proposta como apresentação em cerca de dois minutos: o que você entendeu, abordagem, escopo, prazo. Grátis.",
+    "metaDescription": "Descreva o cliente, o trabalho e o preço e receba a proposta como apresentação em cerca de um minuto: o que você entendeu, abordagem, escopo, prazo. Grátis.",
     "ogTitle": "A proposta, numa apresentação que o cliente vai abrir.",
     "eyebrow": "Ferramenta grátis, sem cadastro",
     "heroHeadline": "Gerador de propostas com IA grátis: a proposta numa apresentação que o cliente vai mesmo abrir",
@@ -294,8 +292,7 @@ export const MAKERS_PT: MakerPage[] = [
       "placeholder": "Proposta para a Marlow & Finch, rede de padarias com 12 lojas: refazer o site de pedidos online. Três fases em 10 semanas: pesquisa, design, desenvolvimento. Preço fechado de $48,000. Eles querem lançar antes das festas de fim de ano.",
       "button": "Gerar minha proposta",
       "hint": "Inclua o escopo e o preço que devem aparecer. Duas apresentações grátis por dia, sem criar conta.",
-      "kind": "Uma proposta para cliente em formato de apresentação, em português do Brasil. 9 slides: capa, depois o que entendemos, objetivos, nossa abordagem, escopo e entregas, cronograma, por que nós, investimento, próximos passos. Mostre um preço só se ele for informado abaixo; sem preço informado, deixe de fora o slide de investimento.",
-      "forLabel": "uma proposta para cliente"
+      "kind": "Uma proposta para cliente em formato de apresentação, em português do Brasil. 9 slides: capa, depois o que entendemos, objetivos, nossa abordagem, escopo e entregas, cronograma, por que nós, investimento, próximos passos. Mostre um preço só se ele for informado abaixo; sem preço informado, deixe de fora o slide de investimento."
     },
     "examples": [
       "Proposta para a Castell Property Group de gestão de redes sociais por 6 meses: 12 posts por mês e um relatório mensal, $3,500 por mês, começando em janeiro.",
@@ -360,7 +357,7 @@ export const MAKERS_PT: MakerPage[] = [
     "faqs": [
       {
         "q": "O gerador de propostas é grátis mesmo?",
-        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de dois minutos, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
+        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de um minuto, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
       },
       {
         "q": "O que incluir para sair uma boa proposta?",
@@ -408,21 +405,20 @@ export const MAKERS_PT: MakerPage[] = [
     "slug": "ai-qbr-generator",
     "family": "generator",
     "navLabel": "Gerador de QBR com IA",
-    "hubDesc": "Informe o cliente, as metas combinadas e os números do trimestre. Receba uma apresentação de QBR em uns dois minutos, slide desconfortável incluído. Sem conta.",
+    "hubDesc": "Informe o cliente, as metas combinadas e os números do trimestre. Receba uma apresentação de QBR em cerca de um minuto, slide desconfortável incluído. Sem conta.",
     "hubTag": "Para times de customer success",
     "metaTitle": "Gerador de QBR com IA grátis: revisão trimestral | PitchBoost",
-    "metaDescription": "Informe o cliente e os números do trimestre e receba os slides do QBR em uns dois minutos: metas, resultados, o que deu errado e o plano do próximo. Grátis.",
-    "ogTitle": "A apresentação de QBR em uns dois minutos.",
+    "metaDescription": "Informe o cliente e os números do trimestre e receba os slides do QBR em cerca de um minuto: metas, resultados, o que deu errado e o plano do próximo. Grátis.",
+    "ogTitle": "A apresentação de QBR em cerca de um minuto.",
     "eyebrow": "Ferramenta grátis, sem cadastro",
     "heroHeadline": "Gerador de QBR com IA grátis: a revisão trimestral de negócios sem sacrificar o fim de semana",
-    "heroSubhead": "Informe o cliente, as metas que vocês combinaram e quais foram os números do trimestre. Ele monta a revisão na ordem em que o cliente quer ouvir, em uns dois minutos. Falar o slide desconfortável em voz alta continua sendo com você.",
+    "heroSubhead": "Informe o cliente, as metas que vocês combinaram e quais foram os números do trimestre. Ele monta a revisão na ordem em que o cliente quer ouvir, em cerca de um minuto. Falar o slide desconfortável em voz alta continua sendo com você.",
     "box": {
       "label": "Qual cliente, qual trimestre e o que aconteceu?",
       "placeholder": "Revisão do Q3 da Alder Hotels. Meta: check-in mais rápido. Resultados: check-in médio caiu de 4,2 para 2,9 minutos, 14 de 18 hotéis no ar, 6 chamados de suporte (2 ainda abertos). Não entregue: a integração com o programa de fidelidade ficou para novembro. Próximo trimestre: os últimos 4 hotéis e o programa de fidelidade no ar. A renovação é em janeiro.",
       "button": "Gerar meu QBR",
       "hint": "Informe as metas e os números reais do trimestre: ele não acrescenta nenhum. Duas apresentações grátis por dia, sem conta.",
-      "kind": "Apresentação de revisão trimestral de negócios (QBR) para um cliente específico, em português do Brasil. 8 slides: capa com o nome do cliente e o trimestre; resumo executivo; metas do cliente; resultados em relação a essas metas; adoção e uso; o que não deu certo e o que estamos fazendo a respeito; recomendações; metas e plano do próximo trimestre.",
-      "forLabel": "uma revisão trimestral de negócios"
+      "kind": "Apresentação de revisão trimestral de negócios (QBR) para um cliente específico, em português do Brasil. 8 slides: capa com o nome do cliente e o trimestre; resumo executivo; metas do cliente; resultados em relação a essas metas; adoção e uso; o que não deu certo e o que estamos fazendo a respeito; recomendações; metas e plano do próximo trimestre."
     },
     "examples": [
       "QBR da Northwind Freight, Q2. Meta deles: menos quilômetros rodados vazios. O planejamento de rotas está no ar nos 80 caminhões. Quilometragem vazia caiu de 18% para 14%. 9 de 11 despachantes usam todo dia. Duas quedas em maio, ambas com menos de uma hora. Próximo passo: piloto do app para motoristas. O contrato renova em setembro.",
@@ -483,7 +479,7 @@ export const MAKERS_PT: MakerPage[] = [
     "faqs": [
       {
         "q": "O gerador de QBR é mesmo grátis?",
-        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de dois minutos, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
+        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de um minuto, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
       },
       {
         "q": "O que uma apresentação de QBR deve ter?",
@@ -531,21 +527,20 @@ export const MAKERS_PT: MakerPage[] = [
     "slug": "ai-board-deck-generator",
     "family": "generator",
     "navLabel": "Gerador de apresentação para o conselho com IA",
-    "hubDesc": "Informe o trimestre contra o plano, a posição de caixa e as decisões de que você precisa. Receba uma apresentação para a reunião do conselho em uns dois minutos, com os pedidos no início. Sem conta.",
+    "hubDesc": "Informe o trimestre contra o plano, a posição de caixa e as decisões de que você precisa. Receba uma apresentação para a reunião do conselho em cerca de um minuto, com os pedidos no início. Sem conta.",
     "hubTag": "Para o próximo conselho",
     "metaTitle": "Apresentação para o conselho com IA grátis | PitchBoost",
-    "metaDescription": "Informe o trimestre contra o plano, o caixa e as decisões a tomar. Receba a apresentação para o conselho em uns dois minutos, com os pedidos no início. Grátis.",
+    "metaDescription": "Informe o trimestre contra o plano, o caixa e as decisões a tomar. Receba a apresentação para o conselho em cerca de um minuto, com pedidos no início. Grátis.",
     "ogTitle": "A apresentação para o conselho, com os pedidos no início.",
     "eyebrow": "Ferramenta grátis, sem criar conta",
     "heroHeadline": "Gerador grátis de apresentação para o conselho com IA: a reunião do conselho, com as decisões no início",
-    "heroSubhead": "Conte como foi o trimestre em relação ao plano, como está o caixa e o que você precisa que o conselho decida. Em uns dois minutos, ele monta uma apresentação que os conselheiros conseguem ler no celular na véspera. A má notícia ainda precisa vir de você.",
+    "heroSubhead": "Conte como foi o trimestre em relação ao plano, como está o caixa e o que você precisa que o conselho decida. Em cerca de um minuto, ele monta uma apresentação que os conselheiros conseguem ler no celular na véspera. A má notícia ainda precisa vir de você.",
     "box": {
       "label": "Como foi o trimestre, e o que você precisa do conselho?",
       "placeholder": "Reunião do conselho do 3º trimestre da Ledgerly. Receita de $412k contra um plano de $450k. 163 clínicas, eram 140. Churn de 2,1%. Caixa de $1.9M, 14 meses de runway. O lançamento no Reino Unido atrasou para janeiro. Decisões: aprovar duas contratações em vendas e uma linha de venture debt de $500k.",
       "button": "Gerar minha apresentação para o conselho",
       "hint": "Informe o realizado e o plano: ele não acrescenta números. Duas apresentações grátis por dia, sem conta.",
-      "kind": "Uma apresentação para a reunião do conselho de administração de uma empresa. 8 slides: capa com a empresa e a reunião, depois resumo executivo, decisões solicitadas, indicadores-chave contra o plano, finanças (só os números informados), o que foi bem e o que não foi, iniciativas-chave, riscos e onde precisamos de ajuda.",
-      "forLabel": "uma apresentação para a reunião do conselho"
+      "kind": "Uma apresentação para a reunião do conselho de administração de uma empresa. 8 slides: capa com a empresa e a reunião, depois resumo executivo, decisões solicitadas, indicadores-chave contra o plano, finanças (só os números informados), o que foi bem e o que não foi, iniciativas-chave, riscos e onde precisamos de ajuda."
     },
     "examples": [
       "Apresentação para o conselho da Brightloop, 2º trimestre: 74 empresas de ar-condicionado e climatização pagando, o plano era 80. Receita mensal de $29.6k, crescendo 9% ao mês. Caixa de $1.4M, 16 meses de runway. Um concorrente baixou os preços em maio. Decisões: aprovar o piloto em hidráulica e a contratação de um head de vendas.",
@@ -606,7 +601,7 @@ export const MAKERS_PT: MakerPage[] = [
     "faqs": [
       {
         "q": "O gerador de apresentação para o conselho é grátis mesmo?",
-        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de dois minutos, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
+        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de um minuto, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
       },
       {
         "q": "O que uma apresentação para o conselho deve ter?",
@@ -654,21 +649,20 @@ export const MAKERS_PT: MakerPage[] = [
     "slug": "text-to-presentation",
     "family": "converter",
     "navLabel": "Texto para apresentação",
-    "hubDesc": "Cole anotações, um roteiro ou alguns parágrafos e receba slides com design em cerca de dois minutos, um ponto por slide. Sem conta.",
+    "hubDesc": "Cole anotações, um roteiro ou alguns parágrafos e receba slides com design em cerca de um minuto, um ponto por slide. Sem conta.",
     "hubTag": "Tem anotações e uma reunião?",
     "metaTitle": "Texto para apresentação: anotações em slides com IA | PitchBoost",
-    "metaDescription": "Cole texto, anotações ou um roteiro e receba uma apresentação pronta em uns dois minutos. Grátis, sem conta, qualquer idioma. Textos longos com conta gratuita.",
+    "metaDescription": "Cole texto, anotações ou roteiro e receba uma apresentação pronta em cerca de um minuto. Grátis, sem conta, qualquer idioma. Textos longos com conta gratuita.",
     "ogTitle": "Cole as anotações. Receba os slides.",
     "eyebrow": "Ferramenta gratuita, sem criar conta",
     "heroHeadline": "Texto para apresentação: cole as anotações, receba os slides",
-    "heroSubhead": "Anotações de reunião, um roteiro, um capítulo, aquele e-mail que virou plano. Cole aqui e ele volta em slides numa ordem que faz sentido, um ponto por slide, em cerca de dois minutos.",
+    "heroSubhead": "Anotações de reunião, um roteiro, um capítulo, aquele e-mail que virou plano. Cole aqui e ele volta em slides numa ordem que faz sentido, um ponto por slide, em cerca de um minuto.",
     "box": {
       "label": "Cole seu texto, anotações ou roteiro",
       "placeholder": "Revisão do varejo no 3º trimestre. Vendas 8% acima do ano passado, puxadas pelas duas lojas novas. Pedidos online estáveis. Devoluções subiram de 4% para 6% depois da mudança na grade de tamanhos. Rotatividade da equipe caiu. Precisamos decidir: estender o horário de fim de semana nas três lojas mais movimentadas?",
       "button": "Transformar em slides",
-      "hint": "Até 1.000 caracteres aqui. Textos mais longos e arquivos PDF com uma conta gratuita. Duas apresentações grátis por dia.",
-      "kind": "",
-      "forLabel": "uma apresentação a partir das minhas anotações"
+      "hint": "Até 10.000 caracteres aqui. Textos mais longos e arquivos PDF com uma conta gratuita. Duas apresentações grátis por dia.",
+      "kind": ""
     },
     "examples": [
       "Anotações de aula: fotossíntese. A fase clara acontece nos tilacoides e produz ATP e NADPH. O ciclo de Calvin usa esses dois para fixar o gás carbônico em açúcar. O que limita: luz, CO2, temperatura. Para biologia do 9º ano.",
@@ -711,21 +705,21 @@ export const MAKERS_PT: MakerPage[] = [
       },
       {
         "title": "Um parágrafo ou um capítulo",
-        "body": "Até 1.000 caracteres aqui, sem conta. Até 50.000, cerca de 8.000 palavras, com uma conta gratuita."
+        "body": "Até 10.000 caracteres aqui, sem conta, cerca de 1.600 palavras. Até 50.000, cerca de 8.000 palavras, com uma conta gratuita."
       }
     ],
     "faqs": [
       {
         "q": "Como transformar um texto em apresentação com IA?",
-        "a": "Cole o texto na caixa e clique no botão. O PitchBoost lê o texto, identifica se é uma aula, um relatório, uma palestra ou um pitch, e monta os slides nessa ordem, um ponto por slide. Leva cerca de dois minutos."
+        "a": "Cole o texto na caixa e clique no botão. O PitchBoost lê o texto, identifica se é uma aula, um relatório, uma palestra ou um pitch, e monta os slides nessa ordem, um ponto por slide. Leva cerca de um minuto."
       },
       {
         "q": "É grátis mesmo?",
-        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de dois minutos, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
+        "a": "Sim. Digite algumas linhas e uma apresentação já com design aparece em cerca de um minuto, em um link que você abre em qualquer lugar. Sem conta, sem e-mail, sem cartão. Cada conexão tem direito a duas por dia, e a apresentação leva um pequeno crédito do PitchBoost."
       },
       {
         "q": "Quanto texto posso colar?",
-        "a": "1.000 caracteres na ferramenta gratuita, cerca de três parágrafos. Uma conta gratuita aceita até 50.000 caracteres, cerca de 8.000 palavras, e também lê PDF."
+        "a": "10.000 caracteres na ferramenta gratuita, cerca de 1.600 palavras. Uma conta gratuita aceita até 50.000 caracteres, cerca de 8.000 palavras, e também lê PDF."
       },
       {
         "q": "Dá para converter um documento do Word?",
@@ -762,7 +756,7 @@ export const MAKERS_PT: MakerPage[] = [
         "label": "Comece por um tema: o criador de apresentações com IA"
       }
     ],
-    "ctaHeadline": "A parte de pensar já foi. Os slides estão a dois minutos.",
+    "ctaHeadline": "A parte de pensar já foi. Os slides estão a um minuto.",
     "updated": "2026-11-19"
   },
   {
@@ -781,9 +775,8 @@ export const MAKERS_PT: MakerPage[] = [
       "label": "Cole um trecho do seu PDF",
       "placeholder": "Cole uma ou duas páginas do PDF: o resumo, os resultados, as recomendações. Por exemplo: Pesquisa com clientes 2026. 1.240 respostas. A satisfação subiu de 71% para 78%. Prazo de entrega é a principal reclamação (34% dos comentários). Recomendação: um segundo centro de distribuição no norte.",
       "button": "Transformar em slides",
-      "hint": "Até 1.000 caracteres aqui, para ver o que ele faz. O PDF inteiro: conta gratuita. Duas apresentações grátis por dia.",
-      "kind": "",
-      "forLabel": "uma apresentação a partir de um PDF"
+      "hint": "Até 10.000 caracteres aqui, para ver o que ele faz. O PDF inteiro: conta gratuita. Duas apresentações grátis por dia.",
+      "kind": ""
     },
     "upload": {
       "button": "Envie seu PDF",

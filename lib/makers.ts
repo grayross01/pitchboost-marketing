@@ -40,7 +40,6 @@ export interface MakerPage {
     button: string;
     hint: string;              // one line under the box
     kind: string;              // sent beside what is typed, as `shape`; "" sends the text alone
-    forLabel: string;          // what the app is told it is making when the deck is kept
   };
   /** Only for a page whose real job needs a file: the first button goes to the upload screen. */
   upload?: { button: string; note: string; tryLabel: string };
@@ -59,7 +58,7 @@ export interface MakerPage {
 export const MAKERS_UPDATED = "2026-11-19";
 
 const FREE_ANSWER =
-  "Yes. Type a few lines and a designed deck appears in about two minutes, at a link you can open anywhere. No account, no email, no card. Each connection gets two a day, and the deck carries a small PitchBoost credit.";
+  "Yes. Type a few lines and a designed deck appears in about a minute, at a link you can open anywhere. No account, no email, no card. Each connection gets two a day, and the deck carries a small PitchBoost credit.";
 const DOWNLOAD_ANSWER =
   "Not from the free tool. Keep the deck by signing up, then download it as PowerPoint, PDF or Google Slides: free up to 10 slides, with a small PitchBoost badge.";
 
@@ -68,16 +67,16 @@ export const MAKERS: MakerPage[] = [
     slug: "ai-pitch-deck-generator",
     family: "generator",
     navLabel: "AI pitch deck generator",
-    hubDesc: "Describe the company, the numbers you have and what you are raising. Get an investor pitch deck in about two minutes, in the order investors read one. No account.",
+    hubDesc: "Describe the company, the numbers you have and what you are raising. Get an investor pitch deck in about a minute, in the order investors read one. No account.",
     hubTag: "For founders raising money",
     metaTitle: "Free AI Pitch Deck Generator, No Sign-Up | PitchBoost",
     metaDescription:
-      "Describe your startup in a few lines and get an investor pitch deck in about two minutes: problem, solution, market, traction, team, the ask. Free, no account.",
-    ogTitle: "An investor pitch deck in about two minutes.",
+      "Describe your startup in a few lines and get an investor pitch deck in about a minute: problem, solution, market, traction, team, the ask. Free, no account.",
+    ogTitle: "An investor pitch deck in about a minute.",
     eyebrow: "Free tool, no sign-up",
     heroHeadline: "Free AI pitch deck generator: your startup in, an investor deck out",
     heroSubhead:
-      "Describe the company, the numbers you have and what you are raising. It builds the deck investors expect, in the order they expect it, in about two minutes. The fundraising itself is still on you.",
+      "Describe the company, the numbers you have and what you are raising. It builds the deck investors expect, in the order they expect it, in about a minute. The fundraising itself is still on you.",
     box: {
       label: "What does the company do, and what are you raising?",
       placeholder:
@@ -85,7 +84,6 @@ export const MAKERS: MakerPage[] = [
       button: "Generate my pitch deck",
       hint: "Give it your real numbers: it will not make any up. Two free decks a day, no account.",
       kind: "An investor pitch deck for a startup raising money. 9 slides: a cover, then problem, solution, product, market, traction, business model, team, the ask.",
-      forLabel: "an investor pitch deck",
     },
     examples: [
       "Brightloop: an app that turns field technicians' voice notes into job reports. 60 HVAC companies pay $400 a month, growing 9% a month. Raising a $2M seed for sales hires.",
@@ -109,7 +107,7 @@ export const MAKERS: MakerPage[] = [
       { title: "The order investors expect", body: "Problem to ask, one idea a slide. An investor who has to hunt for the ask assumes you have not decided on one." },
       { title: "Your numbers, not invented ones", body: "It uses the figures you type and adds none. A made-up market size is worse than an honest gap, and investors check." },
       { title: "A link you can send", body: "The deck opens on any laptop or phone and presents from the browser. The link works for seven days." },
-      { title: "The full version when you want it", body: "A free account rebuilds it in your brand from your website, lets you edit any slide, and shows you when the link is opened." },
+      { title: "Yours to keep", body: "Keep the deck in a free account to edit any slide, put it in your brand from your website, and see when the link is opened." },
     ],
     faqs: [
       { q: "Is the pitch deck generator really free?", a: FREE_ANSWER },
@@ -137,7 +135,7 @@ export const MAKERS: MakerPage[] = [
       { href: "/blog/best-ai-pitch-deck-generators", label: "AI pitch deck generators compared" },
       { href: "/redesign/investor-deck-redesign", label: "Already have a deck? Investor deck redesign" },
     ],
-    ctaHeadline: "The deck takes two minutes. Spend the rest of the week on the numbers.",
+    ctaHeadline: "The deck takes a minute. Spend the rest of the week on the numbers.",
     updated: "2026-11-19",
   },
 
@@ -145,16 +143,16 @@ export const MAKERS: MakerPage[] = [
     slug: "ai-sales-pitch-generator",
     family: "generator",
     navLabel: "AI sales pitch generator",
-    hubDesc: "Name the prospect and what you sell. Get a short sales pitch deck built around that one buyer's problem, in about two minutes. No account.",
+    hubDesc: "Name the prospect and what you sell. Get a short sales pitch deck built around that one buyer's problem, in about a minute. No account.",
     hubTag: "For Thursday's meeting",
     metaTitle: "Free AI Sales Pitch Generator, No Sign-Up | PitchBoost",
     metaDescription:
-      "Name the prospect and what you sell and get a sales pitch deck built for that buyer in about two minutes: their problem, your fix, proof and a next step. Free.",
-    ogTitle: "A sales pitch for this prospect, in two minutes.",
+      "Name the prospect and what you sell and get a sales pitch deck built for that buyer in about a minute: their problem, your fix, proof and a next step. Free.",
+    ogTitle: "A sales pitch for this prospect, in about a minute.",
     eyebrow: "Free tool, no sign-up",
     heroHeadline: "Free AI sales pitch generator: a deck for this prospect, not for prospects in general",
     heroSubhead:
-      "Say who you are meeting and what you sell. It builds a short pitch around their problem in about two minutes, so the deck stops being the reason the follow-up slips to Friday.",
+      "Say who you are meeting and what you sell. It builds a short pitch around their problem in about a minute, so the deck stops being the reason the follow-up slips to Friday.",
     box: {
       label: "Who are you pitching, and what are you selling?",
       placeholder:
@@ -162,7 +160,6 @@ export const MAKERS: MakerPage[] = [
       button: "Generate my sales pitch",
       hint: "Name the buyer and their problem. Two free decks a day, no account.",
       kind: "A sales pitch deck for one named prospect. 7 slides: a cover that names the prospect, then their situation, the problem and what it costs them, our solution, how it works, proof, next step.",
-      forLabel: "a sales pitch",
     },
     examples: [
       "Pitch our commercial cleaning service to Harbor Dental Group (6 clinics). They use three different cleaners today. We offer one contract, nightly service and a monthly audit.",
@@ -220,11 +217,11 @@ export const MAKERS: MakerPage[] = [
     slug: "ai-proposal-generator",
     family: "generator",
     navLabel: "AI proposal generator",
-    hubDesc: "Say who the client is, what the work is and what it costs. Get the proposal as a designed deck in about two minutes: scope, timeline, price and next steps. No account.",
+    hubDesc: "Say who the client is, what the work is and what it costs. Get the proposal as a designed deck in about a minute: scope, timeline, price and next steps. No account.",
     hubTag: "For agencies and consultants",
     metaTitle: "Free AI Proposal Generator, No Sign-Up | PitchBoost",
     metaDescription:
-      "Describe the client, the work and the price and get a proposal as a designed deck in about two minutes: what you understood, approach, scope, timeline. Free.",
+      "Describe the client, the work and the price and get a proposal as a designed deck in about a minute: what you understood, approach, scope, timeline. Free.",
     ogTitle: "The proposal, as a deck the client will open.",
     eyebrow: "Free tool, no sign-up",
     heroHeadline: "Free AI proposal generator: the proposal, as a deck the client will actually open",
@@ -237,7 +234,6 @@ export const MAKERS: MakerPage[] = [
       button: "Generate my proposal",
       hint: "Include the scope and the price you want shown. Two free decks a day, no account.",
       kind: "A client proposal as a slide deck. 9 slides: a cover, then what we understood, objectives, our approach, scope and deliverables, timeline, why us, investment, next steps. Show a price only if one is given below; with no price given, leave the investment slide out.",
-      forLabel: "a client proposal",
     },
     examples: [
       "Proposal to Castell Property Group for a 6-month social media retainer: 12 posts a month and a monthly report, $3,500 a month, starting in January.",
@@ -297,16 +293,16 @@ export const MAKERS: MakerPage[] = [
     slug: "ai-qbr-generator",
     family: "generator",
     navLabel: "AI QBR generator",
-    hubDesc: "Name the customer, the goals you agreed and the quarter's numbers. Get a quarterly business review deck in about two minutes, awkward slide included. No account.",
+    hubDesc: "Name the customer, the goals you agreed and the quarter's numbers. Get a quarterly business review deck in about a minute, awkward slide included. No account.",
     hubTag: "For customer success teams",
     metaTitle: "Free AI QBR Generator: Quarterly Business Reviews | PitchBoost",
     metaDescription:
-      "Name the customer and the quarter's numbers and get a QBR deck in about two minutes: their goals, results, what went wrong and next quarter's plan. Free.",
-    ogTitle: "The QBR deck, in about two minutes.",
+      "Name the customer and the quarter's numbers and get a QBR deck in about a minute: their goals, results, what went wrong and next quarter's plan. Free.",
+    ogTitle: "The QBR deck, in about a minute.",
     eyebrow: "Free tool, no sign-up",
     heroHeadline: "Free AI QBR generator: the quarterly business review, without the lost weekend",
     heroSubhead:
-      "Name the customer, the goals you agreed and what the quarter's numbers were. It builds the review in the order a customer wants to hear it, in about two minutes. Saying the awkward slide out loud is still your job.",
+      "Name the customer, the goals you agreed and what the quarter's numbers were. It builds the review in the order a customer wants to hear it, in about a minute. Saying the awkward slide out loud is still your job.",
     box: {
       label: "Which customer, which quarter, and what happened?",
       placeholder:
@@ -314,7 +310,6 @@ export const MAKERS: MakerPage[] = [
       button: "Generate my QBR",
       hint: "Give it the goals and the quarter's real numbers: it adds none. Two free decks a day, no account.",
       kind: "A quarterly business review (QBR) deck for one named customer. 8 slides: a cover that names the customer and the quarter, then executive summary, their goals, results against those goals, adoption and usage, what did not go well and what we are doing about it, recommendations, next quarter's goals and plan.",
-      forLabel: "a quarterly business review",
     },
     examples: [
       "QBR for Northwind Freight, Q2. Their goal: fewer empty miles. Route planning is live on all 80 trucks. Empty miles down from 18% to 14%. 9 of 11 dispatchers use it daily. Two outages in May, both under an hour. Next: the driver app pilot. The contract renews in September.",
@@ -376,16 +371,16 @@ export const MAKERS: MakerPage[] = [
     slug: "ai-board-deck-generator",
     family: "generator",
     navLabel: "AI board deck generator",
-    hubDesc: "Give it the quarter against plan, the cash position and the decisions you need. Get a board meeting deck in about two minutes, with the asks up front. No account.",
+    hubDesc: "Give it the quarter against plan, the cash position and the decisions you need. Get a board meeting deck in about a minute, with the asks up front. No account.",
     hubTag: "For the next board meeting",
     metaTitle: "Free AI Board Deck Generator for Board Meetings | PitchBoost",
     metaDescription:
-      "Give it the quarter against plan, your cash and the decisions you need and get a board meeting deck in about two minutes. Asks up front. Free, no account.",
+      "Give it the quarter against plan, your cash and the decisions you need and get a board meeting deck in about a minute. Asks up front. Free, no account.",
     ogTitle: "The board deck, with the asks up front.",
     eyebrow: "Free tool, no sign-up",
     heroHeadline: "Free AI board deck generator: the board meeting deck, with the decisions up front",
     heroSubhead:
-      "Give it how the quarter went against plan, where the cash stands and what you need the board to decide. It builds a deck directors can read on a phone the night before, in about two minutes. The bad news still has to come from you.",
+      "Give it how the quarter went against plan, where the cash stands and what you need the board to decide. It builds a deck directors can read on a phone the night before, in about a minute. The bad news still has to come from you.",
     box: {
       label: "How did the quarter go, and what do you need from the board?",
       placeholder:
@@ -393,7 +388,6 @@ export const MAKERS: MakerPage[] = [
       button: "Generate my board deck",
       hint: "Give it actuals and plan: it adds no figures. Two free decks a day, no account.",
       kind: "A board meeting deck for a company's board of directors. 8 slides: a cover with the company and the meeting, then executive summary, decisions requested, key metrics against plan, financials (only the figures given), what went well and what did not, key initiatives, risks and where we need help.",
-      forLabel: "a board meeting deck",
     },
     examples: [
       "Board deck for Brightloop, Q2: 74 HVAC companies paying, plan was 80. Monthly revenue $29.6k, up 9% a month. Cash $1.4M, 16 months of runway. A competitor cut prices in May. Decisions: approve the plumbing pilot and the head of sales hire.",
@@ -455,24 +449,23 @@ export const MAKERS: MakerPage[] = [
     slug: "text-to-presentation",
     family: "converter",
     navLabel: "Text to presentation",
-    hubDesc: "Paste notes, an outline or a few paragraphs and get designed slides in about two minutes, one point a slide. No account.",
+    hubDesc: "Paste notes, an outline or a few paragraphs and get designed slides in about a minute, one point a slide. No account.",
     hubTag: "For anyone with notes and a meeting",
     metaTitle: "Text to Presentation: Turn Notes into Slides with AI | PitchBoost",
     metaDescription:
-      "Paste text, notes or an outline and get a designed presentation in about two minutes. Free, no account, any language. Long documents with a free account.",
+      "Paste text, notes or an outline and get a designed presentation in about a minute. Free, no account, any language. Long documents with a free account.",
     ogTitle: "Paste the notes. Get the slides.",
     eyebrow: "Free tool, no sign-up",
     heroHeadline: "Text to presentation: paste the notes, get the slides",
     heroSubhead:
-      "Meeting notes, an outline, a chapter, the email that turned into a plan. Paste it in and it comes back as slides in a sensible order, one point a slide, in about two minutes.",
+      "Meeting notes, an outline, a chapter, the email that turned into a plan. Paste it in and it comes back as slides in a sensible order, one point a slide, in about a minute.",
     box: {
       label: "Paste your text, notes or outline",
       placeholder:
         "Q3 retail review. Sales up 8% on last year, driven by the two new stores. Online orders flat. Returns up from 4% to 6% after the sizing change. Staff turnover down. Decision needed: extend weekend hours at the three busiest stores?",
       button: "Turn it into slides",
-      hint: "Up to 1,000 characters here. Longer text and PDF files with a free account. Two free decks a day.",
+      hint: "Up to 10,000 characters here. Longer text and PDF files with a free account. Two free decks a day.",
       kind: "",
-      forLabel: "a presentation from my notes",
     },
     examples: [
       "Lesson notes: photosynthesis. Light reactions happen in the thylakoids and make ATP and NADPH. The Calvin cycle uses them to fix carbon dioxide into sugar. What limits it: light, CO2, temperature. For 9th grade biology.",
@@ -492,17 +485,17 @@ export const MAKERS: MakerPage[] = [
       { title: "Your content, in order", body: "It reorganizes and trims what you pasted. It does not pad your notes with facts you never gave it." },
       { title: "Numbers left alone", body: "Figures in your text stay as you wrote them. Rounding 3.1% to 3% is your decision, not the tool's." },
       { title: "Any language", body: "Paste in Spanish, Arabic or Vietnamese and the slides come back in it, right-to-left scripts included." },
-      { title: "A paragraph or a chapter", body: "Up to 1,000 characters here without an account. Up to 50,000, about 8,000 words, with a free one." },
+      { title: "A paragraph or a chapter", body: "Up to 10,000 characters here without an account, about 1,600 words. Up to 50,000, about 8,000 words, with a free one." },
     ],
     faqs: [
       {
         q: "How do I turn text into a presentation with AI?",
-        a: "Paste the text into the box and press the button. PitchBoost reads it, works out whether it is a lesson, a report, a talk or a pitch, and builds slides in that order, one point a slide. It takes about two minutes.",
+        a: "Paste the text into the box and press the button. PitchBoost reads it, works out whether it is a lesson, a report, a talk or a pitch, and builds slides in that order, one point a slide. It takes about a minute.",
       },
       { q: "Is it really free?", a: FREE_ANSWER },
       {
         q: "How much text can I paste?",
-        a: "1,000 characters in the free tool, about three paragraphs. A free account takes up to 50,000 characters, about 8,000 words, and can read a PDF as well.",
+        a: "10,000 characters in the free tool, about 1,600 words. A free account takes up to 50,000 characters, about 8,000 words, and can read a PDF as well.",
       },
       {
         q: "Can I convert a Word document?",
@@ -524,7 +517,7 @@ export const MAKERS: MakerPage[] = [
       { href: "/tools/pdf-to-presentation", label: "Have a PDF instead? PDF to presentation" },
       { href: "/ai-presentation-maker", label: "Start from a topic: the AI presentation maker" },
     ],
-    ctaHeadline: "The thinking is done. The slides are two minutes away.",
+    ctaHeadline: "The thinking is done. The slides are a minute away.",
     updated: "2026-11-19",
   },
 
@@ -547,9 +540,8 @@ export const MAKERS: MakerPage[] = [
       placeholder:
         "Paste a page or two from the PDF: the summary, the findings, the recommendations. For example: Customer survey 2026. 1,240 responses. Satisfaction rose from 71% to 78%. Delivery times are the top complaint (34% of comments). Recommendation: a second depot in the north.",
       button: "Turn it into slides",
-      hint: "Up to 1,000 characters here, to see what it does. The whole PDF: free account. Two free decks a day.",
+      hint: "Up to 10,000 characters here, to see what it does. The whole PDF: free account. Two free decks a day.",
       kind: "",
-      forLabel: "a presentation from a PDF",
     },
     upload: {
       button: "Upload your PDF",

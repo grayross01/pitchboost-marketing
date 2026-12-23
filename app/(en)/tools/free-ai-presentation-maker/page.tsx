@@ -9,7 +9,7 @@ const inSentence = (label: string) => (/^(AI|PDF)\b/.test(label) ? label : label
 
 const TITLE = "Free AI Presentation Maker, No Sign-Up | PitchBoost";
 const DESCRIPTION =
-  "Type what your presentation is about and get a designed deck in about two minutes, free and with no account. Keep it in a free account to download the PowerPoint. Any language.";
+  "Type what your presentation is about and get a designed deck in about a minute, free and with no account. Keep it in a free account to download the PowerPoint. Any language.";
 const URL = "https://pitchboost.ai/tools/free-ai-presentation-maker";
 
 export const metadata: Metadata = {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: "Is it really free, with no sign-up?",
-    a: "Yes. Type what the presentation is about and a designed deck appears in about two minutes, hosted at a link you can open anywhere. No account, no email, no card. Each connection gets two a day, and the deck carries a small PitchBoost credit.",
+    a: "Yes. Type what the presentation is about and a designed deck appears in about a minute, hosted at a link you can open anywhere. No account, no email, no card. Each connection gets two a day, and the deck carries a small PitchBoost credit.",
   },
   {
     q: "How is this different from making it with an account?",
@@ -30,7 +30,7 @@ const FAQ = [
   },
   {
     q: "How long does the link work?",
-    a: "Seven days. Sign up from the deck's own banner to keep it in your account, where you can edit it, share it and see who opened it.",
+    a: "Seven days. Press Keep this deck and sign up, and it stays in your account, where you can edit it, share it and see who opened it.",
   },
   {
     q: "Can I download it as PowerPoint?",
@@ -88,7 +88,7 @@ export default function FreePresentationMakerPage() {
             Make a presentation free. No account, no card, no catch you need to read twice.
           </h1>
           <p style={{ color: "var(--ds-text-light)", fontSize: "1.1rem", maxWidth: 640, margin: "0 auto", lineHeight: 1.7 }}>
-            Say what it is about and who it is for. A designed deck appears in about two minutes, shaped for the job: a lesson, a report, a talk or a pitch.
+            Say what it is about and who it is for. A designed deck appears in about a minute, shaped for the job: a lesson, a report, a talk or a pitch.
           </p>
         </div>
       </section>
@@ -117,7 +117,7 @@ export default function FreePresentationMakerPage() {
               { t: "Shaped for the purpose", d: "Lessons end on takeaways and questions, reports lead with the result, pitches end on a next step. Only pitches get a sales ask." },
               { t: "Hosted at a link", d: "Open it on any laptop or phone, present from the browser, or send the link. It works for seven days." },
               { t: "Any language", d: "Write the prompt in Spanish, Arabic or Vietnamese and the deck comes back in it, right-to-left scripts included." },
-              { t: "Keep it with a free account", d: "Sign up from the deck to keep it, edit any slide and make the full version in your brand. Your first deck each month is free." },
+              { t: "Keep it with a free account", d: "Press Keep this deck and sign up: it is in your account, where you can edit any slide, share it and download up to 10 slides as a PowerPoint or PDF." },
             ].map(({ t, d }) => (
               <div key={t} style={{ background: "var(--ds-bg-light)", border: "1px solid var(--ds-border)", borderRadius: 14, padding: "22px 24px" }}>
                 <div style={{ fontSize: 15, fontWeight: 700, color: "var(--ds-text-primary)", marginBottom: 8 }}>{t}</div>
