@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ChatGptPluginButton } from "@/components/marketing/chatgpt-plugin-button";
+import { ClaudeDirectoryButton } from "@/components/marketing/claude-directory-button";
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.pitchboost.ai";
 const SIGNUP_URL = `${APP_URL}/signup`;
@@ -8,11 +10,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "/features/api-and-mcp" },
   title: "API & MCP: Build Decks from ChatGPT, Claude or Your AI Stack",
   description:
-    "Use the PitchBoost plugin in ChatGPT, or connect the MCP server to Claude, Cursor, or your own AI workflows. Get professionally designed decks in your brand, not raw AI slide files.",
+    "Add PitchBoost in ChatGPT or Claude from their own directories, connect the MCP server to Cursor, or call the REST API. Designed decks in your brand, on a link.",
   openGraph: {
     title: "API & MCP: Build Decks from ChatGPT, Claude or Your AI Stack",
     description:
-      "Use the PitchBoost plugin in ChatGPT, or connect the MCP server to Claude, Cursor, or your own AI workflows. Get professionally designed decks in your brand, not raw AI slide files.",
+      "Add PitchBoost in ChatGPT or Claude from their own directories, connect the MCP server to Cursor, or call the REST API. Designed decks in your brand, on a link.",
   },
 };
 
@@ -35,8 +37,8 @@ const BENEFITS = [
     ),
   },
   {
-    title: "Built on templates your team has already approved",
-    body: "Generated decks pull from your saved template library, the same foundation your team uses when building in the app. Consistent structure, consistent quality, every time.",
+    title: "Shaped for what the deck is for",
+    body: "Say what the deck is about and who will see it. A sales pitch, a report, a lesson and a talk are each built differently, in the language you asked in.",
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /><rect x="3" y="14" width="7" height="7" />
@@ -62,8 +64,8 @@ const BENEFITS = [
     ),
   },
   {
-    title: "Output quality built over thousands of decks",
-    body: "PitchBoost's prompts, structure, and output formats have been refined across thousands of real pitch decks, proposals, and presentations. You get that experience baked into every deck your AI generates, not a generic slide template.",
+    title: "Refined on real decks",
+    body: "PitchBoost's prompts, structure, and output formats have been refined on real pitch decks, proposals, and presentations. You get that experience in every deck your AI asks for, not a generic slide template.",
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
@@ -71,8 +73,8 @@ const BENEFITS = [
     ),
   },
   {
-    title: "Custom domain hosting included",
-    body: "Decks publish to your custom domain, not a generic pitchboost.ai link. Prospects open a URL that looks like yours, with the professionalism that matches the quality of the deck.",
+    title: "A free account is enough in ChatGPT and Claude",
+    body: "One AI deck a month, new or redesigned, and a deck of up to 10 slides downloads free as a PowerPoint or a PDF, with a small PitchBoost badge. API keys for your own tools come with Pro.",
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
@@ -89,32 +91,33 @@ const API_VS_MCP = [
     bullets: [
       "Trigger personalized deck generation from any system",
       "Pass prospect context, deal notes, and output format",
-      "Retrieve shareable links and analytics data",
-      "Works with HubSpot, Salesforce, Clay, and custom tooling",
+      "Get back the deck's share link and its edit link",
+      "Call it from HubSpot, Salesforce, Clay, or your own tooling",
+      "Try it with no key and no account: one request makes a deck on a link that works for 7 days",
     ],
   },
   {
-    label: "MCP Server",
-    who: "ChatGPT, Claude, Cursor, and AI-native workflows",
-    description: "Add the PitchBoost plugin in ChatGPT (free accounts included), or connect the MCP server to Claude or any MCP-compatible tool, and redesign or build decks through natural language.",
+    label: "ChatGPT, Claude and MCP",
+    who: "Assistants and AI-native workflows",
+    description: "Add PitchBoost in ChatGPT or Claude from their own directories (free accounts included), or connect the MCP server to any MCP-compatible tool, and redesign or build decks through natural language.",
     bullets: [
-      "In ChatGPT as a plugin; in Claude, Cursor, Windsurf and other MCP tools via the MCP server",
+      "In ChatGPT as a plugin, in Claude as a connector; in Cursor, Windsurf and other MCP tools via the MCP server",
       "Generate decks through plain language, no structured inputs",
       "Claude picks output format, structure, and content automatically",
-      "No code required for end users once the server is configured",
+      "Nothing to configure in ChatGPT or Claude: add it, sign in, and ask",
     ],
   },
 ];
 
 const BULLETS = [
   "REST API for programmatic deck and proposal generation",
-  "ChatGPT plugin, plus an MCP server for Claude and other MCP-compatible tools",
-  "All output types: pitch decks, proposals, one-sheets, buyer FAQs",
+  "A ChatGPT plugin, a Claude connector, and an MCP server for other tools",
+  "Pitch decks, proposals, one-sheets, and buyer FAQs",
   "Generated decks use your team's brand kit automatically",
-  "Templates and saved slides available to API-generated decks",
+  "A no-key endpoint to try it: POST /api/v1/decks/sample",
   "Returns shareable links with full viewer analytics",
   "Decks visible to your whole team in the shared workspace",
-  "Custom domain hosting on every generated deck",
+  "PowerPoint, PDF, and Google Slides downloads in PitchBoost",
 ];
 
 const FAQS = [
@@ -123,16 +126,20 @@ const FAQS = [
     a: "Yes. PitchBoost is a plugin in ChatGPT's plugin directory, and it works on free ChatGPT accounts. Add it, sign in to PitchBoost once, then attach a .pptx and ask for a redesign, or describe a new deck. ChatGPT replies with the link; open it in PitchBoost for the full preview and downloads. The help center has the steps.",
   },
   {
+    q: "Is PitchBoost in Claude's connector directory?",
+    a: "Yes, since December 22, 2026. Open claude.ai/directory/connectors/pitchboost, click Connect, and sign in to PitchBoost or create a free account. It works on every Claude plan, Free included. The help center has the steps.",
+  },
+  {
     q: "Is it free to use from ChatGPT or Claude?",
     a: "Yes. A free PitchBoost account is enough: one AI deck a month, new or redesigned, up to 10 slides. Share it as a link or download it free as a PowerPoint, a PDF or a Google Slides copy, with a small PitchBoost badge. Longer decks take a paid plan or a one-time payment for that deck.",
   },
   {
     q: "Why use PitchBoost's API instead of just prompting Claude directly?",
-    a: "When you prompt Claude directly, you get text or a rough slide structure. When you use PitchBoost through the API or MCP, you get a finished, branded deck, your logo, your colors, your templates, published to a shareable link with viewer analytics. The AI handles content; PitchBoost handles everything that makes it look and function like a real sales asset.",
+    a: "When you prompt Claude directly, you get text or a rough slide structure. When you use PitchBoost through the API or MCP, you get a finished, branded deck, with your logo and your colors, published to a shareable link with viewer analytics. The AI handles content; PitchBoost handles everything that makes it look and function like a real sales asset.",
   },
   {
-    q: "Do generated decks use my team's brand kit and templates?",
-    a: "Yes. Every deck generated via API or MCP pulls from your team's brand kit and template library, the same assets your team uses when building in the app. You don't get a generic output you have to clean up; you get something ready to send.",
+    q: "Do generated decks use my team's brand kit?",
+    a: "Yes. Every deck made through the API or MCP uses the brand kit saved in your workspace: your logo, your colors, and your fonts. Templates and saved slides are for decks you build in the app.",
   },
   {
     q: "Can I see analytics on decks generated through the API?",
@@ -140,15 +147,15 @@ const FAQS = [
   },
   {
     q: "Can I build a pitch deck using Claude?",
-    a: "Yes. Connect the PitchBoost MCP server to Claude and generate personalized pitch decks and proposals through natural conversation. Describe the prospect, the opportunity, and what you want to achieve, Claude calls PitchBoost and returns a finished, branded deck you can share immediately.",
+    a: "Yes. Add PitchBoost from Claude's connector directory, then ask for the deck in the chat. Describe the prospect, the opportunity, and what you want to achieve; Claude calls PitchBoost and returns a finished, branded deck you can share right away.",
   },
   {
     q: "Can I generate a client proposal using Claude or another AI tool?",
-    a: "Yes. The MCP server supports all PitchBoost output types, including proposals, one-sheets, and buyer FAQs. Tell Claude what kind of document you need and it will pass the right parameters to PitchBoost.",
+    a: "Yes. Ask for a proposal, a pitch deck, a one-sheet, or a buyer FAQ. Tell Claude or ChatGPT which one you need, and it passes that on to PitchBoost.",
   },
   {
     q: "Is there a REST API for generating pitch decks programmatically?",
-    a: "Yes. The PitchBoost REST API lets you trigger deck generation, retrieve published links, and pull analytics data from any system. Integrate it with your CRM, sales automation platform, or internal tooling.",
+    a: "Yes. Send your brief to POST https://app.pitchboost.ai/api/v1/decks with an API key (Pro and Business plans), and the answer holds the deck's share link and edit link. To try it first, POST https://app.pitchboost.ai/api/v1/decks/sample takes the same prompt with no key and no account: the deck is ready in about half a minute, on a link that works for 7 days, three a day. The reference is at pitchboost.ai/openapi.json.",
   },
   {
     q: "Can I trigger pitch deck generation from my CRM or sales automation tool?",
@@ -156,15 +163,15 @@ const FAQS = [
   },
   {
     q: "What AI tools work with the PitchBoost MCP server?",
-    a: "Any AI assistant or development tool that supports the Model Context Protocol. This currently includes Claude (Anthropic), Cursor, Windsurf, and other MCP-compatible environments.",
+    a: "Any AI assistant or development tool that supports the Model Context Protocol. That includes ChatGPT, Claude, Claude Code, Cursor, and Windsurf.",
   },
   {
     q: "Do I need to be a developer to use the API or MCP?",
-    a: "For the REST API, basic API familiarity is helpful. For the MCP server, non-developers can often connect it through Claude's interface without writing code, just configure the server endpoint and start asking Claude to build decks.",
+    a: "For the REST API, basic API familiarity is helpful. In ChatGPT and Claude there is nothing to configure: add PitchBoost from the directory, sign in, and ask for a deck.",
   },
   {
     q: "Can I use the API to automate personalized outbound pitch decks at scale?",
-    a: "Yes. Teams use the API to generate a customized pitch deck or proposal for every new prospect as part of their outbound sequence, pulling context from the CRM and automatically producing a deck tailored to each company before the first call.",
+    a: "Yes. Call the API for each new prospect with the context from your CRM, and it makes a deck or a proposal for that company before the first call.",
   },
 ];
 
@@ -179,10 +186,10 @@ export default function ApiAndMcpPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    dateModified: "2026-09-12",
-    name: "API & MCP: Build Better Pitch Decks from Claude or Your AI Stack",
+    dateModified: "2026-12-22",
+    name: "API & MCP: Build Decks from ChatGPT, Claude or Your AI Stack",
     description:
-      "Connect PitchBoost to Claude, Cursor, or your own AI workflows. Get professionally structured decks with your brand, templates, and team libraries.",
+      "Add PitchBoost in ChatGPT or Claude from their own directories, connect the MCP server to Cursor, or call the REST API. Designed decks in your brand, on a link.",
     url: "https://pitchboost.ai/features/api-and-mcp",
     publisher: { "@type": "Organization", name: "PitchBoost", url: "https://pitchboost.ai" },
   };
@@ -227,13 +234,15 @@ export default function ApiAndMcpPage() {
             Use Claude or your AI stack to build decks. Get a finished sales asset back.
           </h1>
           <p style={{ color: "var(--ds-text-light)", fontSize: "1.1rem", maxWidth: 640, margin: "0 auto 36px", lineHeight: 1.7 }}>
-            You already know you can build a pitch deck with Claude. The question is what you get back. With PitchBoost, the answer is a fully branded, structured deck, built on your templates, shared with your team, published to your custom domain, with viewer analytics on every open.
+            You already know you can build a pitch deck with Claude. The question is what you get back. With PitchBoost, the answer is a finished deck in your brand, on a link you can send, in a workspace your team shares, with viewer analytics on every open.
           </p>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 16, flexWrap: "wrap" }}>
-            <a href={SIGNUP_URL} className="btn btn-primary btn-lg">Get API Access</a>
+            <ClaudeDirectoryButton via="api_page">Add it to Claude</ClaudeDirectoryButton>
+            <ChatGptPluginButton via="api_page">Add it to ChatGPT</ChatGptPluginButton>
+            <a href={SIGNUP_URL} className="btn btn-ghost btn-lg">Get an API key</a>
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 40, marginTop: 48, flexWrap: "wrap" }}>
-            {["Your brand on every generated deck", "Team libraries and templates included", "Analytics on every deck you send"].map((item) => (
+            {["Your brand on every generated deck", "Free ChatGPT and Claude accounts included", "Analytics on every deck you send"].map((item) => (
               <div key={item} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 14, color: "var(--ds-text-secondary)", fontWeight: 500 }}>
                 <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#1F6B6B", display: "inline-block", flexShrink: 0 }} />
                 {item}
@@ -271,7 +280,7 @@ export default function ApiAndMcpPage() {
           <div className="section-header wide-header fade-up">
             <div className="section-label"><span>Two ways to connect</span></div>
             <h2>REST API or MCP server, pick what fits your workflow</h2>
-            <p>Both give you the same PitchBoost output. The difference is how you connect and who&apos;s using it.</p>
+            <p>Both give you a finished deck on a link. The difference is how you connect and who&apos;s using it.</p>
           </div>
           <div className="fade-up" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))", gap: 24, marginTop: 48 }}>
             {API_VS_MCP.map(({ label, who, description, bullets }) => (

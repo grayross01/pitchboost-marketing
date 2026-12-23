@@ -36,7 +36,7 @@ export const FAQS = [
   },
   {
     q: "Can I build decks from Claude or my own tools?",
-    a: "Yes. PitchBoost has an MCP server and a REST API, so you can generate a finished, branded deck straight from Claude, Cursor, or your CRM and get back a shareable link with viewer analytics. See the API and MCP page for details.",
+    a: "Yes. PitchBoost is in Claude's connector directory, and it has an MCP server and a REST API, so you can generate a finished, branded deck straight from Claude, Cursor, or your CRM and get back a shareable link with viewer analytics. See the API and MCP page for details.",
   },
   {
     q: "Can I cancel anytime?",

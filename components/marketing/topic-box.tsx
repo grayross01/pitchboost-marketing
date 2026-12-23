@@ -43,7 +43,7 @@ export default function TopicBox({
         name="prompt"
         type="text"
         required
-        maxLength={300}
+        maxLength={1000}
         autoComplete="off"
         placeholder={placeholder}
         className={dark ? "topic-input topic-input-dark" : "topic-input"}

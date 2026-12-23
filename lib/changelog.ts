@@ -13,6 +13,24 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-22",
+    title: "PitchBoost is in Claude's directory",
+    body: "Open PitchBoost in Claude's connector directory, click Connect and sign in. Then attach a deck and ask for a redesign, or describe a new one, and the link comes back in the chat. It works on every Claude plan, Free included, and a free PitchBoost account is enough.",
+    area: "Integrations",
+  },
+  {
+    date: "2026-12-22",
+    title: "The deck you make with no account is a better one",
+    body: "The free presentation maker now draws your deck with the app's own layouts: a lesson looks like a lesson, a pitch like a pitch, and it is ready in about half a minute. The box takes a whole brief, up to about 10,000 characters instead of 1,000. The same goes for the API that needs no key.",
+    area: "Decks",
+  },
+  {
+    date: "2026-12-22",
+    title: "Big files and long requests get through",
+    body: "A PowerPoint of up to 50 MB uploads in pieces and shows how far along it is, and a file that takes minutes to read is no longer cut off. In ChatGPT and Claude, a request can now be about 20,000 characters long.",
+    area: "Redesign",
+  },
+  {
     date: "2026-12-20",
     title: "A whole PowerPoint redesigned, with no account",
     body: "The free redesign tool used to do two slides. Now it does the whole deck, up to 10 slides, in the colors, fonts and logo of your file or of your website. The new deck opens at a link you can share for 7 days; keep it in a free account to edit it and download the PowerPoint. In English, Spanish, Portuguese, French, German and Arabic.",

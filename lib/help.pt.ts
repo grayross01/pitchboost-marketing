@@ -284,6 +284,10 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
     "title": "Como usar o PitchBoost no ChatGPT",
     "metaDescription": "Adicione o plugin do PitchBoost ao ChatGPT, faça login uma vez e peça para redesenhar uma apresentação anexada ou criar uma nova. Funciona em contas gratuitas do ChatGPT.",
     "answer": "O PitchBoost é um plugin do diretório de plugins do ChatGPT e funciona em contas gratuitas do ChatGPT. Adicione o plugin, faça login no PitchBoost uma vez (uma conta gratuita basta) e depois converse com o ChatGPT normalmente: anexe um .pptx e diga \"deixe isto com cara profissional\", ou descreva a apresentação de que você precisa. O ChatGPT envia o trabalho ao PitchBoost e responde com um link para a apresentação finalizada; abra-a no PitchBoost para ver a prévia completa e baixar o PowerPoint e o PDF.",
+    "open": {
+      "where": "chatgpt",
+      "label": "Abrir o PitchBoost no ChatGPT"
+    },
     "steps": [
       {
         "title": "Adicione o plugin do PitchBoost",
@@ -342,20 +346,20 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
     "slug": "connect-claude",
     "category": "assistants",
     "title": "Como usar o PitchBoost no Claude",
-    "metaDescription": "Adicione o PitchBoost ao Claude como conector personalizado, faça login e peça ao Claude para redesenhar uma apresentação ou criar uma nova. Os passos exatos para claude.ai e Claude Code.",
-    "answer": "No Claude, adicione o PitchBoost como conector personalizado com a URL https://app.pitchboost.ai/api/mcp, faça login quando solicitado e então peça ao Claude para reconstruir uma apresentação que você enviar ou para criar uma nova para um prospecto. O Claude chama o PitchBoost através do Model Context Protocol (MCP) e retorna o link para a apresentação finalizada.",
+    "metaDescription": "Adicione o PitchBoost pelo diretório de conectores do Claude, faça login e peça ao Claude para redesenhar uma apresentação ou criar uma nova. Os passos para claude.ai e Claude Code.",
+    "answer": "O PitchBoost está no diretório de conectores do Claude. Abra a página dele, clique em Conectar, faça login no PitchBoost ou crie uma conta gratuita e peça ao Claude para redesenhar uma apresentação que você anexar ou para criar uma nova. O Claude passa o trabalho para o PitchBoost e retorna o link para a apresentação finalizada. Funciona em todos os planos do Claude, inclusive no Free.",
+    "open": {
+      "where": "claude",
+      "label": "Abrir o PitchBoost no Claude"
+    },
     "steps": [
       {
-        "title": "Abra seus conectores",
-        "body": "Acesse claude.ai/customize/connectors, clique em Adicionar e depois em Adicionar conector personalizado. Em um plano Team ou Enterprise, um proprietário da organização o adiciona uma única vez para todos, em Configurações da organização, Conectores. Depois disso, cada pessoa só precisa se conectar."
-      },
-      {
-        "title": "Adicione o servidor PitchBoost",
-        "body": "Cole https://app.pitchboost.ai/api/mcp como URL e clique em Continuar. Dê o nome PitchBoost, deixe as opções de login como o Claude as definiu e clique em Adicionar."
+        "title": "Abra o PitchBoost no diretório do Claude",
+        "body": "Acesse claude.ai/directory/connectors/pitchboost ou procure por PitchBoost no diretório de conectores, a partir de claude.ai/customize/connectors. Em um plano Team ou Enterprise, um proprietário da organização o adiciona uma única vez para todos, em Configurações da organização, Conectores. Depois disso, cada pessoa só precisa se conectar."
       },
       {
         "title": "Conecte sua conta",
-        "body": "Clique em Conectar ao lado de PitchBoost. Uma janela de login do PitchBoost abre: faça login ou crie uma conta gratuita. O Claude mantém a conexão e, de tempos em tempos, pede que você faça login de novo."
+        "body": "Clique em Conectar ou Adicionar, conforme a sua versão do Claude. Uma janela de login do PitchBoost abre: faça login ou crie uma conta gratuita. O Claude mantém a conexão e, de tempos em tempos, pede que você faça login de novo."
       },
       {
         "title": "Peça uma apresentação",
@@ -363,6 +367,12 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       }
     ],
     "sections": [
+      {
+        "heading": "Adicionar pelo endereço",
+        "paragraphs": [
+          "Se o seu Claude não mostrar o diretório, adicione o PitchBoost como conector personalizado: em claude.ai/customize/connectors, clique em Adicionar e depois em Adicionar conector personalizado, cole https://app.pitchboost.ai/api/mcp como URL e clique em Continuar. Dê o nome PitchBoost, deixe as opções de login como o Claude as definiu e clique em Adicionar. O plano Free permite um conector personalizado."
+        ]
+      },
       {
         "heading": "Claude Code e outros clientes MCP",
         "paragraphs": [
@@ -381,7 +391,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
     "faqs": [
       {
         "q": "O PitchBoost está no diretório de conectores do Claude?",
-        "a": "Ainda não. Já enviamos o pedido e ele está em análise. Até aparecer, use o conector personalizado acima. Conectores personalizados funcionam em todos os planos do Claude; o plano Free permite um."
+        "a": "Sim, desde 22 de dezembro de 2026. A página dele é claude.ai/directory/connectors/pitchboost. Os conectores do diretório funcionam em todos os planos do Claude, inclusive no Free."
       },
       {
         "q": "Usa meus créditos?",

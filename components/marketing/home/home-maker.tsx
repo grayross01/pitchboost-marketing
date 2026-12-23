@@ -56,7 +56,7 @@ export default function HomeMaker({ t }: { t: HomeMakerCopy }) {
             id="sh-topic"
             name="prompt"
             required
-            maxLength={300}
+            maxLength={1000}
             rows={4}
             placeholder={t.fresh.placeholder}
             className="sh-topic"

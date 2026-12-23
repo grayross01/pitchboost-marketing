@@ -3,7 +3,7 @@
   "info": {
     "title": "PitchBoost API",
     "version": "1.0.0",
-    "description": "Generate PitchBoost decks programmatically. Authenticate with a Bearer API key (pb_live_...), created at https://app.pitchboost.ai/dashboard/settings/api-keys. An MCP server with the same auth is available at https://app.pitchboost.ai/api/mcp."
+    "description": "Generate PitchBoost decks programmatically. To try it, POST /api/v1/decks/sample needs no key and no account. For decks in your own account, authenticate with a Bearer API key (pb_live_...), created at https://app.pitchboost.ai/dashboard/settings/api-keys. An MCP server with the same auth is available at https://app.pitchboost.ai/api/mcp; in ChatGPT and Claude, add PitchBoost from their directories instead and sign in."
   },
   "servers": [{ "url": "https://app.pitchboost.ai" }],
   "security": [{ "apiKey": [] }],
@@ -31,7 +31,7 @@
                 "type": "object",
                 "required": ["prompt"],
                 "properties": {
-                  "prompt": { "type": "string", "maxLength": 4000, "description": "What the deck should cover." },
+                  "prompt": { "type": "string", "maxLength": 20000, "description": "What the deck should cover." },
                   "kind": { "type": "string", "description": "Deck type, e.g. pitch_deck. Defaults to pitch_deck." },
                   "deal_id": { "type": "integer", "description": "Optional existing deal to attach the deck to." }
                 }
@@ -57,6 +57,49 @@
             }
           },
           "401": { "description": "Missing or invalid Bearer API key." }
+        }
+      }
+    },
+    "/api/v1/decks/sample": {
+      "post": {
+        "summary": "Generate a deck with no account",
+        "description": "Makes a designed deck from a prompt and returns its link, with no key and no account. The answer comes when the deck is finished, usually within 15 to 45 seconds. The link works for 7 days and the deck carries a small PitchBoost badge; its page has a button that keeps it in a free account. Up to 10 slides, or up to 20 when the prompt asks for more. Three decks a day per address.",
+        "operationId": "createSampleDeck",
+        "security": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["prompt"],
+                "properties": {
+                  "prompt": { "type": "string", "maxLength": 10000, "description": "What the deck is about, who it is for and, if it matters, how many slides. Write it in the language the deck should be in." }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Deck created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "share_url": { "type": "string", "description": "The deck's link." },
+                    "deck_id": { "type": "integer" },
+                    "claim_token": { "type": "string", "description": "Keeps the deck in an account." },
+                    "expires_at": { "type": "string", "format": "date-time" },
+                    "watermark": { "type": "boolean" }
+                  }
+                }
+              }
+            }
+          },
+          "400": { "description": "The prompt is missing or too long. The message says which." },
+          "429": { "description": "The day's decks for this address, or for everyone, are used up." }
         }
       }
     }

@@ -22,6 +22,9 @@ export interface HelpArticle {
   metaDescription: string;
   /** The direct answer, first paragraph. Written to be quoted whole. */
   answer: string;
+  /** A button under the answer that opens PitchBoost where the article is about it: its page in ChatGPT's or
+   *  Claude's directory. `label` is what it says. */
+  open?: { where: "chatgpt" | "claude"; label: string };
   /** Real UI steps. When present the page carries HowTo schema. */
   steps?: { title: string; body: string }[];
   sections?: { heading: string; paragraphs: string[] }[];
@@ -305,6 +308,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       "Add the PitchBoost plugin in ChatGPT, sign in once, then ask ChatGPT to redesign a deck you attach or build a new one. Works on free ChatGPT accounts. The exact steps.",
     answer:
       "PitchBoost is a plugin in ChatGPT's plugin directory, and it works on free ChatGPT accounts. Add it, sign in to PitchBoost once (a free account is enough), then talk to ChatGPT normally: attach a .pptx and say \"make this look professional\", or describe the presentation you need. ChatGPT sends the job to PitchBoost and replies with a link to the finished deck; open it in PitchBoost for the full preview and the PowerPoint and PDF downloads.",
+    open: { where: "chatgpt", label: "Open PitchBoost in ChatGPT" },
     steps: [
       {
         title: "Add the PitchBoost plugin",
@@ -361,21 +365,18 @@ export const HELP_ARTICLES: HelpArticle[] = [
     category: "assistants",
     title: "How to use PitchBoost in Claude",
     metaDescription:
-      "Add PitchBoost to Claude as a custom connector, sign in, and ask Claude to redesign a deck or build a new one. The exact steps for claude.ai and Claude Code.",
+      "Add PitchBoost from Claude's connector directory, sign in, and ask Claude to redesign a deck or build a new one. The exact steps for claude.ai and Claude Code.",
     answer:
-      "In Claude, add PitchBoost as a custom connector with the URL https://app.pitchboost.ai/api/mcp, sign in when prompted, and then ask Claude to rebuild a deck you upload or to build a new one for a prospect. Claude calls PitchBoost through the Model Context Protocol (MCP) and returns the link to the finished deck.",
+      "PitchBoost is in Claude's connector directory. Open its page there, click Connect, sign in to PitchBoost or create a free account, and then ask Claude to redesign a deck you attach or to build a new one. Claude sends the work to PitchBoost and returns the link to the finished deck. It works on every Claude plan, Free included.",
+    open: { where: "claude", label: "Open PitchBoost in Claude" },
     steps: [
       {
-        title: "Open your connectors",
-        body: "Go to claude.ai/customize/connectors, click Add, then Add custom connector. On a Team or Enterprise plan, an Owner adds it once for everyone, under Organization settings, then Connectors. After that, each person only has to connect.",
-      },
-      {
-        title: "Add the PitchBoost server",
-        body: "Paste https://app.pitchboost.ai/api/mcp as the URL and click Continue. Name it PitchBoost, leave the sign-in settings as Claude set them, and click Add.",
+        title: "Open PitchBoost in Claude's directory",
+        body: "Go to claude.ai/directory/connectors/pitchboost, or search for PitchBoost in the connector directory from claude.ai/customize/connectors. On a Team or Enterprise plan, an Owner adds it once for everyone, under Organization settings, then Connectors. After that, each person only has to connect.",
       },
       {
         title: "Connect your account",
-        body: "Click Connect next to PitchBoost. A PitchBoost sign-in window opens; sign in or create a free account. Claude stays connected, and asks you to sign in again from time to time.",
+        body: "Click Connect (it can also say Add). A PitchBoost sign-in window opens; sign in or create a free account. Claude stays connected, and asks you to sign in again from time to time.",
       },
       {
         title: "Ask for a deck",
@@ -383,6 +384,12 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
     ],
     sections: [
+      {
+        heading: "Adding it by its address instead",
+        paragraphs: [
+          "If your Claude does not show the directory, add PitchBoost as a custom connector: at claude.ai/customize/connectors, click Add, then Add custom connector, paste https://app.pitchboost.ai/api/mcp as the URL and click Continue. Name it PitchBoost, leave the sign-in settings as Claude set them, and click Add. The Free plan allows one custom connector.",
+        ],
+      },
       {
         heading: "Claude Code and other MCP clients",
         paragraphs: [
@@ -401,7 +408,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
     faqs: [
       {
         q: "Is PitchBoost in the Claude connector directory?",
-        a: "Not yet. We have submitted it, and it is being reviewed. Until it appears, the custom connector above is the route. Custom connectors work on every Claude plan; the Free plan allows one.",
+        a: "Yes, since December 22, 2026. Its page is claude.ai/directory/connectors/pitchboost. Connectors from the directory work on every Claude plan, Free included.",
       },
       {
         q: "Does it use my credits?",

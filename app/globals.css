@@ -1521,6 +1521,12 @@ body {
   text-decoration: none;
 }
 
+/* A button in an article keeps its own colours: the link colour above left its words teal on teal. */
+.marketing .legal-content a.btn-primary {
+  color: #fff;
+  text-decoration: none;
+}
+
 .marketing .legal-content a:hover {
   text-decoration: underline;
 }

@@ -13,6 +13,7 @@ Send the key as a Bearer token on every request:
     Authorization: Bearer pb_live_xxxxxxxx
 
 - REST API: `POST https://app.pitchboost.ai/api/v1/decks`
+- To try it with no key and no account: `POST https://app.pitchboost.ai/api/v1/decks/sample` with `{"prompt": "..."}`. It returns a link that works for 7 days; three decks a day per address.
 - MCP server (Streamable HTTP): `https://app.pitchboost.ai/api/mcp`
 
 Each key is scoped to one team, and every request acts only on that team's data.

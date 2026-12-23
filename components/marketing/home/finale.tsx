@@ -15,7 +15,7 @@ export default function Finale({ locale }: { locale: Locale }) {
         <form action={SIGNUP_URL} method="get" style={{ width: "100%", maxWidth: "640px", boxSizing: "border-box", marginTop: "10px", padding: "12px", borderRadius: "26px", background: "#FFFFFF", display: "flex", flexWrap: "wrap", gap: "10px", alignItems: "center" }}>
           <input type="hidden" name="intent" value="present" />
           <label htmlFor="sh-topic-2" style={{ position: "absolute", width: "1px", height: "1px", overflow: "hidden", clipPath: "inset(50%)" }}>{t.label}</label>
-          <input id="sh-topic-2" name="prompt" type="text" required maxLength={300} autoComplete="off" placeholder={t.label} style={{ flex: "999 1 260px", minWidth: "0", height: "58px", boxSizing: "border-box", padding: "0 18px", border: "2px solid #D5E7E9", borderRadius: "16px", background: "#F6FAF9", font: "inherit", fontSize: "18px", color: "#0B2E36" }} />
+          <input id="sh-topic-2" name="prompt" type="text" required maxLength={1000} autoComplete="off" placeholder={t.label} style={{ flex: "999 1 260px", minWidth: "0", height: "58px", boxSizing: "border-box", padding: "0 18px", border: "2px solid #D5E7E9", borderRadius: "16px", background: "#F6FAF9", font: "inherit", fontSize: "18px", color: "#0B2E36" }} />
           <button className="sh-btn" type="submit" style={{ flex: "1 0 auto", height: "58px", padding: "0 26px", border: "0", borderRadius: "16px", background: "#FFD15C", color: "#0B2E36", font: "inherit", fontWeight: "700", fontSize: "18px", cursor: "pointer" }}>{t.submit}</button>
         </form>
         <a href={SIGNUP_REBUILD} className="sh-finale-file">{t.file} {arrow(locale)}</a>
