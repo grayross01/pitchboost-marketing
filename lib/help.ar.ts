@@ -269,6 +269,10 @@ export const HELP_ARTICLES_AR: HelpArticle[] = [
     "title": "كيف تستخدم PitchBoost في ChatGPT",
     "metaDescription": "أضف PitchBoost إلى ChatGPT كإضافة، وسجّل الدخول مرة واحدة، ثم اطلب منه إعادة تصميم عرض ترفقه أو إنشاء عرض جديد. تعمل مع حسابات ChatGPT المجانية. الخطوات بالتفصيل.",
     "answer": "PitchBoost إضافة متاحة في دليل إضافات ChatGPT، وتعمل مع حسابات ChatGPT المجانية. أضفها، وسجّل الدخول إلى PitchBoost مرة واحدة (يكفي حساب مجاني)، ثم تحدّث مع ChatGPT كالمعتاد: أرفق ملف PPTX وقل «اجعل هذا العرض يبدو احترافيًا»، أو صِف العرض التقديمي الذي تحتاج إليه. يرسل ChatGPT المهمة إلى PitchBoost ويرد برابط إلى العرض الجاهز؛ افتحه في PitchBoost لترى المعاينة الكاملة وتصل إلى تنزيلات PowerPoint وPDF.",
+    "open": {
+      "where": "chatgpt",
+      "label": "افتح PitchBoost في ChatGPT"
+    },
     "steps": [
       {
         "title": "أضف PitchBoost إلى ChatGPT",
@@ -324,20 +328,20 @@ export const HELP_ARTICLES_AR: HelpArticle[] = [
     "slug": "connect-claude",
     "category": "assistants",
     "title": "كيف تستخدم PitchBoost في Claude",
-    "metaDescription": "أضف PitchBoost إلى Claude كموصّل مخصّص، وسجّل الدخول، واطلب من Claude إعادة تصميم عرض أو إنشاء عرض جديد. الخطوات بالتفصيل في claude.ai وClaude Code.",
-    "answer": "في Claude، أضف PitchBoost كموصّل مخصّص يحمل العنوان https://app.pitchboost.ai/api/mcp وسجّل الدخول عندما يُطلب منك ذلك، ثم اطلب من Claude إعادة إنشاء عرض ترفعه أو إنشاء عرض جديد لعميل محتمل. يستدعي Claude خدمة PitchBoost عبر Model Context Protocol (MCP)، ثم يعيد إليك رابط العرض الجاهز.",
+    "metaDescription": "أضف PitchBoost من دليل موصّلات Claude، وسجّل الدخول، واطلب من Claude إعادة تصميم عرض أو إنشاء عرض جديد. الخطوات بالتفصيل في claude.ai وClaude Code.",
+    "answer": "PitchBoost مدرج في دليل موصّلات Claude. افتح صفحته هناك وانقر على «Connect»، ثم سجّل الدخول إلى PitchBoost أو أنشئ حسابًا مجانيًا، واطلب من Claude إعادة تصميم عرض ترفقه أو إنشاء عرض جديد. يسلّم Claude العمل إلى PitchBoost ثم يعيد إليك رابط العرض الجاهز. ويعمل ذلك مع كل باقات Claude، بما فيها باقة Free.",
+    "open": {
+      "where": "claude",
+      "label": "افتح PitchBoost في Claude"
+    },
     "steps": [
       {
-        "title": "افتح الموصّلات",
-        "body": "انتقل إلى claude.ai/customize/connectors، وانقر على «Add» ثم «Add custom connector». وفي باقة Team أو Enterprise، يضيفه مالك المؤسسة مرة واحدة للجميع من «Organization settings» ثم «Connectors». وبعد ذلك لا يبقى على كل شخص سوى ربط حسابه."
-      },
-      {
-        "title": "أضف خادم PitchBoost",
-        "body": "الصق https://app.pitchboost.ai/api/mcp في خانة عنوان URL وانقر على «Continue». سمِّه PitchBoost، واترك خيارات تسجيل الدخول كما ضبطها Claude، ثم انقر على «Add»."
+        "title": "افتح PitchBoost في دليل Claude",
+        "body": "انتقل إلى claude.ai/directory/connectors/pitchboost، أو ابحث عن PitchBoost في دليل الموصّلات من claude.ai/customize/connectors. وفي باقة Team أو Enterprise، يضيفه مالك المؤسسة مرة واحدة للجميع من «Organization settings» ثم «Connectors». وبعد ذلك لا يبقى على كل شخص سوى ربط حسابه."
       },
       {
         "title": "اربط حسابك",
-        "body": "انقر على «Connect» بجوار PitchBoost. تُفتح نافذة تسجيل الدخول إلى PitchBoost؛ سجّل الدخول أو أنشئ حسابًا مجانيًا. ويبقى Claude متصلًا، ويطلب منك تسجيل الدخول من جديد من حين إلى آخر."
+        "body": "انقر على «Connect» أو «Add» بحسب إصدار Claude لديك. تُفتح نافذة تسجيل الدخول إلى PitchBoost؛ سجّل الدخول أو أنشئ حسابًا مجانيًا. ويبقى Claude متصلًا، ويطلب منك تسجيل الدخول من جديد من حين إلى آخر."
       },
       {
         "title": "اطلب عرضًا تقديميًا",
@@ -345,6 +349,12 @@ export const HELP_ARTICLES_AR: HelpArticle[] = [
       }
     ],
     "sections": [
+      {
+        "heading": "إضافته بعنوانه",
+        "paragraphs": [
+          "إذا لم يظهر الدليل في نسختك من Claude، فأضف PitchBoost كموصّل مخصّص: في claude.ai/customize/connectors، انقر على «Add» ثم «Add custom connector»، والصق https://app.pitchboost.ai/api/mcp في خانة عنوان URL وانقر على «Continue». سمِّه PitchBoost، واترك خيارات تسجيل الدخول كما ضبطها Claude، ثم انقر على «Add». وتسمح باقة Free بموصّل مخصّص واحد."
+        ]
+      },
       {
         "heading": "Claude Code وعملاء MCP الأخرى",
         "paragraphs": [
@@ -363,7 +373,7 @@ export const HELP_ARTICLES_AR: HelpArticle[] = [
     "faqs": [
       {
         "q": "هل PitchBoost مدرج في دليل موصّلات Claude؟",
-        "a": "ليس بعد. قدّمنا الطلب وهو قيد المراجعة. وإلى أن يظهر هناك، استخدم الموصّل المخصّص الموضّح أعلاه. وتعمل الموصّلات المخصّصة مع كل باقات Claude، وتسمح باقة Free بموصّل واحد."
+        "a": "نعم، منذ 22 ديسمبر 2026. وصفحته هي claude.ai/directory/connectors/pitchboost. وتعمل موصّلات الدليل مع كل باقات Claude، بما فيها باقة Free."
       },
       {
         "q": "هل يستهلك أرصدتي؟",

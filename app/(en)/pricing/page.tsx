@@ -73,6 +73,7 @@ export default function PricingPage() {
     "@type": "Product",
     name: "PitchBoost",
     description: "AI presentation maker that builds new presentations from a prompt and redesigns existing PowerPoint and PDF decks in your brand, with shareable links that show who opened them.",
+    image: "https://pitchboost.ai/icon-512.png",
     brand: { "@type": "Brand", name: "PitchBoost" },
     offers: [
       FREE_OFFER,

@@ -5,6 +5,8 @@ import { HELP_UI, helpArticleTitle, updatedDate } from "@/lib/help-i18n";
 import { HELP_UPDATED } from "@/lib/page-dates";
 import { LOCALES, LOCALE_NAME, LOCALE_PREFIX, OG_LOCALE, languageAlternates, type Locale } from "@/lib/redesign-i18n";
 import { localeDir, sharedCard } from "@/lib/locale-dir";
+import { ChatGptPluginButton } from "@/components/marketing/chatgpt-plugin-button";
+import { ClaudeDirectoryButton } from "@/components/marketing/claude-directory-button";
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.pitchboost.ai";
 const SIGNUP_URL = `${APP_URL}/signup?intent=rebuild`;
@@ -197,6 +199,15 @@ export function HelpArticleView({ locale, article }: { locale: Locale; article: 
 
       <article className="legal-content">
         <p style={{ fontSize: "1.05rem", color: "var(--ds-text)", lineHeight: 1.75, fontWeight: 500 }}>{article.answer}</p>
+        {article.open && (
+          <p style={{ margin: "22px 0 8px" }}>
+            {article.open.where === "claude" ? (
+              <ClaudeDirectoryButton via={`help_${locale}`} className="btn btn-primary">{article.open.label}</ClaudeDirectoryButton>
+            ) : (
+              <ChatGptPluginButton via={`help_${locale}`} className="btn btn-primary">{article.open.label}</ChatGptPluginButton>
+            )}
+          </p>
+        )}
 
         {article.steps && (
           <>

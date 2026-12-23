@@ -392,7 +392,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "title": "How to connect PitchBoost to Claude",
-        "body": "Go to claude.ai/customize/connectors, click Add, then Add custom connector, and enter https://app.pitchboost.ai/api/mcp. Click Connect and sign in to PitchBoost; a free account is enough. Then attach your deck in a chat and ask. In Claude Code, run claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp, then claude mcp login pitchboost."
+        "body": "PitchBoost is in Claude's connector directory. Open claude.ai/directory/connectors/pitchboost, click Connect and sign in to PitchBoost; a free account is enough, and so is Claude's Free plan. Then attach your deck in a chat and ask. In Claude Code, run claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp, then claude mcp login pitchboost."
       }
     ],
     "faqs": [
@@ -488,7 +488,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "title": "Setup in Claude, ChatGPT, Cursor and Windsurf",
-        "body": "In ChatGPT, add the PitchBoost plugin from the plugin directory; it works on free ChatGPT accounts. In Claude, add a custom connector with the URL https://app.pitchboost.ai/api/mcp and sign in when it asks. In Claude Code, run claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp, then claude mcp login pitchboost. Cursor, Windsurf and other MCP tools take the same URL with a PitchBoost API key, sent in an Authorization header."
+        "body": "In ChatGPT, add the PitchBoost plugin from the plugin directory; it works on free ChatGPT accounts. In Claude, add PitchBoost from the connector directory (claude.ai/directory/connectors/pitchboost) and sign in when it asks; it works on every Claude plan. In Claude Code, run claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp, then claude mcp login pitchboost. Cursor, Windsurf and other MCP tools take the same URL with a PitchBoost API key, sent in an Authorization header."
       },
       {
         "title": "After the deck is sent",
@@ -498,7 +498,7 @@ export const ANSWERS: AnswerPage[] = [
     "faqs": [
       {
         "q": "Do I need to write code to use it?",
-        "a": "No. In ChatGPT it is a plugin you add from the directory; in Claude it is a connector you add in settings. Only Claude Code uses the terminal, for two short commands."
+        "a": "No. In ChatGPT it is a plugin you add from the directory; in Claude it is a connector you add from the directory. Only Claude Code uses the terminal, for two short commands."
       },
       {
         "q": "Can it redesign an existing PowerPoint?",

@@ -6,8 +6,11 @@ import { DECK_MAKER_STRINGS, type DeckMakerStrings } from "@/components/marketin
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.pitchboost.ai";
 const TRY_API = `${APP_URL}/api/public/try-deck`;
-/** The most the quick maker takes in one request (the app refuses more). */
-const MAX_SENT = 1000;
+/** The most the app takes in one request, the page's own instruction included (its lib/sample-deck). It was 1,000 until Dec 22 2026,
+ *  and a brief pasted here stopped in the middle of a sentence. */
+const MAX_SENT = 10_000;
+/** The most of it that goes along to sign-up, in an address: the app cuts what is too long for it by itself. */
+const MAX_KEPT = 1400;
 
 type State =
   | { kind: "idle" }
@@ -117,7 +120,7 @@ export default function DeckMaker({
   }
 
   if (state.kind === "made") {
-    const q = new URLSearchParams({ intent: "present", prompt: state.typed.slice(0, 600) });
+    const q = new URLSearchParams({ intent: "present", prompt: state.typed.slice(0, MAX_KEPT) });
     if (forLabel) q.set("for", forLabel);
     const keep = `${APP_URL}/signup?${q.toString()}`;
     return (

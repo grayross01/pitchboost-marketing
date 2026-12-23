@@ -4,6 +4,7 @@ import FAQ from "@/components/marketing/faq";
 import { FAQS } from "@/components/marketing/faq-data";
 import PricingPlans from "@/components/marketing/pricing-plans";
 import DeckSet from "@/components/marketing/deck-set";
+import { ClaudeDirectoryButton } from "@/components/marketing/claude-directory-button";
 import { homeLanguages } from "@/lib/home-i18n";
 import { FREE_OFFER } from "@/lib/free-offer";
 
@@ -530,15 +531,18 @@ export default function MarketingPage() {
                 Redesign or build decks from inside ChatGPT or Claude
               </h2>
               <p style={{ color: "var(--ds-text-light)", fontSize: "1.02rem", lineHeight: 1.7, margin: 0 }}>
-                Add the PitchBoost plugin in ChatGPT, or connect the MCP server in Claude, Cursor or your own tools, and get back a finished, branded deck on a shareable link with viewer analytics, not a rough slide file to clean up. Free ChatGPT accounts included.
+                Add PitchBoost in ChatGPT or in Claude, from their own directories, or connect the MCP server to Cursor or your own tools, and get back a finished, branded deck on a shareable link with viewer analytics, not a rough slide file to clean up. Free ChatGPT and Claude accounts included.
               </p>
             </div>
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
               <Link href="/chatgpt" className="btn btn-primary btn-lg" style={{ whiteSpace: "nowrap" }}>
                 Use it in ChatGPT →
               </Link>
+              <ClaudeDirectoryButton via="home_band" className="btn btn-ghost btn-lg" style={{ whiteSpace: "nowrap" }}>
+                Add it to Claude →
+              </ClaudeDirectoryButton>
               <Link href="/features/api-and-mcp" style={{ fontSize: 14, fontWeight: 600, color: "#1F6B6B", textDecoration: "none" }}>
-                Claude, Cursor and the API
+                Cursor and the API
               </Link>
             </div>
           </div>

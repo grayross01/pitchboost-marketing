@@ -146,7 +146,7 @@ const FAQS = [
   },
   {
     q: "Can I do the same in Claude?",
-    a: "Yes. In Claude, add PitchBoost as a custom connector with the address https://app.pitchboost.ai/api/mcp. It works the same way: attach a deck, ask, get a link back.",
+    a: "Yes. PitchBoost is in Claude's connector directory too: open claude.ai/directory/connectors/pitchboost, click Connect and sign in. It works the same way, on every Claude plan: attach a deck, ask, get a link back.",
   },
 ];
 
