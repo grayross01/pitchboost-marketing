@@ -127,7 +127,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
     "category": "redesign",
     "title": "Quantos slides o PitchBoost reconstrói em cada plano",
     "metaDescription": "Free abre os primeiros 10 slides de um deck, Starter até 25, Pro e Business até 60. Um deck mais longo é reconstruído mesmo assim: os slides extras ficam bloqueados até você desbloquear.",
-    "answer": "O plano gratuito abre os primeiros 10 slides de um deck, Starter até 25, e Pro e Business até 60. Um deck mais longo é reconstruído mesmo assim, até 20 slides no plano gratuito: os slides além do seu limite ficam prontos, mas bloqueados. Eles abrem com um plano ou com um pagamento único para aquele deck (US$ 9 para decks de até 25 slides, US$ 19 até 60). Se preferir um deck mais curto, o PitchBoost pode condensá-lo para caber no seu limite. Um deck de até 10 slides também tem download grátis, em PowerPoint, PDF ou Google Slides.",
+    "answer": "O plano gratuito abre os primeiros 10 slides de um deck, Starter até 25, e Pro e Business até 60. Um deck mais longo é reconstruído mesmo assim, até 20 slides no plano gratuito: os slides além do seu limite ficam prontos, mas bloqueados. Eles abrem com um plano ou com um pagamento único para aquele deck (US$ 9 para decks de até 25 slides, US$ 19 até 60). Se preferir um deck mais curto, o PitchBoost pode condensá-lo para caber no seu limite. Os primeiros 10 slides também têm download grátis, em PowerPoint, PDF ou Google Slides.",
     "sections": [
       {
         "heading": "Os limites",
@@ -138,7 +138,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       {
         "heading": "Slides bloqueados, ou um deck mais curto",
         "paragraphs": [
-          "Quando um deck ultrapassa o seu limite, o PitchBoost o reconstrói mesmo assim. Os slides dentro do seu limite ficam abertos; os demais também ficam prontos e aparecem desfocados, com um cadeado. O link gratuito mostra os slides abertos para qualquer pessoa, e todos os slides a partir do momento em que você desbloqueia. O desbloqueio é feito na tela de compartilhamento, com um plano cujo limite cubra o deck ou com um pagamento único para aquele deck, que também traz os downloads em PowerPoint, PDF e Google Slides e remove o selo.",
+          "Quando um deck ultrapassa o seu limite, o PitchBoost o reconstrói mesmo assim. Os slides dentro do seu limite ficam abertos; os demais também ficam prontos e aparecem desfocados, com um cadeado. O link gratuito mostra os slides abertos para qualquer pessoa, e todos os slides a partir do momento em que você desbloqueia. No plano gratuito, os slides abertos também têm download grátis, em PowerPoint, PDF ou Google Slides, com um pequeno selo. Os demais são desbloqueados na tela de compartilhamento, com um plano cujo limite cubra o deck ou com um pagamento único para aquele deck, que também traz o download do deck inteiro e remove o selo.",
           "Prefere um deck mais curto? Antes da geração você pode escolher condensá-lo para o seu limite. Condensar mantém a história e reescreve slides para caber, o que combina com um pitch: a maioria dos bons pitch decks tem de 10 a 15 slides. Mantenha todos os slides quando o deck é uma sequência (um módulo de treinamento, um processo passo a passo) onde a ordem importa mais que a extensão."
         ]
       },
@@ -175,7 +175,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
     "category": "output",
     "title": "Como baixar sua apresentação como PowerPoint ou PDF",
     "metaDescription": "Baixe uma apresentação como PowerPoint editável, PowerPoint com aparência exata ou PDF, grátis até 10 slides. Onde estão os botões e qual arquivo escolher.",
-    "answer": "Abra a tela de compartilhamento da apresentação e use os botões de download: \"Baixar PowerPoint\" fornece um .pptx com aparência exata onde cada slide é uma imagem da apresentação web, \"PowerPoint editável\" fornece um .pptx com a mesma aparência da apresentação web, com cada palavra como uma caixa de texto real do PowerPoint que você pode alterar, e \"PDF\" fornece uma página por slide. No plano gratuito, uma apresentação de até 10 slides tem download grátis, com um pequeno selo do PitchBoost em cada slide. Os planos pagos baixam apresentações mais longas e sem selo, assim como um pagamento único por uma apresentação (US$ 9 até 25 slides, US$ 19 até 60).",
+    "answer": "Abra a tela de compartilhamento da apresentação e use os botões de download: \"Baixar PowerPoint\" fornece um .pptx com aparência exata onde cada slide é uma imagem da apresentação web, \"PowerPoint editável\" fornece um .pptx com a mesma aparência da apresentação web, com cada palavra como uma caixa de texto real do PowerPoint que você pode alterar, e \"PDF\" fornece uma página por slide. No plano gratuito, os primeiros 10 slides de uma apresentação têm download grátis, com um pequeno selo do PitchBoost em cada um. Os planos pagos baixam a apresentação inteira e sem selo, assim como um pagamento único por uma apresentação (US$ 9 até 25 slides, US$ 19 até 60).",
     "steps": [
       {
         "title": "Abra a apresentação",
@@ -200,11 +200,15 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       {
         "heading": "O selo",
         "paragraphs": [
-          "No plano gratuito, cada slide carrega um pequeno selo \"Powered by PitchBoost\", inclusive no link ao vivo. O Starter ($7 por mês) remove o selo de todas as apresentações e exportações, e você também pode removê-lo de uma única apresentação com uma compra única de US$ 9 na tela de compartilhamento, que também libera os downloads de uma apresentação mais longa."
+          "No plano gratuito, cada slide carrega um pequeno selo \"Powered by PitchBoost\", inclusive no link ao vivo. O Starter ($7 por mês) remove o selo de todas as apresentações e exportações, e você também pode removê-lo de uma única apresentação com uma compra única de US$ 9 na tela de compartilhamento, que também libera todos os slides de uma apresentação mais longa, downloads incluídos."
         ]
       }
     ],
     "faqs": [
+      {
+        "q": "Posso baixar grátis uma apresentação com mais de 10 slides?",
+        "a": "Sim, os primeiros 10 slides, em PowerPoint, PDF ou Google Slides, com um pequeno selo em cada um. A apresentação inteira vem com um plano pago ou com um pagamento único para aquela apresentação."
+      },
       {
         "q": "Posso baixar sem publicar?",
         "a": "Sim. Downloads funcionam em um rascunho privado. Publicar só importa para o link web."
@@ -215,7 +219,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       },
       {
         "q": "Existe exportação para Google Slides?",
-        "a": "Sim. Na tela de compartilhamento, a linha Google Slides, em Baixar, salva uma cópia editável da apresentação no seu Google Drive, pronta para abrir no Google Slides. Funciona como os downloads em PowerPoint e PDF: grátis até 10 slides, e com um plano pago ou um pagamento único para uma apresentação mais longa."
+        "a": "Sim. Na tela de compartilhamento, a linha Google Slides, em Baixar, salva uma cópia editável da apresentação no seu Google Drive, pronta para abrir no Google Slides. Funciona como os downloads em PowerPoint e PDF: os primeiros 10 slides grátis, e uma apresentação mais longa inteira com um plano pago ou um pagamento único."
       }
     ],
     "related": [

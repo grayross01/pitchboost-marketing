@@ -234,7 +234,7 @@ export default function PublishingAndSharingPage() {
         <div className="mkt-container">
           <div className="cta-box fade-up">
             <h2>Built, published, and in their inbox, in minutes.</h2>
-            <p>Generate your first personalized pitch deck free and share it as a branded link. Decks of up to 10 slides download free as a PDF or PowerPoint, with a small badge. Longer ones come with a paid plan, or from $9 for one deck.</p>
+            <p>Generate your first personalized pitch deck free and share it as a branded link. The first 10 slides of any deck download free as a PDF or PowerPoint, with a small badge. Every slide of a longer one comes with a paid plan, or from $9 for one deck.</p>
             <a href={SIGNUP_URL} className="btn btn-primary btn-lg">Publish Your First Deck Free</a>
           </div>
         </div>

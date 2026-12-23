@@ -127,7 +127,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
     "category": "redesign",
     "title": "Cuántas diapositivas rediseña PitchBoost en cada plan",
     "metaDescription": "Free abre las primeras 10 diapositivas de una presentación, Starter hasta 25, Pro y Business hasta 60. Una presentación más larga se rediseña igual: las diapositivas de más quedan bloqueadas hasta que las desbloquees.",
-    "answer": "El plan gratuito abre las primeras 10 diapositivas de una presentación, Starter hasta 25, y Pro y Business hasta 60. Una presentación más larga se rediseña igual, hasta 20 diapositivas en el plan gratuito: las diapositivas que pasan de tu límite quedan terminadas pero bloqueadas. Se abren con un plan o con un pago único para esa presentación ($9 para presentaciones de hasta 25 diapositivas, $19 hasta 60). Si prefieres una presentación más corta, PitchBoost puede condensarla para que quepa en tu límite. Una presentación de hasta 10 diapositivas también se descarga gratis, como PowerPoint, PDF o Google Slides.",
+    "answer": "El plan gratuito abre las primeras 10 diapositivas de una presentación, Starter hasta 25, y Pro y Business hasta 60. Una presentación más larga se rediseña igual, hasta 20 diapositivas en el plan gratuito: las diapositivas que pasan de tu límite quedan terminadas pero bloqueadas. Se abren con un plan o con un pago único para esa presentación ($9 para presentaciones de hasta 25 diapositivas, $19 hasta 60). Si prefieres una presentación más corta, PitchBoost puede condensarla para que quepa en tu límite. Las primeras 10 diapositivas también se descargan gratis, como PowerPoint, PDF o Google Slides.",
     "sections": [
       {
         "heading": "Los límites",
@@ -138,7 +138,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       {
         "heading": "Diapositivas bloqueadas, o una presentación más corta",
         "paragraphs": [
-          "Cuando una presentación supera tu límite, PitchBoost la rediseña de todos modos. Las diapositivas dentro de tu límite quedan abiertas; el resto también se termina y se muestra difuminado con un candado. El enlace gratuito muestra a cualquiera las diapositivas abiertas, y todas desde el momento en que desbloqueas. Se desbloquea desde la pantalla de compartir, con un plan cuyo límite cubra la presentación o con un pago único para esa presentación, que además incluye las descargas en PowerPoint, PDF y Google Slides y quita la insignia.",
+          "Cuando una presentación supera tu límite, PitchBoost la rediseña de todos modos. Las diapositivas dentro de tu límite quedan abiertas; el resto también se termina y se muestra difuminado con un candado. El enlace gratuito muestra a cualquiera las diapositivas abiertas, y todas desde el momento en que desbloqueas. En el plan gratuito, las diapositivas abiertas también se descargan gratis, como PowerPoint, PDF o Google Slides, con una pequeña insignia. El resto se desbloquea desde la pantalla de compartir, con un plan cuyo límite cubra la presentación o con un pago único para esa presentación, que además incluye la descarga de la presentación completa y quita la insignia.",
           "¿Prefieres una presentación más corta? Antes de que se genere puedes elegir condensarla a tu límite. Condensar mantiene la historia y reescribe diapositivas para que quepa, lo que le va bien a un pitch: la mayoría de las presentaciones de pitch fuertes tienen entre 10 y 15 diapositivas. Conserva todas las diapositivas cuando la presentación es una secuencia (un módulo de capacitación, un proceso paso a paso) donde el orden importa más que la longitud."
         ]
       },
@@ -175,7 +175,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
     "category": "output",
     "title": "Cómo descargar tu presentación como PowerPoint o PDF",
     "metaDescription": "Descarga una presentación como PowerPoint editable, PowerPoint de aspecto exacto o PDF, gratis hasta 10 diapositivas. Dónde están los botones y qué elegir.",
-    "answer": "Abre la pantalla de compartir de la presentación y usa los botones de descarga: \"Descargar PowerPoint\" te da un .pptx de aspecto exacto donde cada diapositiva es una imagen de la presentación web, \"PowerPoint editable\" te da un .pptx que se ve como la presentación web, con cada palabra como un cuadro de texto real de PowerPoint que puedes cambiar, y \"PDF\" te da una página por diapositiva. En el plan gratuito, una presentación de hasta 10 diapositivas se descarga gratis, con una pequeña insignia de PitchBoost en cada diapositiva. Los planes de pago descargan presentaciones más largas y sin insignia, igual que un pago único por una presentación ($9 hasta 25 diapositivas, $19 hasta 60).",
+    "answer": "Abre la pantalla de compartir de la presentación y usa los botones de descarga: \"Descargar PowerPoint\" te da un .pptx de aspecto exacto donde cada diapositiva es una imagen de la presentación web, \"PowerPoint editable\" te da un .pptx que se ve como la presentación web, con cada palabra como un cuadro de texto real de PowerPoint que puedes cambiar, y \"PDF\" te da una página por diapositiva. En el plan gratuito, las primeras 10 diapositivas de una presentación se descargan gratis, con una pequeña insignia de PitchBoost en cada una. Los planes de pago descargan la presentación completa y sin insignia, igual que un pago único por una presentación ($9 hasta 25 diapositivas, $19 hasta 60).",
     "steps": [
       {
         "title": "Abre la presentación",
@@ -200,11 +200,15 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       {
         "heading": "La insignia",
         "paragraphs": [
-          "En el plan gratuito, cada diapositiva lleva una pequeña insignia \"Powered by PitchBoost\", también en el enlace en vivo. Starter ($7 al mes) la elimina de cada presentación y exportación, y también puedes eliminarla de una sola presentación con una compra única de $9 desde la pantalla de compartir, que además abre las descargas de una presentación más larga."
+          "En el plan gratuito, cada diapositiva lleva una pequeña insignia \"Powered by PitchBoost\", también en el enlace en vivo. Starter ($7 al mes) la elimina de cada presentación y exportación, y también puedes eliminarla de una sola presentación con una compra única de $9 desde la pantalla de compartir, que además abre todas las diapositivas de una presentación más larga, descargas incluidas."
         ]
       }
     ],
     "faqs": [
+      {
+        "q": "¿Puedo descargar gratis una presentación de más de 10 diapositivas?",
+        "a": "Sí, sus primeras 10 diapositivas, como PowerPoint, PDF o Google Slides, con una pequeña insignia en cada una. La presentación completa viene con un plan de pago o con un pago único para esa presentación."
+      },
       {
         "q": "¿Puedo descargar sin publicar?",
         "a": "Sí. Las descargas funcionan en un borrador privado. Publicar solo importa para el enlace web."
@@ -215,7 +219,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       },
       {
         "q": "¿Hay una exportación a Google Slides?",
-        "a": "Sí. En la pantalla de compartir, la fila Google Slides del apartado Descargar guarda una copia editable de la presentación en tu Google Drive, lista para abrir en Google Slides. Funciona igual que las descargas de PowerPoint y PDF: gratis hasta 10 diapositivas, y con un plan de pago o un pago único para una presentación más larga."
+        "a": "Sí. En la pantalla de compartir, la fila Google Slides del apartado Descargar guarda una copia editable de la presentación en tu Google Drive, lista para abrir en Google Slides. Funciona igual que las descargas de PowerPoint y PDF: las primeras 10 diapositivas gratis, y una presentación más larga completa con un plan de pago o un pago único."
       }
     ],
     "related": [

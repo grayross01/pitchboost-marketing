@@ -274,7 +274,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       },
       {
         q: "Meu orientador quer mudanças em três slides. Começo do zero?",
-        a: "Não. Peça à IA para mudar cada um desses slides e o resto fica exatamente como estava, ou edite você mesmo. Para a versão que você vai apresentar, baixe o PowerPoint editável, com caixas de texto reais e notas do apresentador curtas incluídas; acima de 10 slides, ele exige um plano pago ou a opção de $9.",
+        a: "Não. Peça à IA para mudar cada um desses slides e o resto fica exatamente como estava, ou edite você mesmo. Para a versão que você vai apresentar, baixe o PowerPoint editável, com caixas de texto reais e notas do apresentador curtas incluídas: os primeiros 10 slides são grátis, e uma apresentação mais longa inteira exige um plano pago ou a opção de $9.",
       },
       {
         q: "Quanto custa uma apresentação de defesa?",
@@ -762,7 +762,7 @@ export const PRESENTATIONS_PT: PresentationPage[] = [
       },
       {
         q: "Que arquivo eu mando para os organizadores?",
-        a: "O que eles pedirem: um PDF, um PowerPoint de aparência exata, um PowerPoint editável com caixas de texto reais, ou Google Slides. Downloads são grátis até 10 slides, com um pequeno selo; acima disso exigem um plano pago (Starter a $7 por mês, Pro a $29) ou $9 uma única vez por essa apresentação.",
+        a: "O que eles pedirem: um PDF, um PowerPoint de aparência exata, um PowerPoint editável com caixas de texto reais, ou Google Slides. Os primeiros 10 slides têm download grátis, com um pequeno selo; uma apresentação mais longa inteira exige um plano pago (Starter a $7 por mês, Pro a $29) ou $9 uma única vez por essa apresentação.",
       },
       {
         q: "Posso dar a palestra em outro idioma?",

@@ -122,7 +122,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "category": "redesign",
     "title": "Wie viele Folien PitchBoost in jedem Tarif neu aufbaut",
     "metaDescription": "Free öffnet die ersten 10 Folien einer Präsentation, Starter bis zu 25, Pro und Business bis zu 60. Längere Präsentationen werden trotzdem aufgebaut: Die übrigen Folien bleiben gesperrt, bis du sie freischaltest.",
-    "answer": "Der Free-Tarif öffnet die ersten 10 Folien einer Präsentation, Starter bis zu 25, Pro und Business bis zu 60. Eine längere Präsentation wird trotzdem neu aufgebaut, im Free-Tarif bis zu 20 Folien: Die Folien über deinem Limit sind fertig, aber gesperrt. Sie öffnen sich mit einem kostenpflichtigen Tarif oder mit einer einmaligen Zahlung für diese Präsentation (9 $ für Präsentationen bis 25 Folien, 19 $ bis 60). Wenn dir eine kürzere Präsentation lieber ist, kann PitchBoost sie stattdessen passend zu deinem Limit verdichten. Eine Präsentation mit bis zu 10 Folien lädst du außerdem kostenlos herunter, als PowerPoint, PDF oder Google Slides.",
+    "answer": "Der Free-Tarif öffnet die ersten 10 Folien einer Präsentation, Starter bis zu 25, Pro und Business bis zu 60. Eine längere Präsentation wird trotzdem neu aufgebaut, im Free-Tarif bis zu 20 Folien: Die Folien über deinem Limit sind fertig, aber gesperrt. Sie öffnen sich mit einem kostenpflichtigen Tarif oder mit einer einmaligen Zahlung für diese Präsentation (9 $ für Präsentationen bis 25 Folien, 19 $ bis 60). Wenn dir eine kürzere Präsentation lieber ist, kann PitchBoost sie stattdessen passend zu deinem Limit verdichten. Die ersten 10 Folien lädst du außerdem kostenlos herunter, als PowerPoint, PDF oder Google Slides.",
     "sections": [
       {
         "heading": "Die Limits",
@@ -133,7 +133,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       {
         "heading": "Gesperrte Folien oder eine kürzere Präsentation",
         "paragraphs": [
-          "Liegt eine Präsentation über deinem Limit, baut PitchBoost sie trotzdem auf. Die Folien innerhalb deines Limits sind offen; die übrigen sind ebenfalls fertig und werden unscharf mit einem Schloss angezeigt. Der kostenlose Link zeigt allen die offenen Folien, und alle Folien, sobald du freischaltest. Freischalten kannst du in der Teilen-Ansicht: mit einem Tarif, dessen Limit die Präsentation abdeckt, oder mit einer einmaligen Zahlung für diese Präsentation, die auch die Downloads als PowerPoint, PDF und Google Slides bringt und das Badge entfernt.",
+          "Liegt eine Präsentation über deinem Limit, baut PitchBoost sie trotzdem auf. Die Folien innerhalb deines Limits sind offen; die übrigen sind ebenfalls fertig und werden unscharf mit einem Schloss angezeigt. Der kostenlose Link zeigt allen die offenen Folien, und alle Folien, sobald du freischaltest. Im Free-Tarif lädst du die offenen Folien außerdem kostenlos herunter, als PowerPoint, PDF oder Google Slides, mit einem kleinen Badge. Die übrigen schaltest du in der Teilen-Ansicht frei: mit einem Tarif, dessen Limit die Präsentation abdeckt, oder mit einer einmaligen Zahlung für diese Präsentation, die auch den Download der ganzen Präsentation bringt und das Badge entfernt.",
           "Lieber eine kürzere Präsentation? Vor dem Aufbau kannst du stattdessen wählen, sie auf dein Limit zu verdichten („Condense“). Verdichten behält den roten Faden und schreibt Folien so um, dass alles hineinpasst. Das passt zu einem Pitch: Die meisten überzeugenden Pitch-Decks haben 10 bis 15 Folien. Behalte alle Folien, wenn die Präsentation eine Abfolge ist (ein Schulungsmodul, ein Prozess Schritt für Schritt), bei der die Reihenfolge mehr zählt als die Länge."
         ]
       },
@@ -167,7 +167,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "category": "output",
     "title": "So lädst du deine Präsentation als PowerPoint oder PDF herunter",
     "metaDescription": "Bearbeitbare oder originalgetreue PowerPoint oder PDF, kostenlos bis 10 Folien. Wo die Buttons sind, welche Datei passt.",
-    "answer": "Öffne die Teilen-Ansicht der Präsentation und nutze die Download-Buttons: „Download PowerPoint“ liefert eine originalgetreue .pptx, in der jede Folie ein Bild der Web-Präsentation ist. „Editable PowerPoint“ liefert eine .pptx, die aussieht wie die Web-Präsentation und in der jedes Wort in einem echten PowerPoint-Textfeld steht, das du ändern kannst. „PDF“ liefert eine Seite pro Folie. Im Free-Tarif lädst du eine Präsentation mit bis zu 10 Folien kostenlos herunter, mit einem kleinen PitchBoost-Badge auf jeder Folie. Mit einem kostenpflichtigen Tarif gehen auch längere Präsentationen, ohne Badge, ebenso mit einer einmaligen Zahlung für eine Präsentation (9 $ bis 25 Folien, 19 $ bis 60).",
+    "answer": "Öffne die Teilen-Ansicht der Präsentation und nutze die Download-Buttons: „Download PowerPoint“ liefert eine originalgetreue .pptx, in der jede Folie ein Bild der Web-Präsentation ist. „Editable PowerPoint“ liefert eine .pptx, die aussieht wie die Web-Präsentation und in der jedes Wort in einem echten PowerPoint-Textfeld steht, das du ändern kannst. „PDF“ liefert eine Seite pro Folie. Im Free-Tarif lädst du die ersten 10 Folien einer Präsentation kostenlos herunter, mit einem kleinen PitchBoost-Badge auf jeder Folie. Mit einem kostenpflichtigen Tarif bekommst du die ganze Präsentation, ohne Badge, ebenso mit einer einmaligen Zahlung für eine Präsentation (9 $ bis 25 Folien, 19 $ bis 60).",
     "steps": [
       {
         "title": "Präsentation öffnen",
@@ -192,11 +192,15 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       {
         "heading": "Das Badge",
         "paragraphs": [
-          "Im Free-Tarif trägt jede Folie ein kleines Badge „Powered by PitchBoost“, auch im Live-Link. Starter (7 $ im Monat) entfernt es aus jeder Präsentation und jedem Export. Für eine einzelne Präsentation geht das auch mit einem einmaligen Kauf für 9 $ in der Teilen-Ansicht, der zugleich die Downloads einer längeren Präsentation freischaltet."
+          "Im Free-Tarif trägt jede Folie ein kleines Badge „Powered by PitchBoost“, auch im Live-Link. Starter (7 $ im Monat) entfernt es aus jeder Präsentation und jedem Export. Für eine einzelne Präsentation geht das auch mit einem einmaligen Kauf für 9 $ in der Teilen-Ansicht, der zugleich alle Folien einer längeren Präsentation freischaltet, Downloads inklusive."
         ]
       }
     ],
     "faqs": [
+      {
+        "q": "Kann ich eine Präsentation mit mehr als 10 Folien kostenlos herunterladen?",
+        "a": "Ja, die ersten 10 Folien, als PowerPoint, PDF oder Google Slides, mit einem kleinen Badge auf jeder Folie. Die ganze Präsentation bekommst du mit einem kostenpflichtigen Tarif oder mit einer einmaligen Zahlung für diese Präsentation."
+      },
       {
         "q": "Kann ich herunterladen, ohne zu veröffentlichen?",
         "a": "Ja. Downloads funktionieren auch bei einem privaten Entwurf. Veröffentlichen brauchst du nur für den Web-Link."
@@ -207,7 +211,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "q": "Gibt es einen Export nach Google Slides?",
-        "a": "Ja. In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Download“ eine bearbeitbare Kopie der Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides. Der Export funktioniert wie die Downloads als PowerPoint und PDF: kostenlos bis 10 Folien, für eine längere Präsentation mit einem kostenpflichtigen Tarif oder einer einmaligen Zahlung."
+        "a": "Ja. In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Download“ eine bearbeitbare Kopie der Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides. Der Export funktioniert wie die Downloads als PowerPoint und PDF: die ersten 10 Folien kostenlos, eine längere Präsentation komplett mit einem kostenpflichtigen Tarif oder einer einmaligen Zahlung."
       }
     ],
     "related": ["share-a-deck-link", "google-slides-and-keynote", "credits-and-plans"],

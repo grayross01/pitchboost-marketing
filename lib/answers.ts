@@ -28,7 +28,7 @@ export const ANSWERS: AnswerPage[] = [
     "navLabel": "Is PitchBoost free?",
     "metaTitle": "Is PitchBoost Free? What the Free Plan Includes | PitchBoost",
     "metaDescription": "Yes. One AI deck a month with no card, and a deck of up to 10 slides downloads free as a PowerPoint, PDF or Google Slides copy. What is included, and what costs money.",
-    "shortAnswer": "Yes: PitchBoost has a free plan with no card and no end date, and a deck of up to 10 slides downloads free as a PowerPoint, a PDF or a Google Slides copy. It makes one AI deck a month, from a prompt or from a PowerPoint you already have, with a small PitchBoost badge on each slide. Decks past 10 slides, and decks without the badge, cost $9 once or from $7 a month.",
+    "shortAnswer": "Yes: PitchBoost has a free plan with no card and no end date, and a deck of up to 10 slides downloads free as a PowerPoint, a PDF or a Google Slides copy. It makes one AI deck a month, from a prompt or from a PowerPoint you already have, with a small PitchBoost badge on each slide. The slides past the first 10, and decks without the badge, cost $9 once or from $7 a month.",
     "sections": [
       {
         "title": "What the free plan includes",
@@ -36,7 +36,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "title": "Downloading the PowerPoint without paying",
-        "body": "When a deck has up to 10 slides, its share screen downloads it free: an editable PowerPoint with real text boxes, an exact-look PowerPoint, a PDF, or a copy in Google Slides. Each slide carries a small PitchBoost badge."
+        "body": "The share screen downloads a deck of up to 10 slides free: an editable PowerPoint with real text boxes, an exact-look PowerPoint, a PDF, or a copy in Google Slides. A longer deck gives you its first 10 slides the same way. Each slide carries a small PitchBoost badge."
       },
       {
         "title": "What works with no account at all",
@@ -48,7 +48,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "title": "What costs money",
-        "body": "Decks past 10 slides, decks without the badge, and more AI credits. $9 once finishes a single deck of up to 25 slides, and $19 one of up to 60, with no subscription. Starter is $7 a month for decks up to 25 slides, Pro is $29 for up to 60, and Business is $79 for teams. Downloading social posts and ads made from a deck, and publishing a website, also come with a paid plan."
+        "body": "The slides past the first 10, decks without the badge, and more AI credits. $9 once finishes a single deck of up to 25 slides, and $19 one of up to 60, with no subscription. Starter is $7 a month for decks up to 25 slides, Pro is $29 for up to 60, and Business is $79 for teams. Downloading social posts and ads made from a deck, and publishing a website, also come with a paid plan."
       }
     ],
     "faqs": [
@@ -58,7 +58,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "q": "What happens if my deck has more than 10 slides?",
-        "a": "The free plan builds a deck of up to 20 slides in full and opens the first 10. The rest open with a paid plan or a one-time payment for that deck: $9 up to 25 slides, $19 up to 60. When you redesign a longer PowerPoint, PitchBoost can also condense it to fit 10."
+        "a": "The free plan builds a deck of up to 20 slides in full and opens the first 10, which also download free. The rest open with a paid plan or a one-time payment for that deck: $9 up to 25 slides, $19 up to 60. When you redesign a longer PowerPoint, PitchBoost can also condense it to fit 10."
       },
       {
         "q": "Is there a watermark?",
@@ -82,7 +82,7 @@ export const ANSWERS: AnswerPage[] = [
     "sections": [
       {
         "title": "PitchBoost: one AI deck a month, up to 10 slides",
-        "body": "This one is ours, so try it next to the others. Type what the presentation is for, or upload a PowerPoint you already have, and download the result as an editable PowerPoint with real text boxes, an exact-look PowerPoint, a PDF or a Google Slides copy. No card, and a small badge on each slide. A longer deck, or one without the badge, is $9 once or from $7 a month."
+        "body": "This one is ours, so try it next to the others. Type what the presentation is for, or upload a PowerPoint you already have, and download the result as an editable PowerPoint with real text boxes, an exact-look PowerPoint, a PDF or a Google Slides copy. No card, and a small badge on each slide. The slides past the first 10, or a deck without the badge, cost $9 once or from $7 a month."
       },
       {
         "title": "Slidesgo: up to 3 presentations a month",
@@ -158,7 +158,7 @@ export const ANSWERS: AnswerPage[] = [
       },
       {
         "q": "Do I get an editable file back from an AI redesign?",
-        "a": "With PitchBoost, yes: an editable PowerPoint with real text boxes, a PDF and a shareable link, free up to 10 slides with a small badge. Longer decks, and decks without the badge, take a paid plan or a one-time payment from $9."
+        "a": "With PitchBoost, yes: an editable PowerPoint with real text boxes, a PDF and a shareable link, free for the first 10 slides with a small badge. A longer deck in full, and decks without the badge, take a paid plan or a one-time payment from $9."
       }
     ],
     "related": "powerpoint-redesign",

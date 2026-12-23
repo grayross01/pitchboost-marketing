@@ -274,7 +274,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       },
       {
         q: "Mi director de tesis quiere cambios en tres diapositivas. ¿Empiezo de nuevo?",
-        a: "No. Pídele a la IA que cambie cada una de esas diapositivas y el resto queda exactamente como estaba, o edítalas tú. Para la versión que vas a presentar, descarga el PowerPoint editable, con cuadros de texto reales y notas del orador breves incluidas; si pasa de 10 diapositivas, necesita un plan de pago o la opción de $9.",
+        a: "No. Pídele a la IA que cambie cada una de esas diapositivas y el resto queda exactamente como estaba, o edítalas tú. Para la versión que vas a presentar, descarga el PowerPoint editable, con cuadros de texto reales y notas del orador breves incluidas: las primeras 10 diapositivas son gratis, y una presentación más larga completa necesita un plan de pago o la opción de $9.",
       },
       {
         q: "¿Cuánto cuesta una presentación de defensa?",
@@ -762,7 +762,7 @@ export const PRESENTATIONS_ES: PresentationPage[] = [
       },
       {
         q: "¿Qué archivo les envío a los organizadores?",
-        a: "El que te pidan: un PDF, un PowerPoint de aspecto exacto, un PowerPoint editable con cuadros de texto reales o Google Slides. Las descargas son gratis hasta 10 diapositivas, con una pequeña insignia; más allá requieren un plan de pago (Starter a $7 al mes, Pro a $29) o $9 una sola vez por esa presentación.",
+        a: "El que te pidan: un PDF, un PowerPoint de aspecto exacto, un PowerPoint editable con cuadros de texto reales o Google Slides. Las primeras 10 diapositivas se descargan gratis, con una pequeña insignia; una presentación más larga completa requiere un plan de pago (Starter a $7 al mes, Pro a $29) o $9 una sola vez por esa presentación.",
       },
       {
         q: "¿Puedo dar la charla en otro idioma?",

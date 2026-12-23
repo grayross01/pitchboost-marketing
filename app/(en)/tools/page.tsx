@@ -13,7 +13,7 @@ const TOOLS = [
   {
     href: "/tools/free-ai-presentation-maker",
     title: "Free AI presentation maker",
-    desc: "Say what your presentation is about and get a designed deck at a link in about two minutes. A lesson, a report, a talk or a pitch. No account.",
+    desc: "Say what your presentation is about and get a designed deck at a link in about a minute. A lesson, a report, a talk or a pitch. No account.",
     tag: "For anyone who presents",
   },
   {
