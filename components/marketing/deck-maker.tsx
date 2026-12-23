@@ -124,7 +124,7 @@ export default function DeckMaker({
     return (
       <div style={{ maxWidth: 880, margin: "0 auto" }}>
         <DeckFrame src={state.shareUrl} title={strings.frameTitle} />
-        <p style={{ textAlign: "center", fontSize: 14, color: "var(--ds-text-secondary)", marginTop: 14, lineHeight: 1.6 }}>
+        <p style={{ textAlign: "center", textWrap: "balance", fontSize: 14, color: "var(--ds-text-secondary)", marginTop: 14, lineHeight: 1.6 }}>
           {strings.progress}{" "}
           <a href={state.shareUrl} target="_blank" rel="noopener" style={{ color: "#1F6B6B", fontWeight: 600 }}>{strings.openFull}</a>. {strings.linkLife}
         </p>
@@ -132,7 +132,7 @@ export default function DeckMaker({
           <a href={state.keepUrl} className="btn btn-primary btn-lg" onClick={() => trackEvent("tool_keep_clicked", { tool })}>{strings.keep}</a>
           <button type="button" className="btn btn-ghost btn-lg" onClick={() => { setState({ kind: "idle" }); setTyped(""); }}>{strings.another}</button>
         </div>
-        <p style={{ textAlign: "center", fontSize: 12, color: "var(--ds-text-tertiary)", marginTop: 10 }}>{strings.keepNote}</p>
+        <p style={{ textAlign: "center", textWrap: "balance", fontSize: 12, color: "var(--ds-text-tertiary)", marginTop: 10 }}>{strings.keepNote}</p>
       </div>
     );
   }
