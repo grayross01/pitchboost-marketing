@@ -430,7 +430,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
     metaDescription:
       "Monthly credits on every plan: a deck of up to 10 slides costs 100, each slide past 10 adds 8. What each plan includes, what resets each month, and how to buy more.",
     answer:
-      "Every PitchBoost plan includes a monthly credit allowance and every AI action has a fixed price: a deck (new or rebuilt) of up to 10 slides costs 100 credits, each slide past 10 adds 8 (4 on the new deck engine), an AI image is 10, a slide edit 10, a full-deck edit 50, a website scan 10. Free includes 150 credits a month (one deck), Starter 300, Pro 1,500 and Business 4,400. Plan credits reset every month; credits bought in a top-up pack (paid plans) carry over. In the app you see the percentage of your allowance used, never a running dollar figure.",
+      "Every PitchBoost plan includes a monthly credit allowance and every AI action has a fixed price: a deck (new or rebuilt) of up to 10 slides costs 100 credits, each slide past 10 adds 8 (4 on the new deck engine), an AI image is 10, a slide edit 10, a full-deck edit 50, a website scan 10 (on Free, your first scan costs nothing). Free includes 150 credits a month (one deck), Starter 300, Pro 1,500 and Business 4,400. Plan credits reset every month; credits bought in a top-up pack (paid plans) carry over. In the app you see the percentage of your allowance used, never a running dollar figure.",
     sections: [
       {
         heading: "The plans",
@@ -459,7 +459,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       {
         heading: "What is free",
         paragraphs: [
-          "Fact checking, chart extraction, publishing, sharing, viewing analytics and downloading files never cost credits. Only AI generation does.",
+          "Fact checking, chart extraction, publishing, sharing, viewing analytics and downloading files never cost credits. Only AI generation does. On the Free plan, your first website scan is free too.",
         ],
       },
     ],
@@ -478,7 +478,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
     ],
     related: ["slide-limits-by-plan", "download-powerpoint-or-pdf", "share-a-deck-link"],
-    updated: "2026-11-23",
+    updated: "2026-12-23",
   },
 
   {
