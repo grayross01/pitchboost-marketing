@@ -414,7 +414,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
     "category": "account",
     "title": "Como funcionam os créditos e os planos",
     "metaDescription": "Todo plano tem créditos mensais: até 10 slides custam 100 créditos e cada slide além de 10 soma 8. O que cada plano inclui, o que renova todo mês e como comprar mais.",
-    "answer": "Todo plano do PitchBoost inclui uma cota mensal de créditos, e cada ação de IA tem um preço fixo: uma apresentação (nova ou reconstruída) de até 10 slides custa 100 créditos, cada slide além de 10 soma 8 (4 no novo motor de apresentações), uma imagem com IA custa 10, uma edição de slide 10, uma edição da apresentação inteira 50, uma varredura de site 10. O Free inclui 150 créditos por mês (uma apresentação), o Starter 300, o Pro 1.500 e o Business 4.400. Os créditos do plano renovam todo mês; os créditos comprados em um pacote extra (planos pagos) passam para o mês seguinte. No app você vê a porcentagem da sua cota já usada, nunca um valor corrente em dólares.",
+    "answer": "Todo plano do PitchBoost inclui uma cota mensal de créditos, e cada ação de IA tem um preço fixo: uma apresentação (nova ou reconstruída) de até 10 slides custa 100 créditos, cada slide além de 10 soma 8 (4 no novo motor de apresentações), uma imagem com IA custa 10, uma edição de slide 10, uma edição da apresentação inteira 50, uma varredura de site 10 (no Free, a primeira não custa nada). O Free inclui 150 créditos por mês (uma apresentação), o Starter 300, o Pro 1.500 e o Business 4.400. Os créditos do plano renovam todo mês; os créditos comprados em um pacote extra (planos pagos) passam para o mês seguinte. No app você vê a porcentagem da sua cota já usada, nunca um valor corrente em dólares.",
     "sections": [
       {
         "heading": "Os planos",
@@ -443,7 +443,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       {
         "heading": "O que é gratuito",
         "paragraphs": [
-          "Verificação de fatos, extração de gráficos, publicação, compartilhamento, consulta às análises e download de arquivos nunca custam créditos. Só a geração por IA custa."
+          "Verificação de fatos, extração de gráficos, publicação, compartilhamento, consulta às análises e download de arquivos nunca custam créditos. Só a geração por IA custa. No plano Free, a primeira varredura do seu site também é grátis."
         ]
       }
     ],
@@ -466,7 +466,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       "download-powerpoint-or-pdf",
       "share-a-deck-link"
     ],
-    "updated": "2026-11-23"
+    "updated": "2026-12-23"
   },
   {
     "slug": "how-long-does-a-deck-take",

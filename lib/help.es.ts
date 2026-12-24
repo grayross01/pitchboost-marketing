@@ -414,7 +414,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
     "category": "account",
     "title": "Cómo funcionan los créditos y los planes",
     "metaDescription": "Créditos mensuales en cada plan: hasta 10 diapositivas cuestan 100 y cada diapositiva por encima de 10 suma 8. Qué incluye cada plan, qué se renueva y cómo comprar más.",
-    "answer": "Cada plan de PitchBoost incluye una asignación mensual de créditos y cada acción de IA tiene un precio fijo: una presentación (nueva o reconstruida) de hasta 10 diapositivas cuesta 100 créditos, cada diapositiva por encima de 10 suma 8 (4 con el nuevo motor de presentaciones), una imagen con IA 10, editar una diapositiva 10, editar la presentación completa 50, escanear un sitio web 10. Free incluye 150 créditos al mes (una presentación), Starter 300, Pro 1,500 y Business 4,400. Los créditos del plan se renuevan cada mes; los créditos comprados en un paquete adicional (planes de pago) se conservan. En la aplicación ves el porcentaje de tu asignación que has usado, nunca una cifra en dólares que vaya sumando.",
+    "answer": "Cada plan de PitchBoost incluye una asignación mensual de créditos y cada acción de IA tiene un precio fijo: una presentación (nueva o reconstruida) de hasta 10 diapositivas cuesta 100 créditos, cada diapositiva por encima de 10 suma 8 (4 con el nuevo motor de presentaciones), una imagen con IA 10, editar una diapositiva 10, editar la presentación completa 50, escanear un sitio web 10 (en Free, el primer escaneo no cuesta nada). Free incluye 150 créditos al mes (una presentación), Starter 300, Pro 1,500 y Business 4,400. Los créditos del plan se renuevan cada mes; los créditos comprados en un paquete adicional (planes de pago) se conservan. En la aplicación ves el porcentaje de tu asignación que has usado, nunca una cifra en dólares que vaya sumando.",
     "sections": [
       {
         "heading": "Los planes",
@@ -443,7 +443,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       {
         "heading": "Qué es gratis",
         "paragraphs": [
-          "Verificar datos, extraer gráficos, publicar, compartir, ver analíticas y descargar archivos nunca cuesta créditos. Solo la generación con IA los usa."
+          "Verificar datos, extraer gráficos, publicar, compartir, ver analíticas y descargar archivos nunca cuesta créditos. Solo la generación con IA los usa. En el plan Free, el primer escaneo de tu sitio web también es gratis."
         ]
       }
     ],
@@ -466,7 +466,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       "download-powerpoint-or-pdf",
       "share-a-deck-link"
     ],
-    "updated": "2026-11-23"
+    "updated": "2026-12-23"
   },
   {
     "slug": "how-long-does-a-deck-take",

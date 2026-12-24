@@ -394,7 +394,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
     "category": "account",
     "title": "Comment fonctionnent les crédits et les offres",
     "metaDescription": "Des crédits mensuels avec chaque offre : une présentation jusqu'à 10 diapositives coûte 100 crédits, chaque diapositive au-delà de 10 en ajoute 8. Ce que comprend chaque offre, ce qui se renouvelle chaque mois et comment en acheter davantage.",
-    "answer": "Chaque offre PitchBoost comprend une allocation mensuelle de crédits, et chaque action IA a un prix fixe : une présentation (nouvelle ou refaite) jusqu'à 10 diapositives coûte 100 crédits, chaque diapositive au-delà de 10 en ajoute 8 (4 avec le nouveau moteur de présentation), une image IA coûte 10, la modification d'une diapositive 10, la modification de toute la présentation 50, l'analyse d'un site web 10. L'offre gratuite comprend 150 crédits par mois (une présentation), Starter 300, Pro 1 500 et Business 4 400. Les crédits de l'offre se renouvellent chaque mois ; les crédits achetés en pack de recharge (offres payantes) sont reportés. Dans l'application, vous voyez le pourcentage de votre allocation utilisé, jamais un montant en dollars cumulé.",
+    "answer": "Chaque offre PitchBoost comprend une allocation mensuelle de crédits, et chaque action IA a un prix fixe : une présentation (nouvelle ou refaite) jusqu'à 10 diapositives coûte 100 crédits, chaque diapositive au-delà de 10 en ajoute 8 (4 avec le nouveau moteur de présentation), une image IA coûte 10, la modification d'une diapositive 10, la modification de toute la présentation 50, l'analyse d'un site web 10 (avec l'offre gratuite, la première ne coûte rien). L'offre gratuite comprend 150 crédits par mois (une présentation), Starter 300, Pro 1 500 et Business 4 400. Les crédits de l'offre se renouvellent chaque mois ; les crédits achetés en pack de recharge (offres payantes) sont reportés. Dans l'application, vous voyez le pourcentage de votre allocation utilisé, jamais un montant en dollars cumulé.",
     "sections": [
       {
         "heading": "Les offres",
@@ -423,7 +423,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       {
         "heading": "Ce qui est gratuit",
         "paragraphs": [
-          "La vérification des faits, l'extraction des graphiques, la publication, le partage, la consultation des statistiques et le téléchargement des fichiers ne coûtent jamais de crédits. Seule la génération par IA en consomme."
+          "La vérification des faits, l'extraction des graphiques, la publication, le partage, la consultation des statistiques et le téléchargement des fichiers ne coûtent jamais de crédits. Seule la génération par IA en consomme. Avec l'offre gratuite, la première analyse de votre site web est gratuite aussi."
         ]
       }
     ],
@@ -442,7 +442,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       }
     ],
     "related": ["slide-limits-by-plan", "download-powerpoint-or-pdf", "share-a-deck-link"],
-    "updated": "2026-11-23"
+    "updated": "2026-12-23"
   },
 
   {

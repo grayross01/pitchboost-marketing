@@ -394,7 +394,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "category": "account",
     "title": "So funktionieren Credits und Tarife",
     "metaDescription": "Jeder Tarif hat monatliche Credits: 100 pro Präsentation bis 10 Folien, 8 für jede Folie über 10. Was jeder Tarif enthält, was verfällt und wie du nachkaufst.",
-    "answer": "Jeder PitchBoost-Tarif enthält ein monatliches Credit-Kontingent, und jede KI-Aktion hat einen festen Preis: Eine Präsentation (neu oder neu aufgebaut) mit bis zu 10 Folien kostet 100 Credits, jede Folie über 10 kostet 8 mehr (4 mit der neuen Präsentations-Engine), ein KI-Bild 10, eine Änderung an einer Folie 10, an der ganzen Präsentation 50, ein Website-Scan 10. Free enthält 150 Credits im Monat (genug für eine Präsentation), Starter 300, Pro 1.500 und Business 4.400. Die Tarif-Credits werden jeden Monat zurückgesetzt; Credits aus einem Credit-Paket (in kostenpflichtigen Tarifen) bleiben erhalten. In der App siehst du, wie viel Prozent deines Kontingents verbraucht sind, aber keinen laufenden Dollarbetrag.",
+    "answer": "Jeder PitchBoost-Tarif enthält ein monatliches Credit-Kontingent, und jede KI-Aktion hat einen festen Preis: Eine Präsentation (neu oder neu aufgebaut) mit bis zu 10 Folien kostet 100 Credits, jede Folie über 10 kostet 8 mehr (4 mit der neuen Präsentations-Engine), ein KI-Bild 10, eine Änderung an einer Folie 10, an der ganzen Präsentation 50, ein Website-Scan 10 (im Free-Tarif kostet der erste nichts). Free enthält 150 Credits im Monat (genug für eine Präsentation), Starter 300, Pro 1.500 und Business 4.400. Die Tarif-Credits werden jeden Monat zurückgesetzt; Credits aus einem Credit-Paket (in kostenpflichtigen Tarifen) bleiben erhalten. In der App siehst du, wie viel Prozent deines Kontingents verbraucht sind, aber keinen laufenden Dollarbetrag.",
     "sections": [
       {
         "heading": "Die Tarife",
@@ -423,7 +423,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       {
         "heading": "Was kostenlos ist",
         "paragraphs": [
-          "Keine Credits kosten: Faktencheck, Auslesen von Diagrammen, Veröffentlichen, Teilen, Statistiken ansehen und Dateien herunterladen. Credits kostet nur, was die KI erzeugt."
+          "Keine Credits kosten: Faktencheck, Auslesen von Diagrammen, Veröffentlichen, Teilen, Statistiken ansehen und Dateien herunterladen. Credits kostet nur, was die KI erzeugt. Im Free-Tarif ist auch der erste Scan deiner Website kostenlos."
         ]
       }
     ],
@@ -442,7 +442,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["slide-limits-by-plan", "download-powerpoint-or-pdf", "share-a-deck-link"],
-    "updated": "2026-11-23"
+    "updated": "2026-12-23"
   },
 
   {
