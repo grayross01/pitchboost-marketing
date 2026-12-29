@@ -13,6 +13,12 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-29",
+    title: "AI photos in your decks, when you ask for them",
+    body: "Ask for photos when you describe a deck, or ask the AI in the editor for one, and it makes them for the slides they belong on: up to five in a new deck, each in the shape of its place. They come with every paid plan. Your own pictures go in on every plan, and they are the way to show a real person, your office or your product.",
+    area: "Decks",
+  },
+  {
     date: "2026-12-22",
     title: "The first 10 slides of a longer deck download free too",
     body: "On the free plan a deck of more than 10 slides used to give you no file at all. Now its first 10 slides download as a PowerPoint, a PDF or a Google Slides copy, with a small PitchBoost badge on each one. The whole deck comes with a plan or a one-time payment for that deck.",

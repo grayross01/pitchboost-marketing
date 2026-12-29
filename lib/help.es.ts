@@ -420,7 +420,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
         "heading": "Los planes",
         "paragraphs": [
           "Free: 150 créditos al mes, un negocio, presentaciones de hasta 10 diapositivas con una pequeña insignia, un enlace en vivo para compartir con analíticas completas de visualización y plantillas guardadas. Las descargas en PowerPoint, PDF y Google Slides están incluidas, con la insignia. No se requiere tarjeta.",
-          "Starter, $7 al mes: más créditos de IA, 300 al mes, negocios ilimitados, presentaciones de hasta 25 diapositivas, sin insignia en ningún lugar, descargas de PowerPoint, PDF y Google Slides, paquetes adicionales.",
+          "Starter, $7 al mes: más créditos de IA, 300 al mes, negocios ilimitados, presentaciones de hasta 25 diapositivas, sin insignia en ningún lugar, fotos con IA en tus presentaciones, descargas de PowerPoint, PDF y Google Slides, paquetes adicionales.",
           "Pro, $29 al mes: aún más créditos de IA, 1,500 al mes, presentaciones de hasta 60 diapositivas, dominios personalizados, acceso a la API y al MCP.",
           "Business, $79 al mes: nuestra mayor asignación de créditos de IA, 4,400 al mes, exportación de analíticas y envío desde tu propio dominio.",
           "Las analíticas completas de visualización, las plantillas guardadas y los compañeros de equipo están en todos los planes, Free incluido, sin costo por persona. Todos comparten los créditos de IA del espacio de trabajo.",
@@ -457,6 +457,10 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
         "a": "En la aplicación, abre Configuración y ve a \"Plan y facturación\". Los cambios se aplican de inmediato; si cancelas, conservas el plan de pago hasta el final del periodo que ya pagaste."
       },
       {
+        "q": "¿Puede la IA crear fotos para mi presentación?",
+        "a": "Sí, con todos los planes de pago. Pídelas al describir la presentación (\"con fotos realistas de cada clima\") y entran hasta cinco, cada una hecha para su diapositiva. En el editor, pide una para la diapositiva en la que estás. Tus propias fotos se pueden poner en todos los planes, Free incluido, y para mostrar a una persona real, tu oficina o tu producto son la única opción: una foto con IA no puede."
+      },
+      {
         "q": "¿Puedo quitar la insignia sin una suscripción?",
         "a": "Sí. La pantalla de compartir ofrece quitarla de esa presentación con un pago único. Starter la quita de todas las presentaciones."
       }
@@ -466,7 +470,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       "download-powerpoint-or-pdf",
       "share-a-deck-link"
     ],
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   {
     "slug": "how-long-does-a-deck-take",

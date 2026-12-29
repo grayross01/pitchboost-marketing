@@ -436,7 +436,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
         heading: "The plans",
         paragraphs: [
           "Free: 150 credits a month, one deal, decks up to 10 slides with a small badge, a shareable live link with full viewer analytics and saved templates. The PowerPoint, PDF and Google Slides downloads are included, with the badge. No card required.",
-          "Starter, $7 a month: more AI credits, 300 a month, unlimited deals, decks up to 25 slides, no badge anywhere, PowerPoint, PDF and Google Slides downloads, top-up packs.",
+          "Starter, $7 a month: more AI credits, 300 a month, unlimited deals, decks up to 25 slides, no badge anywhere, AI photos in your decks, PowerPoint, PDF and Google Slides downloads, top-up packs.",
           "Pro, $29 a month: even more AI credits, 1,500 a month, decks up to 60 slides, custom domains, API and MCP access.",
           "Business, $79 a month: our largest AI credit allowance, 4,400 a month, analytics export, and sending from your own domain.",
           "Full viewer analytics, saved templates and teammates are on every plan, Free included, at no charge per person. Everyone shares the workspace's AI credits.",
@@ -473,12 +473,16 @@ export const HELP_ARTICLES: HelpArticle[] = [
         a: "In the app, open Settings and go to \"Plan & Billing\". Changes apply immediately; cancelling keeps the paid plan until the end of the period you already paid for.",
       },
       {
+        q: "Can the AI make photos for my deck?",
+        a: "Yes, on every paid plan. Ask for them when you describe the deck (\"with realistic photos of each climate\") and up to five go in, each made for its slide. In the editor, ask for one on the slide you are on. Your own pictures go in on every plan, Free included, and to show a real person, your office or your product they are the only way: an AI photo cannot.",
+      },
+      {
         q: "Can I remove the badge without a subscription?",
         a: "Yes. The share screen offers a one-time removal for that deck. Starter removes it from every deck.",
       },
     ],
     related: ["slide-limits-by-plan", "download-powerpoint-or-pdf", "share-a-deck-link"],
-    updated: "2026-12-28",
+    updated: "2026-12-29",
   },
 
   {
