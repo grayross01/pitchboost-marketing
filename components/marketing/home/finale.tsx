@@ -1,4 +1,5 @@
 // Part of the home page (home-view.tsx puts the sections together, in every language). The look was approved as a mockup in November 2026; the inline styles carry it over as drawn.
+import WholeTopic from "../whole-topic";
 import { SIGNUP_REBUILD, SIGNUP_URL } from "./links";
 import { arrow } from "./local-link";
 import { HOME_COPY } from "@/lib/home-i18n";
@@ -17,6 +18,7 @@ export default function Finale({ locale }: { locale: Locale }) {
           <label htmlFor="sh-topic-2" style={{ position: "absolute", width: "1px", height: "1px", overflow: "hidden", clipPath: "inset(50%)" }}>{t.label}</label>
           <input id="sh-topic-2" name="prompt" type="text" required maxLength={1000} autoComplete="off" placeholder={t.label} style={{ flex: "999 1 260px", minWidth: "0", height: "58px", boxSizing: "border-box", padding: "0 18px", border: "2px solid #D5E7E9", borderRadius: "16px", background: "#F6FAF9", font: "inherit", fontSize: "18px", color: "#0B2E36" }} />
           <button className="sh-btn" type="submit" style={{ flex: "1 0 auto", height: "58px", padding: "0 26px", border: "0", borderRadius: "16px", background: "#FFD15C", color: "#0B2E36", font: "inherit", fontWeight: "700", fontSize: "18px", cursor: "pointer" }}>{t.submit}</button>
+          <WholeTopic />
         </form>
         <a href={SIGNUP_REBUILD} className="sh-finale-file">{t.file} {arrow(locale)}</a>
         <p style={{ margin: "0", fontSize: "14px", color: "#A9C4C6" }}>{t.fine}</p>
