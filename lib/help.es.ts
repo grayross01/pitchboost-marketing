@@ -17,7 +17,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
     "steps": [
       {
         "title": "Inicia sesión y elige \"Rediseñar una presentación\"",
-        "body": "Crea una cuenta gratuita o inicia sesión. Una cuenta nueva elige \"Rediseñar una presentación que ya tengo\" en su primera pantalla; después, es la tarjeta \"Rediseñar una presentación\" de Inicio. Si vienes de una página de rediseño de este sitio, llegas ahí automáticamente."
+        "body": "Crea una cuenta gratuita o inicia sesión. La primera pantalla de una cuenta nueva te pide la presentación directamente; después, es la tarjeta \"Rediseñar una presentación\" de Inicio. Si vienes de una página de rediseño de este sitio, llegas ahí automáticamente."
       },
       {
         "title": "Sube el .pptx o el PDF",
@@ -25,7 +25,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       },
       {
         "title": "Ingresa el sitio web de tu empresa",
-        "body": "PitchBoost lo escanea durante unos 15 segundos y captura tu logo, colores de marca, fuentes y tono de voz. Si capturó el logo incorrecto, reemplázalo ahí mismo antes de generar."
+        "body": "PitchBoost lo escanea durante unos 15 segundos y captura tu logo, colores de marca, fuentes y tono de voz. ¿No tienes sitio web? Deja la casilla vacía. Si capturó el logo incorrecto, puedes añadir el correcto junto a tu primera presentación terminada, y en cualquier momento en el kit de marca."
       },
       {
         "title": "Decide qué hacer con una presentación larga",
@@ -33,7 +33,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       },
       {
         "title": "Inicia la reconstrucción y espera, o sal",
-        "body": "En Inicio, pulsa la flecha del cuadro de texto; en la primera pantalla de una cuenta nueva, haz clic en Generar. La reconstrucción suele tardar de 2 a 5 minutos, incluida una revisión de calidad. Puedes ver cómo llegan las diapositivas o cerrar la pestaña: PitchBoost te envía por correo un enlace a la presentación terminada."
+        "body": "En Inicio, pulsa la flecha del cuadro de texto; en la primera pantalla de una cuenta nueva, haz clic en \"Crear mi presentación\". La reconstrucción suele tardar de 2 a 5 minutos, incluida una revisión de calidad. Puedes ver cómo llegan las diapositivas o cerrar la pestaña: PitchBoost te envía por correo un enlace a la presentación terminada."
       },
       {
         "title": "Revisa, edita, comparte",
@@ -75,7 +75,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       "download-powerpoint-or-pdf",
       "how-long-does-a-deck-take"
     ],
-    "updated": "2026-12-22"
+    "updated": "2026-12-28"
   },
   {
     "slug": "google-slides-and-keynote",
@@ -454,7 +454,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       },
       {
         "q": "¿Cómo cambio o cancelo mi plan?",
-        "a": "En la aplicación, abre Configuración y elige Plan. Los cambios se aplican de inmediato; si cancelas, conservas el plan de pago hasta el final del periodo que ya pagaste."
+        "a": "En la aplicación, abre Configuración y ve a \"Plan y facturación\". Los cambios se aplican de inmediato; si cancelas, conservas el plan de pago hasta el final del periodo que ya pagaste."
       },
       {
         "q": "¿Puedo quitar la insignia sin una suscripción?",
@@ -466,7 +466,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       "download-powerpoint-or-pdf",
       "share-a-deck-link"
     ],
-    "updated": "2026-12-23"
+    "updated": "2026-12-28"
   },
   {
     "slug": "how-long-does-a-deck-take",
@@ -510,15 +510,15 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
     "category": "redesign",
     "title": "Cómo PitchBoost captura tu marca y cómo modificarla",
     "metaDescription": "PitchBoost captura tu logo, colores, tipografías y tono desde tu sitio web en unos 15 segundos. Cómo revisarlo, reemplazar el logo y añadir imágenes.",
-    "answer": "PitchBoost toma tu marca desde tu sitio web: ingresa la dirección y un escaneo de 15 segundos captura tu logo, colores de marca, tipografías y tono de voz. Ves el resultado antes de que se genere nada y puedes reemplazar el logo o añadir imágenes. El rediseño se construye a partir de esa marca, no de una plantilla, así que la presentación se ve como tu empresa y no como una herramienta de diapositivas.",
+    "answer": "PitchBoost toma tu marca desde tu sitio web: ingresa la dirección y un escaneo de 15 segundos captura tu logo, colores de marca, tipografías y tono de voz. Junto a tu primera presentación terminada puedes reemplazar el logo, elegir otro color o añadir imágenes, y el kit de marca guarda tu logo y tus colores para todas las siguientes. El rediseño se construye a partir de esa marca, no de una plantilla, así que la presentación se ve como tu empresa y no como una herramienta de diapositivas.",
     "steps": [
       {
         "title": "Ingresa tu sitio web",
-        "body": "En el paso del sitio web, pega la dirección de tu página principal. PitchBoost obtiene la página, lee tus servicios y propuesta de valor, y extrae colores, tipografías y el logo."
+        "body": "Pega la dirección de tu página principal en la casilla \"Tu sitio web\" de la primera pantalla de una cuenta nueva. Más adelante lo haces en el kit de marca, con \"Leerlo de nuestra web\". PitchBoost obtiene la página, lee tus servicios y propuesta de valor, y extrae colores, tipografías y el logo."
       },
       {
         "title": "Revisa la marca capturada",
-        "body": "La siguiente pantalla muestra lo que se encontró. Si el logo es incorrecto (una insignia de un socio, un ícono en lugar del logotipo), haz clic en \"¿No es tu logotipo? Cámbialo\" y sube un PNG o SVG."
+        "body": "El kit de marca, en \"Marca y biblioteca\" del menú, muestra lo que se encontró. Si el logo es incorrecto (una insignia de un socio, un ícono en lugar del logotipo), sube ahí el tuyo en PNG o SVG. En tu primera presentación también puedes hacerlo justo al lado de las diapositivas terminadas, en \"Hazla tuya\"."
       },
       {
         "title": "Añade imágenes si las tienes",
@@ -529,7 +529,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       {
         "heading": "Aún no tienes sitio web",
         "paragraphs": [
-          "Elige \"No tengo sitio web\" en el paso del sitio web y describe tu negocio en su lugar. PitchBoost elige una paleta y tipografía que se ajustan a la descripción, y puedes subir un logo manualmente."
+          "Deja vacía la casilla del sitio web y cuenta en pocas palabras a qué se dedica tu negocio. PitchBoost elige una paleta y una tipografía que le vayan bien, y puedes subir un logo manualmente."
         ]
       }
     ],
@@ -548,7 +548,7 @@ export const HELP_ARTICLES_ES: HelpArticle[] = [
       "google-slides-and-keynote",
       "how-long-does-a-deck-take"
     ],
-    "updated": "2026-09-16"
+    "updated": "2026-12-28"
   },
   {
     "slug": "crm-workflow-decks",

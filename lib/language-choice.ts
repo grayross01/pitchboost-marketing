@@ -6,12 +6,12 @@
  * (components/marketing/language-list.tsx), the two ways the site offers
  * another language.
  *
- * Nobody is sent to a language automatically, and the site never reads the
- * choice back. A first-visit redirect by browser language and a note
- * offering the visitor's language were live for 20 hours on Nov 23-24 2026
- * and taken off: signups fell by more than half while they were on. They
- * are in the history (marketing PR 101) if they are tried again, one at a
- * time.
+ * Nobody is sent to a language automatically, and the site reads the choice
+ * back only to leave it as it is (rememberIfNonePicked). A first-visit
+ * redirect by browser language and a note offering the visitor's language
+ * were live for 20 hours on Nov 23-24 2026 and taken off: signups fell by
+ * more than half while they were on. They are in the history (marketing PR
+ * 101) if they are tried again, one at a time.
  */
 import { LOCALES, LOCALE_PREFIX, localeOfPath, type Locale } from "./locales";
 
@@ -54,8 +54,7 @@ export function languageLinks(pathname: string, pages: PageLanguages): LanguageL
  * The cookie a picked language is kept in, for a year. The app reads the
  * same cookie (its src/i18n/config.ts, LOCALE_COOKIE) before the browser's
  * language, so a visitor who picks a language here gets the app in it when
- * they sign up or log in, and email after that. The app has no German yet:
- * with "de" it falls back to the browser's language, then English.
+ * they sign up or log in, and email after that.
  */
 const LANGUAGE_COOKIE = "pb_locale";
 const YEAR = 60 * 60 * 24 * 365;
@@ -74,4 +73,18 @@ export function rememberLanguage(locale: Locale): void {
   } catch {
     /* cookies are blocked: the link still leads to the page in that language */
   }
+}
+
+/**
+ * The same for someone who signs up from a page in this language and never
+ * picked one (components/marketing/signup-language.tsx). A choice made here
+ * or in the app's settings stays as it is.
+ */
+export function rememberIfNonePicked(locale: Locale): void {
+  try {
+    if (document.cookie.split("; ").some((c) => c.startsWith(`${LANGUAGE_COOKIE}=`))) return;
+  } catch {
+    return;
+  }
+  rememberLanguage(locale);
 }

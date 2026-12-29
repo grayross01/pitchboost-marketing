@@ -4,10 +4,11 @@ import type { HelpArticle } from "./help";
  * German (du) translation of lib/help.ts. Slugs match the English articles
  * one to one so hreflang works. Keep in sync: when a fact, price or step
  * changes in help.ts, change it here too and move `updated`.
- * The PitchBoost app has no German interface yet, so its on-screen labels are
- * quoted in English, in „ “ (for example „Redesign a deck“). Labels on Claude's,
- * ChatGPT's and the CRM's screens stay in English too; PowerPoint, Google
- * Slides and Keynote menus use their German names.
+ * Labels of the PitchBoost app are quoted as its German interface has them,
+ * in „ “ (for example „Präsentation neu gestalten“): look them up in the app's
+ * src/i18n/de. Labels on Claude's, ChatGPT's and the CRM's screens stay in
+ * English, our own page inside the CRM included; PowerPoint, Google Slides and
+ * Keynote menus use their German names.
  */
 export const HELP_ARTICLES_DE: HelpArticle[] = [
   {
@@ -15,11 +16,11 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "category": "redesign",
     "title": "So gestaltest du eine PowerPoint mit PitchBoost neu",
     "metaDescription": "Lade eine .pptx hoch, nenne deine Website, und in wenigen Minuten ist die Präsentation im Design deiner Marke da. Alle Schritte und was aus dem Inhalt wird.",
-    "answer": "Um eine PowerPoint in PitchBoost neu zu gestalten, wählst du nach der Anmeldung „Redesign a deck“, lädst die .pptx oder ein PDF der Präsentation hoch (bis 50 MB und 75 Folien), gibst die Website deiner Firma ein, damit PitchBoost dein Logo und deine Farben übernehmen kann, und startest den Neuaufbau. Nach etwa 2 bis 5 Minuten ist die neue Präsentation da, als Web-Präsentation, die du bearbeiten, als Link teilen, als PowerPoint oder PDF herunterladen oder in Google Slides öffnen kannst. Der Inhalt deiner Folien wird übernommen; Layout, Typografie, Abstände und Markenauftritt baut PitchBoost neu auf.",
+    "answer": "Um eine PowerPoint in PitchBoost neu zu gestalten, wählst du nach der Anmeldung „Präsentation neu gestalten“, lädst die .pptx oder ein PDF der Präsentation hoch (bis 50 MB und 75 Folien), gibst die Website deiner Firma ein, damit PitchBoost dein Logo und deine Farben übernehmen kann, und startest den Neuaufbau. Nach etwa 2 bis 5 Minuten ist die neue Präsentation da, als Web-Präsentation, die du bearbeiten, als Link teilen, als PowerPoint oder PDF herunterladen oder in Google Slides öffnen kannst. Der Inhalt deiner Folien wird übernommen; Layout, Typografie, Abstände und Markenauftritt baut PitchBoost neu auf.",
     "steps": [
       {
-        "title": "Anmelden und „Redesign a deck“ wählen",
-        "body": "Lege ein kostenloses Konto an oder melde dich an. Mit einem neuen Konto wählst du auf dem ersten Bildschirm „Redesign a deck I have“; danach ist es die Karte „Redesign a deck“ auf der Seite „Home“. Kommst du von einer Redesign-Seite dieser Website, landest du automatisch dort."
+        "title": "Anmelden und „Präsentation neu gestalten“ wählen",
+        "body": "Lege ein kostenloses Konto an oder melde dich an. Der erste Bildschirm eines neuen Kontos fragt gleich nach der Präsentation; danach ist es die Karte „Präsentation neu gestalten“ auf der Startseite. Kommst du von einer Redesign-Seite dieser Website, landest du automatisch dort."
       },
       {
         "title": "PowerPoint-Datei oder PDF hochladen",
@@ -27,7 +28,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "title": "Website deiner Firma eingeben",
-        "body": "PitchBoost scannt sie etwa 15 Sekunden lang und erfasst dein Logo, deine Markenfarben, Schriften und Tonalität. Hat PitchBoost das falsche Logo erwischt, tauschst du es direkt dort aus, bevor die Erstellung startet."
+        "body": "PitchBoost scannt sie etwa 15 Sekunden lang und erfasst dein Logo, deine Markenfarben, Schriften und Tonalität. Keine Website? Lass das Feld leer. Hat PitchBoost das falsche Logo erwischt, fügst du das richtige neben deiner fertigen ersten Präsentation hinzu oder jederzeit im Marken-Kit."
       },
       {
         "title": "Entscheiden, was mit einer langen Präsentation passiert",
@@ -35,7 +36,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "title": "Neuaufbau starten, dann warten oder gehen",
-        "body": "Auf der Seite „Home“ drückst du den Pfeil im Eingabefeld, auf dem ersten Bildschirm eines neuen Kontos klickst du auf „Generate“. Der Neuaufbau dauert meist 2 bis 5 Minuten, inklusive Qualitätsprüfung. Du kannst zusehen, wie die Folien eintrudeln, oder den Tab schließen: PitchBoost schickt dir per E-Mail einen Link zur fertigen Präsentation."
+        "body": "Auf der Startseite drückst du den Pfeil im Eingabefeld, auf dem ersten Bildschirm eines neuen Kontos klickst du auf „Präsentation erstellen“. Der Neuaufbau dauert meist 2 bis 5 Minuten, inklusive Qualitätsprüfung. Du kannst zusehen, wie die Folien eintrudeln, oder den Tab schließen: PitchBoost schickt dir per E-Mail einen Link zur fertigen Präsentation."
       },
       {
         "title": "Prüfen, bearbeiten, teilen",
@@ -72,7 +73,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["google-slides-and-keynote", "slide-limits-by-plan", "download-powerpoint-or-pdf", "how-long-does-a-deck-take"],
-    "updated": "2026-11-25"
+    "updated": "2026-12-28"
   },
 
   {
@@ -92,14 +93,14 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "title": "Die .pptx bei PitchBoost hochladen",
-        "body": "Melde dich an, wähle „Redesign a deck“ und ziehe die exportierte Datei hinein. Gib dann deine Website an, damit der Neuaufbau im Design deiner Marke entsteht."
+        "body": "Melde dich an, wähle „Präsentation neu gestalten“ und ziehe die exportierte Datei hinein. Gib dann deine Website an, damit der Neuaufbau im Design deiner Marke entsteht."
       }
     ],
     "sections": [
       {
         "heading": "Danach zurück zu Google Slides oder Keynote",
         "paragraphs": [
-          "In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Download“ eine bearbeitbare Kopie der Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides (beim ersten Mal fragt Google, ob du das erlaubst). Für Keynote lädst du die bearbeitbare PowerPoint-Datei („Editable PowerPoint“) herunter: Keynote öffnet .pptx direkt. Jedes Wort bleibt bearbeitbar. Der Link zur Web-Präsentation funktioniert auch für sich allein, ganz ohne App."
+          "In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Herunterladen“ eine bearbeitbare Kopie der Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides (beim ersten Mal fragt Google, ob du das erlaubst). Für Keynote lädst du die bearbeitbare PowerPoint-Datei („Bearbeitbare PowerPoint“) herunter: Keynote öffnet .pptx direkt. Jedes Wort bleibt bearbeitbar. Der Link zur Web-Präsentation funktioniert auch für sich allein, ganz ohne App."
         ]
       }
     ],
@@ -114,7 +115,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["redesign-a-powerpoint", "download-powerpoint-or-pdf", "brand-from-your-website"],
-    "updated": "2026-11-10"
+    "updated": "2026-12-28"
   },
 
   {
@@ -134,7 +135,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
         "heading": "Gesperrte Folien oder eine kürzere Präsentation",
         "paragraphs": [
           "Liegt eine Präsentation über deinem Limit, baut PitchBoost sie trotzdem auf. Die Folien innerhalb deines Limits sind offen; die übrigen sind ebenfalls fertig und werden unscharf mit einem Schloss angezeigt. Der kostenlose Link zeigt allen die offenen Folien, und alle Folien, sobald du freischaltest. Im Free-Tarif lädst du die offenen Folien außerdem kostenlos herunter, als PowerPoint, PDF oder Google Slides, mit einem kleinen Badge. Die übrigen schaltest du in der Teilen-Ansicht frei: mit einem Tarif, dessen Limit die Präsentation abdeckt, oder mit einer einmaligen Zahlung für diese Präsentation, die auch den Download der ganzen Präsentation bringt und das Badge entfernt.",
-          "Lieber eine kürzere Präsentation? Vor dem Aufbau kannst du stattdessen wählen, sie auf dein Limit zu verdichten („Condense“). Verdichten behält den roten Faden und schreibt Folien so um, dass alles hineinpasst. Das passt zu einem Pitch: Die meisten überzeugenden Pitch-Decks haben 10 bis 15 Folien. Behalte alle Folien, wenn die Präsentation eine Abfolge ist (ein Schulungsmodul, ein Prozess Schritt für Schritt), bei der die Reihenfolge mehr zählt als die Länge."
+          "Lieber eine kürzere Präsentation? Vor dem Aufbau kannst du stattdessen wählen, sie auf dein Limit zu verdichten. Verdichten behält den roten Faden und schreibt Folien so um, dass alles hineinpasst. Das passt zu einem Pitch: Die meisten überzeugenden Pitch-Decks haben 10 bis 15 Folien. Behalte alle Folien, wenn die Präsentation eine Abfolge ist (ein Schulungsmodul, ein Prozess Schritt für Schritt), bei der die Reihenfolge mehr zählt als die Länge."
         ]
       },
       {
@@ -159,7 +160,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["redesign-a-powerpoint", "credits-and-plans", "download-powerpoint-or-pdf"],
-    "updated": "2026-12-22"
+    "updated": "2026-12-28"
   },
 
   {
@@ -167,7 +168,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "category": "output",
     "title": "So lädst du deine Präsentation als PowerPoint oder PDF herunter",
     "metaDescription": "Bearbeitbare oder originalgetreue PowerPoint oder PDF, kostenlos bis 10 Folien. Wo die Buttons sind, welche Datei passt.",
-    "answer": "Öffne die Teilen-Ansicht der Präsentation und nutze die Download-Buttons: „Download PowerPoint“ liefert eine originalgetreue .pptx, in der jede Folie ein Bild der Web-Präsentation ist. „Editable PowerPoint“ liefert eine .pptx, die aussieht wie die Web-Präsentation und in der jedes Wort in einem echten PowerPoint-Textfeld steht, das du ändern kannst. „PDF“ liefert eine Seite pro Folie. Im Free-Tarif lädst du die ersten 10 Folien einer Präsentation kostenlos herunter, mit einem kleinen PitchBoost-Badge auf jeder Folie. Mit einem kostenpflichtigen Tarif bekommst du die ganze Präsentation, ohne Badge, ebenso mit einer einmaligen Zahlung für eine Präsentation (9 $ bis 25 Folien, 19 $ bis 60).",
+    "answer": "Öffne die Teilen-Ansicht der Präsentation und nutze die Download-Buttons: „PowerPoint herunterladen“ liefert eine originalgetreue .pptx, in der jede Folie ein Bild der Web-Präsentation ist. „Bearbeitbare PowerPoint“ liefert eine .pptx, die aussieht wie die Web-Präsentation und in der jedes Wort in einem echten PowerPoint-Textfeld steht, das du ändern kannst. „PDF“ liefert eine Seite pro Folie. Im Free-Tarif lädst du die ersten 10 Folien einer Präsentation kostenlos herunter, mit einem kleinen PitchBoost-Badge auf jeder Folie. Mit einem kostenpflichtigen Tarif bekommst du die ganze Präsentation, ohne Badge, ebenso mit einer einmaligen Zahlung für eine Präsentation (9 $ bis 25 Folien, 19 $ bis 60).",
     "steps": [
       {
         "title": "Präsentation öffnen",
@@ -175,11 +176,11 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "title": "Passende Datei wählen",
-        "body": "„Editable PowerPoint“ für alles, woran du weiterarbeiten willst. Die originalgetreue PowerPoint („Download PowerPoint“), wenn die Präsentation auf einem fremden Rechner genauso aussehen muss wie die Web-Version. „PDF“ für E-Mail-Anhänge und zum Drucken."
+        "body": "„Bearbeitbare PowerPoint“ für alles, woran du weiterarbeiten willst. Die originalgetreue PowerPoint („PowerPoint herunterladen“), wenn die Präsentation auf einem fremden Rechner genauso aussehen muss wie die Web-Version. „PDF“ für E-Mail-Anhänge und zum Drucken."
       },
       {
         "title": "Auf die Datei warten",
-        "body": "Während die Datei erstellt wird, zeigt der Button „Preparing…“, meist nur ein paar Sekunden lang. Der Download startet automatisch."
+        "body": "Während die Datei erstellt wird, zeigt der Button „Wird vorbereitet…“, meist nur ein paar Sekunden lang. Der Download startet automatisch."
       }
     ],
     "sections": [
@@ -211,11 +212,11 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "q": "Gibt es einen Export nach Google Slides?",
-        "a": "Ja. In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Download“ eine bearbeitbare Kopie der Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides. Der Export funktioniert wie die Downloads als PowerPoint und PDF: die ersten 10 Folien kostenlos, eine längere Präsentation komplett mit einem kostenpflichtigen Tarif oder einer einmaligen Zahlung."
+        "a": "Ja. In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Herunterladen“ eine bearbeitbare Kopie der Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides. Der Export funktioniert wie die Downloads als PowerPoint und PDF: die ersten 10 Folien kostenlos, eine längere Präsentation komplett mit einem kostenpflichtigen Tarif oder einer einmaligen Zahlung."
       }
     ],
     "related": ["share-a-deck-link", "google-slides-and-keynote", "credits-and-plans"],
-    "updated": "2026-12-22"
+    "updated": "2026-12-28"
   },
 
   {
@@ -223,11 +224,11 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "category": "sharing",
     "title": "So teilst du eine Präsentation als Link und siehst, wer sie öffnet",
     "metaDescription": "Jede fertige Präsentation hat einen nicht gelisteten Link. Verschicke ihn und erfahre sofort, wenn er geöffnet wird. Was der Link erfasst, in jedem Tarif.",
-    "answer": "Eine fertige Präsentation wird von selbst veröffentlicht: Öffne ihre Teilen-Ansicht und klicke auf „Copy link“. Der Link ist nicht gelistet (wer ihn hat, kann die Präsentation ansehen; sonst findet sie niemand). Sobald jemand den Link öffnet, schickt dir PitchBoost eine E-Mail. In jedem Tarif siehst du, welche Folien jede Person gelesen hat und wie lange.",
+    "answer": "Eine fertige Präsentation wird von selbst veröffentlicht: Öffne ihre Teilen-Ansicht und klicke auf „Link kopieren“. Der Link ist nicht gelistet (wer ihn hat, kann die Präsentation ansehen; sonst findet sie niemand). Sobald jemand den Link öffnet, schickt dir PitchBoost eine E-Mail. In jedem Tarif siehst du, welche Folien jede Person gelesen hat und wie lange.",
     "steps": [
       {
         "title": "Link kopieren",
-        "body": "Sobald eine Präsentation fertig ist, veröffentlicht PitchBoost sie als nicht gelisteten Link. Klicke in der Teilen-Ansicht auf „Copy link“. Bei einer Präsentation, die du privat gestellt hast, steht dort stattdessen „Publish & copy link“."
+        "body": "Sobald eine Präsentation fertig ist, veröffentlicht PitchBoost sie als nicht gelisteten Link. Klicke in der Teilen-Ansicht auf „Link kopieren“. Bei einer Präsentation, die du privat gestellt hast, steht dort stattdessen „Veröffentlichen und Link kopieren“."
       },
       {
         "title": "Link verschicken oder Empfänger hinzufügen",
@@ -239,7 +240,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "title": "Offline nehmen, wann du willst",
-        "body": "„Make private“ in der Teilen-Ansicht legt den Link still, bis du die Präsentation wieder veröffentlichst."
+        "body": "„Privat machen“ in der Teilen-Ansicht legt den Link still, bis du die Präsentation wieder veröffentlichst."
       }
     ],
     "sections": [
@@ -265,7 +266,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["download-powerpoint-or-pdf", "credits-and-plans", "redesign-a-powerpoint"],
-    "updated": "2026-11-25"
+    "updated": "2026-12-28"
   },
 
   {
@@ -364,7 +365,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
         "heading": "Claude Code und andere MCP-Clients",
         "paragraphs": [
           "In Claude Code fügst du PitchBoost über die CLI hinzu (claude mcp add --transport http pitchboost https://app.pitchboost.ai/api/mcp), führst dann claude mcp login pitchboost aus und schließt die Anmeldung im Browserfenster ab, das sich dabei öffnet.",
-          "Jeder andere Client, der MCP über Streamable HTTP spricht, kann dieselbe Adresse mit einem API-Schlüssel nutzen. Erstelle ihn in PitchBoost unter „Settings“, dann „API keys“, und lass ihn vom Client im Authorization-Header senden: das Wort Bearer, ein Leerzeichen, dann der Schlüssel."
+          "Jeder andere Client, der MCP über Streamable HTTP spricht, kann dieselbe Adresse mit einem API-Schlüssel nutzen. Erstelle ihn in PitchBoost unter „Einstellungen“, dann „API-Schlüssel“, und lass ihn vom Client im Authorization-Header senden: das Wort Bearer, ein Leerzeichen, dann der Schlüssel."
         ]
       },
       {
@@ -386,7 +387,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["connect-chatgpt", "redesign-a-powerpoint", "credits-and-plans"],
-    "updated": "2026-12-22"
+    "updated": "2026-12-28"
   },
 
   {
@@ -410,7 +411,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       {
         "heading": "Was eine Präsentation kostet",
         "paragraphs": [
-          "Der Preis einer Präsentation richtet sich nach ihrer Größe, nach dieser Liste, ohne Kostenschätzung vorab: Bis 10 Folien sind es 100 Credits; jede Folie über 10 kostet 8 mehr (4 mit der neuen Präsentations-Engine unter „Settings“); jedes KI-Bild kostet 10. Angehängte Dokumente sind bis etwa 10 Seiten Text inklusive, danach kommt etwa 1 Credit pro Seite dazu.",
+          "Der Preis einer Präsentation richtet sich nach ihrer Größe, nach dieser Liste, ohne Kostenschätzung vorab: Bis 10 Folien sind es 100 Credits; jede Folie über 10 kostet 8 mehr (4 mit der neuen Präsentations-Engine unter „Einstellungen“); jedes KI-Bild kostet 10. Angehängte Dokumente sind bis etwa 10 Seiten Text inklusive, danach kommt etwa 1 Credit pro Seite dazu.",
           "Wenn eine Präsentation startet, werden die Credits für die erwartete Größe reserviert, und abgerechnet wird, was am Ende geliefert wird: Fällt eine Präsentation kürzer aus, bekommst du die Differenz zurück. Eine Präsentation mit 24 Folien kostet 212 Credits, eine mit 60 Folien 500. Reichen deine Credits nicht, sagt dir die Meldung, wie viele die Präsentation braucht und wie viele du noch hast."
         ]
       },
@@ -434,7 +435,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       },
       {
         "q": "Wie ändere oder kündige ich meinen Tarif?",
-        "a": "Öffne in der App „Settings“ und wähle „Plan“. Änderungen gelten sofort; nach einer Kündigung behältst du den bezahlten Tarif bis zum Ende des Zeitraums, den du schon bezahlt hast."
+        "a": "Öffne in der App die „Einstellungen“ und geh zu „Tarif und Abrechnung“. Änderungen gelten sofort; nach einer Kündigung behältst du den bezahlten Tarif bis zum Ende des Zeitraums, den du schon bezahlt hast."
       },
       {
         "q": "Kann ich das Badge ohne Abo entfernen?",
@@ -442,7 +443,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["slide-limits-by-plan", "download-powerpoint-or-pdf", "share-a-deck-link"],
-    "updated": "2026-12-23"
+    "updated": "2026-12-28"
   },
 
   {
@@ -484,15 +485,15 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
     "category": "redesign",
     "title": "Wie PitchBoost deine Marke erfasst und wie du sie änderst",
     "metaDescription": "PitchBoost erfasst Logo, Farben, Schriften und Tonalität deiner Website in etwa 15 Sekunden. So prüfst du es, tauschst das Logo und fügst Produktbilder hinzu.",
-    "answer": "PitchBoost holt sich deine Marke von deiner Website: Gib die Adresse ein, und ein Scan von 15 Sekunden erfasst dein Logo, deine Markenfarben, Schriften und Tonalität. Du siehst das Ergebnis, bevor irgendetwas erstellt wird, und kannst das Logo austauschen oder Bilder hinzufügen. Das Redesign entsteht aus dieser Marke, nicht aus einer Vorlage, deshalb sieht die Präsentation nach deiner Firma aus und nicht nach einem Folien-Tool.",
+    "answer": "PitchBoost holt sich deine Marke von deiner Website: Gib die Adresse ein, und ein Scan von 15 Sekunden erfasst dein Logo, deine Markenfarben, Schriften und Tonalität. Neben deiner fertigen ersten Präsentation kannst du das Logo austauschen, eine andere Farbe wählen oder Bilder hinzufügen, und das Marken-Kit bewahrt Logo und Farben für jede weitere auf. Das Redesign entsteht aus dieser Marke, nicht aus einer Vorlage, deshalb sieht die Präsentation nach deiner Firma aus und nicht nach einem Folien-Tool.",
     "steps": [
       {
         "title": "Website eingeben",
-        "body": "Füge im Schritt für die Website die Adresse deiner Startseite ein. PitchBoost ruft die Seite ab, liest deine Leistungen und dein Nutzenversprechen und übernimmt Farben, Schriften und Logo."
+        "body": "Füge die Adresse deiner Startseite auf dem ersten Bildschirm eines neuen Kontos in das Feld „Deine Website“ ein. Später geht das im Marken-Kit mit „Von unserer Website lesen“. PitchBoost ruft die Seite ab, liest deine Leistungen und dein Nutzenversprechen und übernimmt Farben, Schriften und Logo."
       },
       {
         "title": "Erfasste Marke prüfen",
-        "body": "Der nächste Bildschirm zeigt, was gefunden wurde. Ist das Logo falsch (etwa das Siegel eines Partners oder ein Icon statt des Schriftzugs), klicke auf „Not your logo? Replace it“ und lade ein PNG oder SVG hoch."
+        "body": "Das Marken-Kit, im Menü unter „Marke und Bibliothek“, zeigt, was gefunden wurde. Ist das Logo falsch (etwa das Siegel eines Partners oder ein Icon statt des Schriftzugs), lade dort deins als PNG oder SVG hoch. Bei deiner ersten Präsentation geht das auch direkt neben den fertigen Folien, unter „Mach sie zu deiner“."
       },
       {
         "title": "Bilder hinzufügen, falls vorhanden",
@@ -503,7 +504,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       {
         "heading": "Noch keine Website",
         "paragraphs": [
-          "Wähle im Schritt für die Website „I don't have a website“ und beschreibe stattdessen dein Unternehmen. PitchBoost wählt eine Farbpalette und Typografie, die zur Beschreibung passen, und du kannst ein Logo von Hand hochladen."
+          "Lass das Feld für die Website leer und sag in ein paar Worten, was deine Firma macht. PitchBoost wählt eine Farbpalette und Typografie, die dazu passen, und du kannst ein Logo von Hand hochladen."
         ]
       }
     ],
@@ -518,7 +519,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
       }
     ],
     "related": ["redesign-a-powerpoint", "google-slides-and-keynote", "how-long-does-a-deck-take"],
-    "updated": "2026-09-16"
+    "updated": "2026-12-28"
   },
 
   {

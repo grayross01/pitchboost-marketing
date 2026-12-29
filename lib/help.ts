@@ -47,7 +47,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
     steps: [
       {
         title: "Sign in and choose \"Redesign a deck\"",
-        body: "Create a free account or sign in. A new account picks \"Redesign a deck I have\" on its first screen; after that, it is the \"Redesign a deck\" card on Home. If you arrived from a redesign page on this site, you land there automatically.",
+        body: "Create a free account or sign in. A new account's first screen asks for the deck right away; after that, it is the \"Redesign a deck\" card on Home. If you arrived from a redesign page on this site, you land there automatically.",
       },
       {
         title: "Upload the .pptx or PDF",
@@ -55,7 +55,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
       {
         title: "Enter your company website",
-        body: "PitchBoost scans it for about 15 seconds and captures your logo, brand colors, fonts and tone of voice. If it picked the wrong logo, replace it right there before generating.",
+        body: "PitchBoost scans it for about 15 seconds and captures your logo, brand colors, fonts and tone of voice. No website? Leave the box empty. If it picked the wrong logo, you can add the right one beside your finished first deck, and any time in the brand kit.",
       },
       {
         title: "Decide what to do with a long deck",
@@ -63,7 +63,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
       {
         title: "Start the rebuild and wait, or leave",
-        body: "On Home, press the arrow in the prompt box; on a new account's first screen, click Generate. The rebuild usually takes 2 to 5 minutes including a quality review. You can watch the slides land, or close the tab: PitchBoost emails you a link to the finished deck.",
+        body: "On Home, press the arrow in the prompt box; on a new account's first screen, press \"Make my deck\". The rebuild usually takes 2 to 5 minutes including a quality review. You can watch the slides land, or close the tab: PitchBoost emails you a link to the finished deck.",
       },
       {
         title: "Review, edit, share",
@@ -100,7 +100,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
     ],
     related: ["google-slides-and-keynote", "slide-limits-by-plan", "download-powerpoint-or-pdf", "how-long-does-a-deck-take"],
-    updated: "2026-12-22",
+    updated: "2026-12-28",
   },
 
   {
@@ -470,7 +470,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
       {
         q: "How do I change or cancel my plan?",
-        a: "In the app, open Settings and choose Plan. Changes apply immediately; cancelling keeps the paid plan until the end of the period you already paid for.",
+        a: "In the app, open Settings and go to \"Plan & Billing\". Changes apply immediately; cancelling keeps the paid plan until the end of the period you already paid for.",
       },
       {
         q: "Can I remove the badge without a subscription?",
@@ -478,7 +478,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
     ],
     related: ["slide-limits-by-plan", "download-powerpoint-or-pdf", "share-a-deck-link"],
-    updated: "2026-12-23",
+    updated: "2026-12-28",
   },
 
   {
@@ -524,15 +524,15 @@ export const HELP_ARTICLES: HelpArticle[] = [
     metaDescription:
       "PitchBoost captures your logo, colors, fonts and tone from your website in about 15 seconds. How to check it, replace the logo, and add product images.",
     answer:
-      "PitchBoost takes your brand from your website: enter the address and a 15-second scan captures your logo, brand colors, fonts and tone of voice. You see the result before anything generates and can replace the logo or add images. The redesign is built from that brand, not from a template, so the deck looks like your company rather than like a slide tool.",
+      "PitchBoost takes your brand from your website: enter the address and a 15-second scan captures your logo, brand colors, fonts and tone of voice. Beside your finished first deck you can replace the logo, pick another color or add pictures, and the brand kit keeps your logo and colors for every deck after it. The redesign is built from that brand, not from a template, so the deck looks like your company rather than like a slide tool.",
     steps: [
       {
         title: "Enter your website",
-        body: "On the website step, paste your homepage address. PitchBoost fetches the page, reads your services and value proposition, and pulls colors, fonts and the logo.",
+        body: "Paste your homepage address into the box \"Your website\" on a new account's first screen. Later, the brand kit does it with \"Read it from our website\". PitchBoost fetches the page, reads your services and value proposition, and pulls colors, fonts and the logo.",
       },
       {
         title: "Check the captured brand",
-        body: "The next screen shows what was found. If the logo is wrong (a partner's badge, an icon instead of the wordmark), click \"Not your logo? Replace it\" and upload a PNG or SVG.",
+        body: "The brand kit, under \"Brand & library\" in the menu, shows what was found. If the logo is wrong (a partner's badge, an icon instead of the wordmark), upload your own there as a PNG or SVG. On your first deck you can also do it right beside the finished slides, under \"Make it yours\".",
       },
       {
         title: "Add images if you have them",
@@ -543,7 +543,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       {
         heading: "No website yet",
         paragraphs: [
-          "Choose \"I don't have a website\" on the website step and describe your business instead. PitchBoost picks a palette and typography that suit the description, and you can upload a logo by hand.",
+          "Leave the website box empty and say in a few words what your business does. PitchBoost picks a palette and typography that suit it, and you can upload a logo by hand.",
         ],
       },
     ],
@@ -558,7 +558,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       },
     ],
     related: ["redesign-a-powerpoint", "google-slides-and-keynote", "how-long-does-a-deck-take"],
-    updated: "2026-09-16",
+    updated: "2026-12-28",
   },
   {
     "slug": "crm-workflow-decks",

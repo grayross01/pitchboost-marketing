@@ -19,7 +19,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
     "steps": [
       {
         "title": "Connectez-vous et choisissez « Relooker une présentation »",
-        "body": "Créez un compte gratuit ou connectez-vous. Avec un nouveau compte, choisissez « Relooker une présentation existante » sur le premier écran ; ensuite, c'est la carte « Relooker une présentation » de la page « Accueil ». Si vous arrivez depuis une page de refonte de ce site, vous y êtes dirigé automatiquement."
+        "body": "Créez un compte gratuit ou connectez-vous. Le premier écran d'un nouveau compte vous demande directement la présentation ; ensuite, c'est la carte « Relooker une présentation » de la page « Accueil ». Si vous arrivez depuis une page de refonte de ce site, vous y êtes dirigé automatiquement."
       },
       {
         "title": "Importez le .pptx ou le PDF",
@@ -27,7 +27,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       },
       {
         "title": "Saisissez le site web de votre entreprise",
-        "body": "PitchBoost l'analyse pendant une quinzaine de secondes et récupère votre logo, vos couleurs de marque, vos polices et votre ton. S'il a choisi le mauvais logo, remplacez-le sur place avant de lancer la génération."
+        "body": "PitchBoost l'analyse pendant une quinzaine de secondes et récupère votre logo, vos couleurs de marque, vos polices et votre ton. Pas de site web ? Laissez le champ vide. S'il a choisi le mauvais logo, vous pouvez ajouter le bon à côté de votre première présentation terminée, et à tout moment dans le kit de marque."
       },
       {
         "title": "Décidez quoi faire d'une longue présentation",
@@ -35,7 +35,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       },
       {
         "title": "Lancez la refonte et patientez, ou partez",
-        "body": "Sur la page « Accueil », appuyez sur la flèche de la zone de saisie ; sur le premier écran d'un nouveau compte, cliquez sur « Générer ». La refonte prend généralement 2 à 5 minutes, contrôle qualité compris. Vous pouvez regarder les diapositives arriver, ou fermer l'onglet : PitchBoost vous envoie par e-mail un lien vers la présentation terminée."
+        "body": "Sur la page « Accueil », appuyez sur la flèche de la zone de saisie ; sur le premier écran d'un nouveau compte, cliquez sur « Créer ma présentation ». La refonte prend généralement 2 à 5 minutes, contrôle qualité compris. Vous pouvez regarder les diapositives arriver, ou fermer l'onglet : PitchBoost vous envoie par e-mail un lien vers la présentation terminée."
       },
       {
         "title": "Relisez, modifiez, partagez",
@@ -72,7 +72,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       }
     ],
     "related": ["google-slides-and-keynote", "slide-limits-by-plan", "download-powerpoint-or-pdf", "how-long-does-a-deck-take"],
-    "updated": "2026-12-22"
+    "updated": "2026-12-28"
   },
 
   {
@@ -434,7 +434,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       },
       {
         "q": "Comment changer ou résilier mon offre ?",
-        "a": "Dans l'application, ouvrez « Paramètres » et choisissez « Offre ». Les changements s'appliquent immédiatement ; en cas de résiliation, vous gardez l'offre payante jusqu'à la fin de la période déjà payée."
+        "a": "Dans l'application, ouvrez « Paramètres » et allez à « Offre et facturation ». Les changements s'appliquent immédiatement ; en cas de résiliation, vous gardez l'offre payante jusqu'à la fin de la période déjà payée."
       },
       {
         "q": "Puis-je retirer le badge sans abonnement ?",
@@ -442,7 +442,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       }
     ],
     "related": ["slide-limits-by-plan", "download-powerpoint-or-pdf", "share-a-deck-link"],
-    "updated": "2026-12-23"
+    "updated": "2026-12-28"
   },
 
   {
@@ -484,15 +484,15 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
     "category": "redesign",
     "title": "Comment PitchBoost récupère votre marque, et comment la modifier",
     "metaDescription": "PitchBoost récupère votre logo, vos couleurs, vos polices et votre ton sur votre site web en une quinzaine de secondes. Comment vérifier le résultat, remplacer le logo et ajouter des images de produits.",
-    "answer": "PitchBoost récupère votre marque sur votre site web : saisissez l'adresse et une analyse de 15 secondes capture votre logo, vos couleurs de marque, vos polices et votre ton. Vous voyez le résultat avant toute génération et pouvez remplacer le logo ou ajouter des images. La refonte est construite à partir de cette marque, et non d'un modèle, si bien que la présentation ressemble à votre entreprise plutôt qu'à un outil de diapositives.",
+    "answer": "PitchBoost récupère votre marque sur votre site web : saisissez l'adresse et une analyse de 15 secondes capture votre logo, vos couleurs de marque, vos polices et votre ton. À côté de votre première présentation terminée, vous pouvez remplacer le logo, choisir une autre couleur ou ajouter des images, et le kit de marque garde votre logo et vos couleurs pour toutes les suivantes. La refonte est construite à partir de cette marque, et non d'un modèle, si bien que la présentation ressemble à votre entreprise plutôt qu'à un outil de diapositives.",
     "steps": [
       {
         "title": "Saisissez votre site web",
-        "body": "À l'étape du site web, collez l'adresse de votre page d'accueil. PitchBoost récupère la page, lit vos services et votre proposition de valeur, et extrait les couleurs, les polices et le logo."
+        "body": "Collez l'adresse de votre page d'accueil dans le champ « Votre site web » du premier écran d'un nouveau compte. Plus tard, cela se fait dans le kit de marque, avec « Le lire sur notre site ». PitchBoost récupère la page, lit vos services et votre proposition de valeur, et extrait les couleurs, les polices et le logo."
       },
       {
         "title": "Vérifiez la marque récupérée",
-        "body": "L'écran suivant montre ce qui a été trouvé. Si le logo n'est pas le bon (le badge d'un partenaire, une icône au lieu du logotype), cliquez sur « Ce n'est pas votre logo ? Remplacez-le » et importez un PNG ou un SVG."
+        "body": "Le kit de marque, sous « Marque et visuels » dans le menu, montre ce qui a été trouvé. Si le logo n'est pas le bon (le badge d'un partenaire, une icône au lieu du logotype), importez-y le vôtre en PNG ou en SVG. Pour votre première présentation, vous pouvez aussi le faire juste à côté des diapositives terminées, sous « Faites-en la vôtre »."
       },
       {
         "title": "Ajoutez des images si vous en avez",
@@ -503,7 +503,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       {
         "heading": "Pas encore de site web",
         "paragraphs": [
-          "Choisissez « Je n'ai pas de site web » à l'étape du site web et décrivez plutôt votre activité. PitchBoost choisit une palette et une typographie adaptées à la description, et vous pouvez importer un logo à la main."
+          "Laissez vide le champ du site web et dites en quelques mots ce que fait votre entreprise. PitchBoost choisit une palette et une typographie qui lui vont, et vous pouvez importer un logo à la main."
         ]
       }
     ],
@@ -518,7 +518,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
       }
     ],
     "related": ["redesign-a-powerpoint", "google-slides-and-keynote", "how-long-does-a-deck-take"],
-    "updated": "2026-09-16"
+    "updated": "2026-12-28"
   },
 
   {
