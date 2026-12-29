@@ -169,8 +169,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           />
         </noscript>
         <AttributionCapture />
-        {/* German only for now: the other languages are a decision of their own. */}
-        {lang === "de" && <SignupLanguage locale={lang} />}
+        {/* German and French only: the other languages are a decision of their own. */}
+        {(lang === "de" || lang === "fr") && <SignupLanguage locale={lang} />}
         <div className="marketing">
           <ChromeGate>
             <MarketingNavbar pages={PAGE_LANGUAGES} />
