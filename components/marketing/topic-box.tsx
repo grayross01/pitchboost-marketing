@@ -1,8 +1,11 @@
+import WholeTopic from "./whole-topic";
+
 /**
- * "What is your presentation about?" A plain GET form (no JavaScript) to the
- * app's signup with the present intent: the app keeps the topic through
- * signup and opens the builder with it already typed in (app PR #382).
- * `forLabel` tells the app what kind of deck it is ("a class presentation").
+ * "What is your presentation about?" A plain GET form, which works without
+ * JavaScript, to the app's signup with the present intent: the app keeps the
+ * topic through signup and opens the builder with it already typed in (app PR
+ * #382). WholeTopic sees that a long text gets there whole. `forLabel` tells
+ * the app what kind of deck it is ("a class presentation").
  */
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.pitchboost.ai";
 
@@ -62,6 +65,7 @@ export default function TopicBox({
       <button type="submit" className="btn btn-primary btn-lg" style={{ flex: "0 0 auto" }}>
         {buttonLabel}
       </button>
+      <WholeTopic />
     </form>
   );
 }

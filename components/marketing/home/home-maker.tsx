@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import type { HomeMakerCopy } from "@/lib/home-i18n";
+import WholeTopic from "../whole-topic";
 import { SIGNUP_REBUILD, SIGNUP_URL } from "./links";
 
 /**
@@ -14,8 +15,9 @@ import { SIGNUP_REBUILD, SIGNUP_URL } from "./links";
  * of the browser opening the file. A new deck is the plain form the
  * presentation pages use: what is typed goes to signup with the present
  * intent, so it works without JavaScript and the builder opens with the words
- * already in it. Enter sends it and Shift+Enter starts a new line. The words
- * come from the page (lib/home-i18n.ts), in its language.
+ * already in it (WholeTopic sees that a long text gets there whole). Enter
+ * sends it and Shift+Enter starts a new line. The words come from the page
+ * (lib/home-i18n.ts), in its language.
  */
 export default function HomeMaker({ t }: { t: HomeMakerCopy }) {
   const form = useRef<HTMLFormElement>(null);
@@ -65,13 +67,14 @@ export default function HomeMaker({ t }: { t: HomeMakerCopy }) {
                 e.preventDefault();
                 const f = form.current;
                 if (!f) return;
-                // requestSubmit checks the box is filled in; Safari before 16 lacks it.
+                // requestSubmit checks the box is filled in; Safari before 16 lacks it, and there the button is pressed instead.
                 if (typeof f.requestSubmit === "function") f.requestSubmit();
-                else if (f.reportValidity()) f.submit();
+                else f.querySelector("button")?.click();
               }
             }}
           />
           <button type="submit" className="sh-go sh-btn">{t.fresh.submit}</button>
+          <WholeTopic />
         </form>
       </div>
       <span className="sh-or" aria-hidden="true">{t.or}</span>
