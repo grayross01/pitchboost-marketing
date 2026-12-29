@@ -8,6 +8,7 @@ import MarketingFooter from "@/components/marketing/footer";
 import ChromeGate from "@/components/marketing/chrome-gate";
 import FadeUpObserver from "@/components/marketing/fade-up-observer";
 import { AttributionCapture } from "@/components/marketing/attribution-capture";
+import { SignupLanguage } from "@/components/marketing/signup-language";
 import { Analytics } from "@vercel/analytics/next";
 import type { Locale } from "@/lib/locales";
 import { PAGE_LANGUAGES } from "@/lib/page-languages";
@@ -168,6 +169,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           />
         </noscript>
         <AttributionCapture />
+        {/* German only for now: the other languages are a decision of their own. */}
+        {lang === "de" && <SignupLanguage locale={lang} />}
         <div className="marketing">
           <ChromeGate>
             <MarketingNavbar pages={PAGE_LANGUAGES} />

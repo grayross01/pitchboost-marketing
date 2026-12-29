@@ -1165,7 +1165,7 @@ export const REDESIGNS_DE: RedesignPage[] = [
       },
       {
         "q": "Kann ich das Redesign zurück nach Google Slides holen?",
-        "a": "Ja. In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Download“ eine bearbeitbare Kopie der neu gestalteten Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides. Oder schick den PitchBoost-Link: Er sieht auf jedem Gerät gleich aus und zeigt dir, wann er geöffnet wurde."
+        "a": "Ja. In der Teilen-Ansicht legt die Zeile „Google Slides“ unter „Herunterladen“ eine bearbeitbare Kopie der neu gestalteten Präsentation in deinem Google Drive ab, bereit zum Öffnen in Google Slides. Oder schick den PitchBoost-Link: Er sieht auf jedem Gerät gleich aus und zeigt dir, wann er geöffnet wurde."
       },
       {
         "q": "Kostet das etwas?",
@@ -1173,7 +1173,7 @@ export const REDESIGNS_DE: RedesignPage[] = [
       }
     ],
     "ctaHeadline": "Einmal herunterladen. Etwas verschicken, auf das du stolz bist.",
-    "updated": "2026-09-25"
+    "updated": "2026-12-28"
   },
   {
     "slug": "change-powerpoint-template",
