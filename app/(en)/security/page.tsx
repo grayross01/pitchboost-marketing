@@ -18,7 +18,7 @@ const PROCESSORS: Array<[string, string, string]> = [
   ["Neon", "Postgres database: accounts, deals, deck content, analytics events. Encrypted at rest, continuous backups.", "United States"],
   ["Auth0 (Okta)", "Sign-in and account security. Passwords are stored by Auth0, never by PitchBoost. Google sign-in supported.", "United States"],
   ["Anthropic", "Claude models write and revise decks. Deck text you upload is sent to generate your deck. Anthropic's commercial API terms do not permit training on this data.", "United States"],
-  ["Google", "Gemini image model, only when you turn on AI images for a deck. Receives the image prompt derived from the slide.", "United States"],
+  ["Google", "Gemini image model, only when you ask for AI images. Receives the image prompt (derived from the slide, or the description you type).", "United States"],
   ["Microlink", "Renders slide screenshots for PowerPoint exports and email thumbnails. Receives a time-limited link (valid for about a day) to the slide being rendered.", "United States"],
   ["Stripe", "Payments and subscriptions. Card numbers never touch PitchBoost servers.", "United States"],
   ["Resend", "Transactional email: deck-ready notices, viewer notifications, account emails.", "United States"],
@@ -82,7 +82,7 @@ export default function SecurityPage() {
         </p>
         <p>
           We do not use your content to train models. Deck text is sent to Anthropic to
-          generate and revise your deck, and to Google only if you turn on AI images. Both
+          generate and revise your deck, and to Google only if you ask for AI images. Both
           providers process it to produce your output under their API terms.
         </p>
 

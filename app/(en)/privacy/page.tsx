@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       <section className="legal-hero">
         <div className="mkt-container">
           <h1>Privacy Policy</h1>
-          <p>Last updated: November 24, 2026</p>
+          <p>Last updated: December 29, 2026</p>
         </div>
       </section>
 
@@ -113,8 +113,8 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>Google (Gemini)</strong>, AI image generation, only when you
-            turn on AI images for a deck. Receives the image prompt derived from
-            the slide, not your whole deck.
+            ask for AI images. Receives the image prompt (derived from the slide, or
+            the description you type), not your whole deck.
           </li>
           <li>
             <strong>Neon</strong>, the Postgres database that stores accounts,
