@@ -400,7 +400,7 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
         "heading": "Les offres",
         "paragraphs": [
           "Gratuit : 150 crédits par mois, un deal, des présentations jusqu'à 10 diapositives avec un petit badge, un lien de partage en direct avec les statistiques de lecture complètes et les modèles enregistrés. Les téléchargements PowerPoint, PDF et Google Slides sont inclus, avec le badge. Aucune carte bancaire requise.",
-          "Starter, $7 par mois : plus de crédits IA, 300 par mois, des deals illimités, des présentations jusqu'à 25 diapositives, aucun badge nulle part, téléchargements PowerPoint, PDF et Google Slides, packs de recharge.",
+          "Starter, $7 par mois : plus de crédits IA, 300 par mois, des deals illimités, des présentations jusqu'à 25 diapositives, aucun badge nulle part, des photos IA dans vos présentations, téléchargements PowerPoint, PDF et Google Slides, packs de recharge.",
           "Pro, $29 par mois : encore plus de crédits IA, 1 500 par mois, des présentations jusqu'à 60 diapositives, les domaines personnalisés, l'accès API et MCP.",
           "Business, $79 par mois : notre plus grande allocation de crédits IA, 4 400 par mois, l'export des statistiques et l'envoi depuis votre propre domaine.",
           "Les statistiques de lecture complètes, les modèles enregistrés et les coéquipiers sont inclus dans toutes les offres, y compris l'offre gratuite, sans frais par personne. Tout le monde partage les crédits IA de l'espace de travail.",
@@ -437,12 +437,16 @@ export const HELP_ARTICLES_FR: HelpArticle[] = [
         "a": "Dans l'application, ouvrez « Paramètres » et allez à « Offre et facturation ». Les changements s'appliquent immédiatement ; en cas de résiliation, vous gardez l'offre payante jusqu'à la fin de la période déjà payée."
       },
       {
+        "q": "L'IA peut-elle créer des photos pour ma présentation ?",
+        "a": "Oui, avec toutes les offres payantes. Demandez-les en décrivant la présentation (« avec des photos réalistes de chaque climat ») : jusqu'à cinq y sont placées, chacune créée pour sa diapositive. Dans l'éditeur, demandez-en une pour la diapositive affichée. Vos propres photos s'ajoutent avec toutes les offres, y compris l'offre gratuite, et pour montrer une personne réelle, vos bureaux ou votre produit, c'est la seule solution : une photo IA ne le peut pas."
+      },
+      {
         "q": "Puis-je retirer le badge sans abonnement ?",
         "a": "Oui. L'écran de partage propose un retrait unique pour cette présentation. Starter le retire de toutes les présentations."
       }
     ],
     "related": ["slide-limits-by-plan", "download-powerpoint-or-pdf", "share-a-deck-link"],
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
 
   {

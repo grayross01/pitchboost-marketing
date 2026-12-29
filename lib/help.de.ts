@@ -401,7 +401,7 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
         "heading": "Die Tarife",
         "paragraphs": [
           "Free: 150 Credits im Monat, ein Deal, Präsentationen mit bis zu 10 Folien und kleinem Badge, ein Live-Link zum Teilen mit vollständigen Aufrufstatistiken sowie gespeicherte Vorlagen. Downloads als PowerPoint, PDF und Google Slides sind enthalten, mit Badge. Keine Kreditkarte nötig.",
-          "Starter, 7 $ im Monat: mehr KI-Credits, 300 im Monat, unbegrenzt viele Deals, Präsentationen mit bis zu 25 Folien, nirgends ein Badge, Downloads als PowerPoint, PDF und Google Slides, Credit-Pakete.",
+          "Starter, 7 $ im Monat: mehr KI-Credits, 300 im Monat, unbegrenzt viele Deals, Präsentationen mit bis zu 25 Folien, nirgends ein Badge, KI-Fotos in deinen Präsentationen, Downloads als PowerPoint, PDF und Google Slides, Credit-Pakete.",
           "Pro, 29 $ im Monat: noch mehr KI-Credits, 1.500 im Monat, Präsentationen mit bis zu 60 Folien, eigene Domains, Zugang zu API und MCP.",
           "Business, 79 $ im Monat: unser größtes KI-Credit-Kontingent, 4.400 im Monat, Export der Statistiken und Versand über deine eigene Domain.",
           "Vollständige Aufrufstatistiken, gespeicherte Vorlagen und Teammitglieder gibt es in jedem Tarif, auch in Free, ohne Kosten pro Person. Alle teilen sich die KI-Credits des Arbeitsbereichs.",
@@ -438,12 +438,16 @@ export const HELP_ARTICLES_DE: HelpArticle[] = [
         "a": "Öffne in der App die „Einstellungen“ und geh zu „Tarif und Abrechnung“. Änderungen gelten sofort; nach einer Kündigung behältst du den bezahlten Tarif bis zum Ende des Zeitraums, den du schon bezahlt hast."
       },
       {
+        "q": "Kann die KI Fotos für meine Präsentation erstellen?",
+        "a": "Ja, in jedem kostenpflichtigen Tarif. Bitte darum, wenn du die Präsentation beschreibst („mit realistischen Fotos zu jedem Klima“): Bis zu fünf kommen hinein, jedes für seine Folie gemacht. Im Editor bittest du um eins für die Folie, auf der du gerade bist. Eigene Fotos gehen in jedem Tarif, auch in Free. Eine echte Person, dein Büro oder dein Produkt lassen sich nur so zeigen: Ein KI-Foto kann das nicht."
+      },
+      {
         "q": "Kann ich das Badge ohne Abo entfernen?",
         "a": "Ja. In der Teilen-Ansicht kannst du es für diese eine Präsentation mit einem einmaligen Kauf entfernen. Starter entfernt es aus jeder Präsentation."
       }
     ],
     "related": ["slide-limits-by-plan", "download-powerpoint-or-pdf", "share-a-deck-link"],
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
 
   {

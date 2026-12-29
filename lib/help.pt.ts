@@ -420,7 +420,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
         "heading": "Os planos",
         "paragraphs": [
           "Free: 150 créditos por mês, um negócio, apresentações de até 10 slides com um pequeno selo, um link ao vivo compartilhável com análises completas dos visualizadores e modelos salvos. Os downloads em PowerPoint, PDF e Google Slides estão incluídos, com o selo. Não precisa de cartão.",
-          "Starter, $7 por mês: mais créditos de IA, 300 por mês, negócios ilimitados, apresentações de até 25 slides, sem selo em lugar nenhum, downloads em PowerPoint, PDF e Google Slides, pacotes extras.",
+          "Starter, $7 por mês: mais créditos de IA, 300 por mês, negócios ilimitados, apresentações de até 25 slides, sem selo em lugar nenhum, fotos com IA nas suas apresentações, downloads em PowerPoint, PDF e Google Slides, pacotes extras.",
           "Pro, $29 por mês: ainda mais créditos de IA, 1.500 por mês, apresentações de até 60 slides, domínios personalizados, acesso à API e ao MCP.",
           "Business, $79 por mês: nossa maior cota de créditos de IA, 4.400 por mês, exportação de análises e envio a partir do seu próprio domínio.",
           "Análises completas dos visualizadores, modelos salvos e colegas de equipe estão em todos os planos, inclusive no Free, sem custo por pessoa. Todos compartilham os créditos de IA do espaço de trabalho.",
@@ -457,6 +457,10 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
         "a": "No app, abra Configurações e vá até \"Plano e cobrança\". As mudanças valem na hora; ao cancelar, você mantém o plano pago até o fim do período que já pagou."
       },
       {
+        "q": "A IA pode criar fotos para a minha apresentação?",
+        "a": "Sim, em todos os planos pagos. Peça ao descrever a apresentação (\"com fotos realistas de cada clima\") e entram até cinco, cada uma feita para o seu slide. No editor, peça uma para o slide em que você está. As suas próprias fotos entram em todos os planos, inclusive no Free, e para mostrar uma pessoa real, o seu escritório ou o seu produto elas são o único caminho: uma foto com IA não consegue."
+      },
+      {
         "q": "Posso remover o selo sem assinatura?",
         "a": "Sim. A tela de compartilhamento oferece uma remoção única para aquela apresentação. O Starter remove o selo de todas as apresentações."
       }
@@ -466,7 +470,7 @@ export const HELP_ARTICLES_PT: HelpArticle[] = [
       "download-powerpoint-or-pdf",
       "share-a-deck-link"
     ],
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   {
     "slug": "how-long-does-a-deck-take",
